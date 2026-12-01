@@ -4,6 +4,9 @@ dist/
 
 # Local development experiments and credentials
 work/
+/INTERFACES.md
+/PHASE2_CONTRACTS.md
+/README-PHASE-II.md
 .env
 .env.*
 !.env.example

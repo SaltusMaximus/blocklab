@@ -2,6 +2,10 @@
 
 An offline construction laboratory with exact physical stock, geometric generation, simulation and assembly checks. Quick create adds randomized evolutionary search with optional weighted shape preferences; Advanced keeps the detailed generator, color assignment, shared reservations and calibration.
 
+[Download the ready-to-run BlockLab 2.1 ZIP](https://github.com/SaltusMaximus/blocklab/releases/download/v2.1.0/BlockLab-Evolution.zip) or [browse the release notes](https://github.com/SaltusMaximus/blocklab/releases/tag/v2.1.0). The ZIP includes the prebuilt app and bundled physics runtime; this repository contains the editable source, tests, examples and verification evidence.
+
+![Quick create with a verified 25-piece construction](docs/quick-create-preview.jpg)
+
 ## Run offline
 
 1. Extract the complete ZIP.
