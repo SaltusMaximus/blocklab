@@ -1,0 +1,16 @@
+{
+  "inventoryVersion": "2.0",
+  "totalPieces": 100,
+  "colors": ["red", "green", "yellow", "blue"],
+  "inventory": {
+    "P01": {"name": "Long rectangular prism", "red": 3, "green": 3, "yellow": 1, "blue": 3},
+    "P02": {"name": "Solid rectangular prism", "red": 3, "green": 1, "yellow": 3, "blue": 3},
+    "P03": {"name": "Thin rectangular prism", "red": 3, "green": 3, "yellow": 3, "blue": 1},
+    "P04": {"name": "Cube", "red": 5, "green": 5, "yellow": 5, "blue": 5},
+    "P05": {"name": "Elongated triangular prism", "red": 2, "green": 2, "yellow": 2, "blue": 2},
+    "P06": {"name": "Cylinder", "red": 1, "green": 3, "yellow": 3, "blue": 3},
+    "P07": {"name": "Semicircular prism", "red": 2, "green": 2, "yellow": 2, "blue": 3},
+    "P08": {"name": "Arch", "red": 3, "green": 3, "yellow": 1, "blue": 2},
+    "P09": {"name": "Compact triangular prism", "red": 4, "green": 3, "yellow": 3, "blue": 4}
+  }
+}

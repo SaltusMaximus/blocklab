@@ -1,0 +1,31 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {Vector3} from 'three';import {ConvexGeometry} from 'three/addons/geometries/ConvexGeometry.js';
+import {DEFAULT_CATALOG,PHOTO_EVIDENCE} from '../src/catalog.js';
+import {validateDimensions,pieceProperties,colliderParts,createGeometry,profilePolygon,polygonIntegrals,supportFootprints} from '../src/geometry.js';
+const near=(a,b,t=1e-8)=>assert.ok(Math.abs(a-b)<=t,`${a} ≠ ${b}`);
+test('nine independently documented pieces total100',()=>{assert.equal(DEFAULT_CATALOG.length,9);assert.equal(DEFAULT_CATALOG.reduce((n,p)=>n+p.quantity,0),100);assert.equal(PHOTO_EVIDENCE.length,23);for(const p of DEFAULT_CATALOG)assert.ok(validateDimensions(p).valid);});
+test('all meshes and collision parts have finite geometry in documented units',()=>{for(const p of DEFAULT_CATALOG){const geometry=createGeometry(p);geometry.computeBoundingBox();const size=geometry.boundingBox.getSize({set(x,y,z){this.x=x;this.y=y;this.z=z;return this;},subVectors(a,b){return this.set(a.x-b.x,a.y-b.y,a.z-b.z);}});for(const k of ['x','y','z'])near(size[k],p.dimensions[k],1e-5);for(const part of colliderParts(p)){assert.ok(['convex','cylinder','cuboid'].includes(part.kind));if(part.vertices)assert.ok(part.vertices.every(x=>Number.isFinite(x)&&Math.abs(x)<1));}geometry.dispose();}});
+test('box volume, mass, center and inertia',()=>{const p=pieceProperties(DEFAULT_CATALOG[3],650);near(p.volumeMm3,27000);near(p.massKg,.01755);near(p.centerOfMassMm.x,0);near(p.centerOfMassMm.y,0);near(p.inertiaKgM2.x,p.massKg*.03*.03/6);});
+test('triangle volume and centroid capture asymmetric mass',()=>{const p=pieceProperties(DEFAULT_CATALOG[4]);near(p.volumeMm3,13500);near(p.centerOfMassMm.x,-5);near(p.centerOfMassMm.y,-10);assert.ok(p.inertiaKgM2.xy>0);});
+test('cylinder exact volume and axial inertia',()=>{const p=pieceProperties(DEFAULT_CATALOG[5]);near(p.volumeMm3,Math.PI*15**2*60);near(p.inertiaKgM2.y,p.massKg*.015**2/2);});
+test('semicircle area and centroid converge to circular analytical values',()=>{const p=pieceProperties(DEFAULT_CATALOG[6]);near(p.volumeMm3,Math.PI*20**2/2*15,5);near(p.centerOfMassMm.y,4*20/(3*Math.PI)-10,.003);});
+test('arch preserves hollow area and elevated center of mass',()=>{const arch=DEFAULT_CATALOG[7],p=pieceProperties(arch),parts=colliderParts(arch);near(p.volumeMm3,(60*30-Math.PI*20**2/2)*15,5);assert.ok(p.centerOfMassMm.y>0);assert.equal(parts.length,66);const feet=supportFootprints(arch).bottom;assert.equal(feet.length,2);assert.ok(feet[0].every(([x])=>x<=-20));assert.ok(feet[1].every(([x])=>x>=20));for(const part of parts.filter(p=>p.kind==='convex'))for(let i=0;i<part.vertices.length;i+=3){const x=part.vertices[i]*1000,y=part.vertices[i+1]*1000;assert.ok(y>=-15+Math.sqrt(Math.max(0,400-x*x))-.0001||y>=15-.0001);}});
+test('dimension edits update volume and invalid geometry is rejected',()=>{const p=structuredClone(DEFAULT_CATALOG[0]);p.dimensions.x*=2;near(pieceProperties(p).volumeMm3,81000);p.dimensions.y=-1;assert.equal(validateDimensions(p).valid,false);assert.throws(()=>createGeometry(p));const a=structuredClone(DEFAULT_CATALOG[7]);a.dimensions.openingRadius=31;assert.equal(validateDimensions(a).valid,false);});
+test('measured mass overrides density while keeping geometry and inertia scaling',()=>{const p={...DEFAULT_CATALOG[3],massGrams:25};near(pieceProperties(p).massKg,.025);near(pieceProperties(p).volumeMm3,27000);});
+test('polygon integrals independent of winding',()=>{const p=profilePolygon(DEFAULT_CATALOG[4]),a=polygonIntegrals(p),b=polygonIntegrals([...p].reverse());for(const k of ['area','cx','cy','ix','iy','ixy'])near(a[k],b[k]);});
+
+// Independent integration over oriented surface triangles, without profile formulas.
+function meshIntegrals(geometry){
+  const g=geometry.index?geometry.toNonIndexed():geometry,attr=g.getAttribute('position');let volume=0,cx=0,cy=0,cz=0;const edges=new Map();
+  const key=p=>p.map(n=>Math.round(n*1e5)).join(',');
+  for(let i=0;i<attr.count;i+=3){
+    const vertices=[0,1,2].map(j=>[attr.getX(i+j),attr.getY(i+j),attr.getZ(i+j)]),[a,b,c]=vertices;
+    const signed=(a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])+a[2]*(b[0]*c[1]-b[1]*c[0]))/6;
+    volume+=signed;cx+=signed*(a[0]+b[0]+c[0])/4;cy+=signed*(a[1]+b[1]+c[1])/4;cz+=signed*(a[2]+b[2]+c[2])/4;
+    for(let j=0;j<3;j++){const start=key(vertices[j]),end=key(vertices[(j+1)%3]);if(start===end)continue;const edge=[start,end].sort().join('|'),item=edges.get(edge)||{count:0,orientation:0};item.count++;item.orientation+=start<end?1:-1;edges.set(edge,item);}
+  }
+  if(g!==geometry)g.dispose();return {volume,cx:cx/volume,cy:cy/volume,cz:cz/volume,edges};
+}
+test('all nine visual meshes are closed consistently oriented surfaces',()=>{for(const type of DEFAULT_CATALOG){const geometry=createGeometry(type),m=meshIntegrals(geometry);assert.ok(m.volume>0,type.id+' positive outward volume');for(const edge of m.edges.values()){assert.equal(edge.count,2,type.id+' watertight welded edge');assert.equal(edge.orientation,0,type.id+' opposite shared edge directions');}geometry.dispose();}});
+test('independent rendered-triangle volume and centroid agree with physical properties',()=>{for(const type of DEFAULT_CATALOG){const geometry=createGeometry(type),m=meshIntegrals(geometry),p=pieceProperties(type);const tolerance=type.kind==='cylinder'?.002:2e-6;assert.ok(Math.abs(m.volume-p.volumeMm3)/p.volumeMm3<tolerance,type.id+' mesh volume agreement');near(m.cx,p.centerOfMassMm.x,1e-5);near(m.cy,p.centerOfMassMm.y,1e-5);near(m.cz,p.centerOfMassMm.z,1e-5);geometry.dispose();}});
+test('convex collision part volumes sum to the same mesh solid volume',()=>{for(const type of DEFAULT_CATALOG){let volume=0;for(const p of colliderParts(type)){if(p.kind==='cuboid')volume+=8*p.halfExtents.x*p.halfExtents.y*p.halfExtents.z;else if(p.kind==='cylinder')volume+=Math.PI*p.radius**2*2*p.halfHeight;else {const points=[];for(let i=0;i<p.vertices.length;i+=3)points.push(new Vector3(...p.vertices.slice(i,i+3)).multiplyScalar(1000));const hull=new ConvexGeometry(points);volume+=meshIntegrals(hull).volume*1e-9;hull.dispose();}}near(volume*1e9,pieceProperties(type).volumeMm3,.02);}});

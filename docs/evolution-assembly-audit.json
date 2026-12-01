@@ -1,0 +1,398 @@
+{
+  "diagnosticOnly": true,
+  "source": "examples/evolution-25-proof.json",
+  "report": [
+    {
+      "id": "ev-42-57",
+      "prefix": 22,
+      "checks": [
+        {
+          "id": "ev-piece-13",
+          "type": "P01",
+          "position": {
+            "x": -2.8414728585630655,
+            "y": 202.38307118415833,
+            "z": -0.6786183221265674
+          },
+          "insertion": false,
+          "obstacles": [
+            "ev-piece-12"
+          ],
+          "static": true,
+          "staticErrors": [],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P03",
+          "position": {
+            "x": -6.716715171933174,
+            "y": 217.36182272434235,
+            "z": 0.4125384730286896
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-15 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P07",
+          "position": {
+            "x": -9.413530118763447,
+            "y": 234.85180735588074,
+            "z": -0.4915590980090201
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-17 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        }
+      ]
+    },
+    {
+      "id": "ev-42-50",
+      "prefix": 13,
+      "checks": [
+        {
+          "id": "ev-piece-8",
+          "type": "P03",
+          "position": {
+            "x": -60.03020331263542,
+            "y": 22.343480959534645,
+            "z": 30.01977503299713
+          },
+          "insertion": false,
+          "obstacles": [
+            "ev-piece-6"
+          ],
+          "static": true,
+          "staticErrors": [],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P03",
+          "position": {
+            "x": 60.03021448850632,
+            "y": 22.343479096889496,
+            "z": 30.02026304602623
+          },
+          "insertion": false,
+          "obstacles": [
+            "ev-piece-7"
+          ],
+          "static": true,
+          "staticErrors": [],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "position": {
+            "x": -60.016412287950516,
+            "y": 59.820715337991714,
+            "z": 30.025526881217957
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-10 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P06",
+          "position": {
+            "x": 60.01625210046768,
+            "y": 59.820495545864105,
+            "z": 30.01384809613228
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-11 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P03",
+          "position": {
+            "x": -60.001060366630554,
+            "y": 97.30535000562668,
+            "z": 30.031902715563774
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-14 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P03",
+          "position": {
+            "x": 60.00097841024399,
+            "y": 97.30514883995056,
+            "z": 30.00718355178833
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-15 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P06",
+          "position": {
+            "x": -59.99942496418953,
+            "y": 134.7920000553131,
+            "z": 30.033349990844727
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-16 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P06",
+          "position": {
+            "x": 59.99860167503357,
+            "y": 134.79113578796387,
+            "z": 30.010158196091652
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-17 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P03",
+          "position": {
+            "x": -59.998806565999985,
+            "y": 172.28402197360992,
+            "z": 30.034275725483894
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-18 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P03",
+          "position": {
+            "x": 59.99765917658806,
+            "y": 172.28303849697113,
+            "z": 30.014142394065857
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-19 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P03",
+          "position": {
+            "x": -59.99777838587761,
+            "y": 187.27217614650726,
+            "z": 30.03457561135292
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-20 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P03",
+          "position": {
+            "x": 59.998054057359695,
+            "y": 187.27117776870728,
+            "z": 30.015606433153152
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-21 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        }
+      ]
+    },
+    {
+      "id": "ev-42-47",
+      "prefix": 18,
+      "checks": [
+        {
+          "id": "ev-piece-2",
+          "type": "P04",
+          "position": {
+            "x": -0.8642496541142464,
+            "y": 29.88802082836628,
+            "z": -1.2053875252604485
+          },
+          "insertion": false,
+          "obstacles": [
+            "ev-piece-1"
+          ],
+          "static": true,
+          "staticErrors": [],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P06",
+          "position": {
+            "x": -1.8963981419801712,
+            "y": 74.86356049776077,
+            "z": -3.3778881188482046
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-3 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P06",
+          "position": {
+            "x": -2.446359721943736,
+            "y": 134.84999537467957,
+            "z": -4.928833339363337
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-8 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "position": {
+            "x": -1.5782263362780213,
+            "y": 194.84126567840576,
+            "z": -3.030964406207204
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-10 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P03",
+          "position": {
+            "x": 0.5060689873062074,
+            "y": 232.3315143585205,
+            "z": -1.342644332908094
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-13 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P01",
+          "position": {
+            "x": -0.3394841041881591,
+            "y": 247.3149448633194,
+            "z": -0.8876981446519494
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-14 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P09",
+          "position": {
+            "x": -1.797216129489243,
+            "y": 269.8131203651428,
+            "z": 5.553076975047588
+          },
+          "insertion": true,
+          "obstacles": [],
+          "static": false,
+          "staticErrors": [
+            "ev-piece-15 has no certified planar support."
+          ],
+          "geometry": true,
+          "geometryErrors": []
+        }
+      ]
+    }
+  ]
+}

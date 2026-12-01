@@ -1,0 +1,36 @@
+{
+  "executedAt": "2026-12-01T19:44:00.199Z",
+  "node": "v22.23.2",
+  "tests": 213,
+  "passed": 213,
+  "failed": 0,
+  "productionBuild": true,
+  "distribution": {
+    "builtEntry": true,
+    "localAssets": [
+      "index-BBSQ6OAJ.css",
+      "index-Dsxfn4Qx.js",
+      "search-worker-Cl1dTf_9.js"
+    ],
+    "offlineDependencyReferences": true,
+    "validatedReferenceCounts": [
+      2,
+      3,
+      6,
+      12,
+      25,
+      25,
+      25,
+      50,
+      50,
+      50
+    ],
+    "evolutionEvidence": {
+      "algorithmVersion": "1.0.1",
+      "defaultConfigurationMatches": true,
+      "distinct25PieceBuilds": 3,
+      "accepted50PieceBuilds": 1
+    },
+    "totalBytes": 5414621
+  }
+}

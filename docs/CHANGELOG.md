@@ -1,0 +1,28 @@
+# Change log
+
+## 2.1 — Quick create and weighted evolutionary search
+
+- Added a separate Quick create tab with exact pieces per build and requested different builds as its primary inputs. Advanced retains the established generator and tools.
+- Added relative weights for height, width, stacking, shape variety, symmetry, novelty and steadiness, plus presets, effort budgets and optional repeatable seeds.
+- Added seeded populations with parent selection, crossover, mutation, elites and random immigrants. Geometry deduplication ignores paint and suppresses near-identical layouts.
+- Added conservative static, motion-probe and settled-prefix insertion screening before selection. Every accepted construction still requires the complete existing physical and assembly pipeline.
+- Retained completed results during pause/cancellation and report bounded-search shortfalls explicitly. Saved preferences remain separate from the Advanced brief.
+- Added per-result preference scores and lineage, responsive bounded report previews, and byte-stable persistence of validated settled rotations.
+- Added executed evolutionary benchmarks and full physical evidence; see EVOLUTION.md and TEST_RESULTS.md for measured configurations and limits.
+
+## 2.0 — exact inventory and color-aware construction
+
+- Added one authoritative100-piece,9-geometry,36-cell inventory JSON. Derived totals: red26,green25,yellow23,blue26. Dimensions/collision shapes remain unchanged.
+- Added enabled pools, stable individual IDs, disabled specimen ordering, profiles, explicit extra-set combination, imports/exports and original-stock restoration.
+- Added integer-flow preflight and bounded exact color search: global/cell bounds, monochrome, largest-remainder ratios, locks, position domains, adjacency, eleven coordinate patterns and scored preferences.
+- Added paged color enumeration, cancellation, checkpoints and honest finite-domain completion reporting.
+- Distinguished geometry/color/assembly uniqueness and grouped gallery variations by geometry.
+- Added physical-signature reuse for ordinary paint changes, with fresh inventory gates and current color assembly labels.
+- Added simultaneous reservations, unique physical allocation, remaining-stock generation and sequential group search.
+- Added inventory/color ranking objectives, color-specific BOM and printable text/swatch labels.
+- Added non-destructive migration and backups; imported reports remain historical until locally validated.
+- Extended regression coverage for stock boundaries, independent brute-force solver comparisons, reuse, migration, worker protocol, allocation and exports. Actual final results are in TEST_RESULTS.md.
+
+## 1.0
+
+Original parametric geometry, hollow arch compound colliders, Rapier dynamics, conservative static and vertical assembly checks, geometric generation, workspace, calibration and offline distribution. Those artifacts remain available separately.

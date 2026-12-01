@@ -1,0 +1,12 @@
+# Dependencies and generated build output
+node_modules/
+dist/
+
+# Local development experiments and credentials
+work/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db

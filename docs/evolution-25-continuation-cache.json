@@ -1,0 +1,2628 @@
+{
+  "sourceFile": "docs/evolution-25-six-proof-run.json",
+  "moduleSha256": "b03352fc83683586a006808d34da202a243fd1893a0c7aeaff5ce70475823356",
+  "manifest": [
+    {
+      "id": "ev-42-57",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":188.51048913486304,\\\"y\\\":15,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.1109258212149145,\\\"y\\\":60.02,\\\"z\\\":1.744304205849767},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.3400317419320347,\\\"y\\\":135.06000000000003,\\\"z\\\":-1.2083758693188427},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-62.71674761258066,\\\"y\\\":30,\\\"z\\\":-0.6485663540661335},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-64.81528988003731,\\\"y\\\":115.05999999999999,\\\"z\\\":0.11195866391062714},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-9.221086410805585,\\\"y\\\":235.14000000000007,\\\"z\\\":-0.4562294583767652},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":203.53048913486305,\\\"y\\\":10,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":29.935050343982876,\\\"y\\\":100.06,\\\"z\\\":-1.5407759908586738},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":90.95048913486302,\\\"y\\\":10,\\\"z\\\":21.92533331111074},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.1422566115856174,\\\"y\\\":180.08000000000004,\\\"z\\\":0.8434515058994296},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-62.71674761258066,\\\"y\\\":75.02,\\\"z\\\":-0.6485663540661335},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-94.57029560782017,\\\"y\\\":15,\\\"z\\\":1.6270911432802677},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":30.020000000000003,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":30.14339244745672,\\\"y\\\":45.02,\\\"z\\\":0.6014928873628378},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":30.93048913486302,\\\"y\\\":75.04,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":150.97048913486302,\\\"y\\\":15,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":173.49048913486303,\\\"y\\\":30,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":88.24388261862099,\\\"y\\\":45.02,\\\"z\\\":-0.9924750315025457},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.0645855106413367,\\\"y\\\":97.54,\\\"z\\\":0.6757934130728247},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-6.550029334053399,\\\"y\\\":217.62000000000006,\\\"z\\\":0.44469808861613314},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-64.55029560782016,\\\"y\\\":97.53999999999999,\\\"z\\\":1.6270911432802677},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-95.44423288345338,\\\"y\\\":45.02,\\\"z\\\":-0.46047615185379964},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.6967476125806575,\\\"y\\\":202.60000000000005,\\\"z\\\":-0.6485663540661335},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":90.95048913486302,\\\"y\\\":7.5,\\\"z\\\":-0.5946666888892651},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "4ee4b14a2a999159e01fb9c4d070f5ccc354dd7e288879fabf7f0e3ee02ac7f6",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P02",
+          "color": "green",
+          "position": {
+            "x": 0,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": 30.020000000000003,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 30.14339244745672,
+            "y": 45.02,
+            "z": 0.6014928873628378
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 30.93048913486302,
+            "y": 75.04,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P06",
+          "color": "red",
+          "position": {
+            "x": -1.1109258212149145,
+            "y": 60.02,
+            "z": 1.744304205849767
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 29.935050343982876,
+            "y": 100.06,
+            "z": -1.5407759908586738
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P01",
+          "color": "blue",
+          "position": {
+            "x": 90.95048913486302,
+            "y": 7.5,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P05",
+          "color": "green",
+          "position": {
+            "x": 88.24388261862099,
+            "y": 45.02,
+            "z": -0.9924750315025457
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -1.0645855106413367,
+            "y": 97.54,
+            "z": 0.6757934130728247
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "blue",
+          "position": {
+            "x": -2.3400317419320347,
+            "y": 135.06000000000003,
+            "z": -1.2083758693188427
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P09",
+          "color": "green",
+          "position": {
+            "x": 150.97048913486302,
+            "y": 15,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": -2.1422566115856174,
+            "y": 180.08000000000004,
+            "z": 0.8434515058994296
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P01",
+          "color": "green",
+          "position": {
+            "x": -2.6967476125806575,
+            "y": 202.60000000000005,
+            "z": -0.6485663540661335
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P05",
+          "color": "yellow",
+          "position": {
+            "x": 173.49048913486303,
+            "y": 30,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P03",
+          "color": "red",
+          "position": {
+            "x": -6.550029334053399,
+            "y": 217.62000000000006,
+            "z": 0.44469808861613314
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 188.51048913486304,
+            "y": 15,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": -9.221086410805585,
+            "y": 235.14000000000007,
+            "z": -0.4562294583767652
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P06",
+          "color": "blue",
+          "position": {
+            "x": -62.71674761258066,
+            "y": 30,
+            "z": -0.6485663540661335
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": -62.71674761258066,
+            "y": 75.02,
+            "z": -0.6485663540661335
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": -64.55029560782016,
+            "y": 97.53999999999999,
+            "z": 1.6270911432802677
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": -64.81528988003731,
+            "y": 115.05999999999999,
+            "z": 0.11195866391062714
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 203.53048913486305,
+            "y": 10,
+            "z": -0.5946666888892651
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": -94.57029560782017,
+            "y": 15,
+            "z": 1.6270911432802677
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": -95.44423288345338,
+            "y": 45.02,
+            "z": -0.46047615185379964
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 90.95048913486302,
+            "y": 10,
+            "z": 21.92533331111074
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        }
+      ],
+      "sourceStatus": "assembly-unproven",
+      "sourceCreatedAt": "2026-11-30T22:32:14.446Z",
+      "recordedNominalPosesSha256": "bc2717acc1fbe4aa8bbe5fd7d52d44b7ea1ae155668fb9b4dbd01873305a7d64",
+      "recordedNominalMetricsSha256": "a439094c7d4003c60e9fc81379a199e7ac836206c1da393874e587e1f122a11d",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    },
+    {
+      "id": "ev-42-50",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":135.08,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":60.04,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":135.08,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":60.04,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-27.52,\\\"y\\\":10,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-67.53999999999999,\\\"y\\\":10,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":27.52,\\\"y\\\":10,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":67.53999999999999,\\\"y\\\":10,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-102.55999999999999,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-15.01,\\\"y\\\":15,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":102.55999999999999,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":15.01,\\\"y\\\":15,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":30,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":172.60000000000002,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":187.62000000000003,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":22.52,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":7.5,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.03000000000001,\\\"y\\\":97.55999999999999,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":172.60000000000002,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":187.62000000000003,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":22.52,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":7.5,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.03000000000001,\\\"y\\\":97.55999999999999,\\\"z\\\":30.02},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-132.58,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":132.58,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "1e2fcc09d8a533f020f526099d099ea0fc6b9aa78dfca1bba0311ba09e8f16c3",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P05",
+          "color": "green",
+          "position": {
+            "x": 0,
+            "y": 30,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": -15.01,
+            "y": 15,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": 15.01,
+            "y": 15,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": -27.52,
+            "y": 10,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 27.52,
+            "y": 10,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 7.5,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P03",
+          "color": "red",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 7.5,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 22.52,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P03",
+          "color": "blue",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 22.52,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "blue",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 60.04,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P06",
+          "color": "red",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 60.04,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": -67.53999999999999,
+            "y": 10,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 67.53999999999999,
+            "y": 10,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P03",
+          "color": "red",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 97.55999999999999,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P03",
+          "color": "red",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 97.55999999999999,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 135.08,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P06",
+          "color": "blue",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 135.08,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 172.60000000000002,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 172.60000000000002,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -60.03000000000001,
+            "y": 187.62000000000003,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": 60.03000000000001,
+            "y": 187.62000000000003,
+            "z": 30.02
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": -102.55999999999999,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 102.55999999999999,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P02",
+          "color": "green",
+          "position": {
+            "x": -132.58,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": 132.58,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        }
+      ],
+      "sourceStatus": "assembly-unproven",
+      "sourceCreatedAt": "2026-11-30T22:33:26.382Z",
+      "recordedNominalPosesSha256": "7e23ead96bed089994d74f0b90a85d8a86af36093651041b278c2452d5c87063",
+      "recordedNominalMetricsSha256": "584fa5efc6cb9b2f05650c6f71d761f7101334db5582555f235b0b2a765f9fc6",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    },
+    {
+      "id": "ev-42-12",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-124.4333862441033,\\\"y\\\":15,\\\"z\\\":0.741124549135566},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":117.92507178023459,\\\"y\\\":15,\\\"z\\\":14.233274398446081},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-57.765567477494486,\\\"y\\\":45.02,\\\"z\\\":0.5467930879443884},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.253919304981835,\\\"y\\\":150.06000000000003,\\\"z\\\":-3.540769666805864},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":61.37874188467861,\\\"y\\\":210.08000000000004,\\\"z\\\":-3.7984672196209437},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":62.50703820891679,\\\"y\\\":90.04,\\\"z\\\":-2.1413843482732777},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":94.90828065067531,\\\"y\\\":30,\\\"z\\\":-12.452589056640864},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":95.40507178023459,\\\"y\\\":90.02,\\\"z\\\":-13.286725601553918},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-151.9533862441033,\\\"y\\\":10,\\\"z\\\":0.741124549135566},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-151.9533862441033,\\\"y\\\":10,\\\"z\\\":15.761124549135568},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-54.641121984347706,\\\"y\\\":130.08,\\\"z\\\":0.031926398724317795},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":1.2589937316253779,\\\"y\\\":40.04,\\\"z\\\":-0.39931621402502027},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":117.92507178023459,\\\"y\\\":10,\\\"z\\\":-13.286725601553918},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":95.14007750801744,\\\"y\\\":130.04,\\\"z\\\":-14.423074961081149},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":62.27443252250553,\\\"y\\\":15,\\\"z\\\":0.5467930879443884},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":63.06152920991183,\\\"y\\\":45.02,\\\"z\\\":-0.6493664883077145},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":64.23093947105112,\\\"y\\\":270.12,\\\"z\\\":-5.553202933073045},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":64.88828065067531,\\\"y\\\":300.14,\\\"z\\\":-12.452589056640864},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-109.41338624410331,\\\"y\\\":30,\\\"z\\\":0.741124549135566},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-57.765567477494486,\\\"y\\\":7.5,\\\"z\\\":0.5467930879443884},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":63.27755820870401,\\\"y\\\":247.60000000000005,\\\"z\\\":-3.176364581286908},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-55.43610095016659,\\\"y\\\":90.04,\\\"z\\\":-1.3708660338073972},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-56.89338624410332,\\\"y\\\":112.56,\\\"z\\\":0.741124549135566},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":2.254432522505522,\\\"y\\\":22.52,\\\"z\\\":0.5467930879443884},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "bcf763ef98d9a47aaa58553dcd5ecf6ba36c372db4f5e4015f61777a63a412a9",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": 0,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P01",
+          "color": "yellow",
+          "position": {
+            "x": 2.254432522505522,
+            "y": 22.52,
+            "z": 0.5467930879443884
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": 62.27443252250553,
+            "y": 15,
+            "z": 0.5467930879443884
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 63.06152920991183,
+            "y": 45.02,
+            "z": -0.6493664883077145
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P03",
+          "color": "red",
+          "position": {
+            "x": -57.765567477494486,
+            "y": 7.5,
+            "z": 0.5467930879443884
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": -57.765567477494486,
+            "y": 45.02,
+            "z": 0.5467930879443884
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": -55.43610095016659,
+            "y": 90.04,
+            "z": -1.3708660338073972
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P01",
+          "color": "blue",
+          "position": {
+            "x": -56.89338624410332,
+            "y": 112.56,
+            "z": 0.741124549135566
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": 62.50703820891679,
+            "y": 90.04,
+            "z": -2.1413843482732777
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "red",
+          "position": {
+            "x": 60.253919304981835,
+            "y": 150.06000000000003,
+            "z": -3.540769666805864
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P06",
+          "color": "yellow",
+          "position": {
+            "x": 61.37874188467861,
+            "y": 210.08000000000004,
+            "z": -3.7984672196209437
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": -54.641121984347706,
+            "y": 130.08,
+            "z": 0.031926398724317795
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 1.2589937316253779,
+            "y": 40.04,
+            "z": -0.39931621402502027
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P03",
+          "color": "blue",
+          "position": {
+            "x": 63.27755820870401,
+            "y": 247.60000000000005,
+            "z": -3.176364581286908
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P05",
+          "color": "yellow",
+          "position": {
+            "x": -109.41338624410331,
+            "y": 30,
+            "z": 0.741124549135566
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": 64.23093947105112,
+            "y": 270.12,
+            "z": -5.553202933073045
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": 64.88828065067531,
+            "y": 300.14,
+            "z": -12.452589056640864
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": -124.4333862441033,
+            "y": 15,
+            "z": 0.741124549135566
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P06",
+          "color": "blue",
+          "position": {
+            "x": 94.90828065067531,
+            "y": 30,
+            "z": -12.452589056640864
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": 95.40507178023459,
+            "y": 90.02,
+            "z": -13.286725601553918
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": 95.14007750801744,
+            "y": 130.04,
+            "z": -14.423074961081149
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": -151.9533862441033,
+            "y": 10,
+            "z": 0.741124549135566
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P07",
+          "color": "red",
+          "position": {
+            "x": -151.9533862441033,
+            "y": 10,
+            "z": 15.761124549135568
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P07",
+          "color": "red",
+          "position": {
+            "x": 117.92507178023459,
+            "y": 10,
+            "z": -13.286725601553918
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 117.92507178023459,
+            "y": 15,
+            "z": 14.233274398446081
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        }
+      ],
+      "sourceStatus": "robustness-rejected",
+      "sourceCreatedAt": "2026-11-30T22:33:50.641Z",
+      "recordedNominalPosesSha256": "803a23b190be4620d7d0e0d6d50bea147e8bb41c020471753c4dbfb849cfc919",
+      "recordedNominalMetricsSha256": "f32cf4f6a30470adbd4bbb5b75a3c617c3b55b932ecb3f6b4c1156d75bb22743",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    },
+    {
+      "id": "ev-42-47",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-112.58,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-52.52,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":82.69634295046329,\\\"y\\\":15,\\\"z\\\":-0.254823074117303},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":97.71634295046329,\\\"y\\\":15,\\\"z\\\":-0.254823074117303},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.5933871619403361,\\\"y\\\":195.08,\\\"z\\\":-2.857903893291951},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.889490706846118,\\\"y\\\":75.03999999999999,\\\"z\\\":-3.310820318385959},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.443981707841158,\\\"y\\\":135.06,\\\"z\\\":-4.802838178351522},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-90.32499427221715,\\\"y\\\":40.02,\\\"z\\\":-1.1363493595272305},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":155.25634295046328,\\\"y\\\":10,\\\"z\\\":-22.774823074117304},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":156.54598117209972,\\\"y\\\":10,\\\"z\\\":6.41746710203588},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":59.18090415958315,\\\"y\\\":100.06,\\\"z\\\":-1.516302143409848},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-0.8614417120814324,\\\"y\\\":30.02,\\\"z\\\":-1.1842535801231862},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-90.06,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":120.23634295046328,\\\"y\\\":15,\\\"z\\\":-0.254823074117303},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":59.291357353031636,\\\"y\\\":45.02,\\\"z\\\":2.111990582942963},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.8462183471769107,\\\"y\\\":270.14,\\\"z\\\":5.7693872515112155},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-135.10000000000002,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":121.52598117209969,\\\"y\\\":45.02,\\\"z\\\":6.41746710203588},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-67.54,\\\"y\\\":30,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":120.23634295046328,\\\"y\\\":30,\\\"z\\\":-22.774823074117304},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0.4756898090243342,\\\"y\\\":232.60000000000002,\\\"z\\\":-1.1459482792764906},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.02,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.176342950463294,\\\"y\\\":75.04,\\\"z\\\":-0.254823074117303},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-0.3776758231222629,\\\"y\\\":247.62000000000003,\\\"z\\\":-0.683518368378282},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "d232af9cb5cee0dd88c130a4d18845186016d42911b2fa7429e49e2d26671fca",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P01",
+          "color": "yellow",
+          "position": {
+            "x": 0,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": -0.8614417120814324,
+            "y": 30.02,
+            "z": -1.1842535801231862
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P06",
+          "color": "red",
+          "position": {
+            "x": -1.889490706846118,
+            "y": 75.03999999999999,
+            "z": -3.310820318385959
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": 60.02,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": 59.291357353031636,
+            "y": 45.02,
+            "z": 2.111990582942963
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P02",
+          "color": "blue",
+          "position": {
+            "x": 60.176342950463294,
+            "y": 75.04,
+            "z": -0.254823074117303
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 59.18090415958315,
+            "y": 100.06,
+            "z": -1.516302143409848
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": -2.443981707841158,
+            "y": 135.06,
+            "z": -4.802838178351522
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P08",
+          "color": "red",
+          "position": {
+            "x": -52.52,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "yellow",
+          "position": {
+            "x": -1.5933871619403361,
+            "y": 195.08,
+            "z": -2.857903893291951
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 82.69634295046329,
+            "y": 15,
+            "z": -0.254823074117303
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P05",
+          "color": "yellow",
+          "position": {
+            "x": -67.54,
+            "y": 30,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": 0.4756898090243342,
+            "y": 232.60000000000002,
+            "z": -1.1459482792764906
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P01",
+          "color": "red",
+          "position": {
+            "x": -0.3776758231222629,
+            "y": 247.62000000000003,
+            "z": -0.683518368378282
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": -1.8462183471769107,
+            "y": 270.14,
+            "z": 5.7693872515112155
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 97.71634295046329,
+            "y": 15,
+            "z": -0.254823074117303
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": -90.06,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 120.23634295046328,
+            "y": 15,
+            "z": -0.254823074117303
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": -90.32499427221715,
+            "y": 40.02,
+            "z": -1.1363493595272305
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P09",
+          "color": "yellow",
+          "position": {
+            "x": 121.52598117209969,
+            "y": 45.02,
+            "z": 6.41746710203588
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P08",
+          "color": "yellow",
+          "position": {
+            "x": -112.58,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P05",
+          "color": "green",
+          "position": {
+            "x": 120.23634295046328,
+            "y": 30,
+            "z": -22.774823074117304
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 155.25634295046328,
+            "y": 10,
+            "z": -22.774823074117304
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 156.54598117209972,
+            "y": 10,
+            "z": 6.41746710203588
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": -135.10000000000002,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        }
+      ],
+      "sourceStatus": "assembly-unproven",
+      "sourceCreatedAt": "2026-11-30T22:34:12.843Z",
+      "recordedNominalPosesSha256": "ba377031fb89209aeb3b0647e58089c1eae09af6c5fdfeb08dc043003087f115",
+      "recordedNominalMetricsSha256": "d3eecfc125f46ec3e3e316d209f78e5ae9c25cb587091b6e37bf3c3408606912",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    },
+    {
+      "id": "ev-42-45",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-121.08050320040437,\\\"y\\\":30.02,\\\"z\\\":1.825774671882391},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-59.85546554017812,\\\"y\\\":105.03999999999999,\\\"z\\\":1.5950353022664783},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-89.31900578323753,\\\"y\\\":30.02,\\\"z\\\":2.3177393563091755},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":52.52,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.256508975103498,\\\"y\\\":45.02,\\\"z\\\":1.4929180651903156},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.02,\\\"y\\\":30,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.4695701623335493,\\\"y\\\":220.14000000000004,\\\"z\\\":1.1993449263274678},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":133.71448397845032,\\\"y\\\":25.02,\\\"z\\\":-0.761687040142715},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":135.06000000000003,\\\"y\\\":10,\\\"z\\\":22.520000000000003},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":217.60000000000005,\\\"y\\\":10,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.1179506871849303,\\\"y\\\":90.04,\\\"z\\\":0.3086644850671294},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.76376959308982,\\\"y\\\":180.10000000000002,\\\"z\\\":0.7885338194668297},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0.2309959486126898,\\\"y\\\":120.06,\\\"z\\\":-0.5916239663958547},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-150.08000000000004,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":195.08000000000004,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":75.04,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":75.04,\\\"y\\\":30,\\\"z\\\":-22.52},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":75.04,\\\"y\\\":30,\\\"z\\\":22.52},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.474131371453405,\\\"y\\\":202.62000000000003,\\\"z\\\":2.4608239956200126},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-120.06000000000002,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-90.04,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.035126946121455,\\\"y\\\":150.08,\\\"z\\\":-1.3234567634761332},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-59.135014402568345,\\\"y\\\":75.02,\\\"z\\\":-2.366813657060266},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":135.06000000000003,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "0c49c258ec5c892a1626572c51a2ef371962fb1d42b58d151745f9702fc3082d",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P01",
+          "color": "yellow",
+          "position": {
+            "x": 0,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P06",
+          "color": "yellow",
+          "position": {
+            "x": -1.256508975103498,
+            "y": 45.02,
+            "z": 1.4929180651903156
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": -2.1179506871849303,
+            "y": 90.04,
+            "z": 0.3086644850671294
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P04",
+          "color": "red",
+          "position": {
+            "x": 0.2309959486126898,
+            "y": 120.06,
+            "z": -0.5916239663958547
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": -2.035126946121455,
+            "y": 150.08,
+            "z": -1.3234567634761332
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": -2.76376959308982,
+            "y": 180.10000000000002,
+            "z": 0.7885338194668297
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -1.474131371453405,
+            "y": 202.62000000000003,
+            "z": 2.4608239956200126
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": -2.4695701623335493,
+            "y": 220.14000000000004,
+            "z": 1.1993449263274678
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P08",
+          "color": "red",
+          "position": {
+            "x": 52.52,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "yellow",
+          "position": {
+            "x": -60.02,
+            "y": 30,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P02",
+          "color": "blue",
+          "position": {
+            "x": -59.135014402568345,
+            "y": 75.02,
+            "z": -2.366813657060266
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": -59.85546554017812,
+            "y": 105.03999999999999,
+            "z": 1.5950353022664783
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": 75.04,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": -90.04,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P01",
+          "color": "red",
+          "position": {
+            "x": 135.06000000000003,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": -89.31900578323753,
+            "y": 30.02,
+            "z": 2.3177393563091755
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 133.71448397845032,
+            "y": 25.02,
+            "z": -0.761687040142715
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P03",
+          "color": "green",
+          "position": {
+            "x": -120.06000000000002,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P08",
+          "color": "yellow",
+          "position": {
+            "x": -121.08050320040437,
+            "y": 30.02,
+            "z": 1.825774671882391
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": 195.08000000000004,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": -150.08000000000004,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P05",
+          "color": "green",
+          "position": {
+            "x": 75.04,
+            "y": 30,
+            "z": 22.52
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 217.60000000000005,
+            "y": 10,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 135.06000000000003,
+            "y": 10,
+            "z": 22.520000000000003
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P05",
+          "color": "yellow",
+          "position": {
+            "x": 75.04,
+            "y": 30,
+            "z": -22.52
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        }
+      ],
+      "sourceStatus": "robust-and-assembly-validated",
+      "sourceCreatedAt": "2026-11-30T22:36:44.568Z",
+      "recordedNominalPosesSha256": "aa31dad790c39d928ea6dabfc7977100edf2b02476fa0a0fc87202ad708334d1",
+      "recordedNominalMetricsSha256": "d459d898f5a70e79447ef9bf86e8906474853bf41603dd40773fc0da1ec2d833",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    },
+    {
+      "id": "ev-42-53",
+      "initialPhysicalSignature": "blocklab-physical-v2:{\"engine\":\"blocklab-1.0.0 / rapier-0.19.3\",\"physics\":{\"angularVelocityRadS\":0.025,\"contactToleranceMm\":0.35,\"density\":650,\"dimensionErrorMm\":0.1,\"displacementMm\":1.5,\"dt\":0.008333333333333333,\"duration\":10,\"friction\":0.45,\"frictionVariation\":0.15,\"gravity\":9.81,\"massVariation\":0.05,\"minimumMarginMm\":0.3,\"penetrationMm\":0.08,\"positionErrorMm\":0.15,\"restitution\":0.02,\"robustPassRate\":1,\"robustTrials\":3,\"rotationDeg\":2,\"rotationErrorDeg\":0.15,\"seed\":42,\"solverIterations\":12,\"tableFriction\":0.4,\"tableInclineDeg\":0,\"velocityMmS\":1},\"pieces\":[\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":105.78099421676248,\\\"y\\\":30.02,\\\"z\\\":2.3177393563091755},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":57.98690009813756,\\\"y\\\":90.06,\\\"z\\\":2.1950446810573343},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"openingRadius\\\":20,\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":15},\\\"kind\\\":\\\"arch\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":82.54,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-1.889490706846118,\\\"y\\\":75.03999999999999,\\\"z\\\":-3.310820318385959},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-59.72389645509423,\\\"y\\\":120.04,\\\"z\\\":0.45291642509400853},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":15,\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":30},\\\"kind\\\":\\\"cylinder\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.574491000995046,\\\"y\\\":60.02,\\\"z\\\":-1.4920178599655631},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-105.8794852732122,\\\"y\\\":40.02,\\\"z\\\":-2.6283672194927936},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-2.884929497726262,\\\"y\\\":115.05999999999999,\\\"z\\\":-4.256929620355368},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":166.38963822163643,\\\"y\\\":10,\\\"z\\\":-28.347709823846817},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"radius\\\":20,\\\"x\\\":40,\\\"y\\\":20,\\\"z\\\":15},\\\"kind\\\":\\\"semicircle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.02,\\\"y\\\":10,\\\"z\\\":-37.52},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-0.8614417120814324,\\\"y\\\":30.02,\\\"z\\\":-1.1842535801231862},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-105.61449100099505,\\\"y\\\":15,\\\"z\\\":-1.4920178599655631},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":135.08,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":59.291357353031636,\\\"y\\\":45.02,\\\"z\\\":2.111990582942963},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-61.192438979148875,\\\"y\\\":165.06000000000003,\\\"z\\\":6.905822044983506},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":136.36963822163642,\\\"y\\\":45.02,\\\"z\\\":6.672290176153183},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":166.38963822163643,\\\"y\\\":15,\\\"z\\\":6.672290176153183},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-158.76329341113566,\\\"y\\\":45.02,\\\"z\\\":-0.3067153075709941},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":30,\\\"y\\\":60,\\\"z\\\":15},\\\"kind\\\":\\\"triangle\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-83.09449100099505,\\\"y\\\":30,\\\"z\\\":-1.4920178599655631},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":105.06,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":57.250350952222945,\\\"y\\\":67.54,\\\"z\\\":3.0248779188841586},\\\"rotation\\\":{\\\"w\\\":0.7071067811865476,\\\"x\\\":0,\\\"y\\\":0.7071067811865475,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-60.02,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":60,\\\"y\\\":30,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":60.02,\\\"y\\\":15,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":0.7071067811865475,\\\"x\\\":0,\\\"y\\\":-0.7071067811865476,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":-165.63449100099504,\\\"y\\\":7.5,\\\"z\\\":-1.4920178599655631},\\\"rotation\\\":{\\\"w\\\":6.123233995736766e-17,\\\"x\\\":0,\\\"y\\\":1,\\\"z\\\":0}}\",\"{\\\"dimensions\\\":null,\\\"geometry\\\":{\\\"colorMassGrams\\\":null,\\\"colorMaterials\\\":null,\\\"colorPhysicalProperties\\\":null,\\\"dimensions\\\":{\\\"x\\\":90,\\\"y\\\":15,\\\"z\\\":30},\\\"kind\\\":\\\"box\\\",\\\"massGrams\\\":null,\\\"material\\\":null,\\\"physicalOverrides\\\":null},\\\"material\\\":null,\\\"measuredMassGrams\\\":null,\\\"measuredMassKg\\\":null,\\\"physicalOverrides\\\":null,\\\"position\\\":{\\\"x\\\":0,\\\"y\\\":7.5,\\\"z\\\":0},\\\"rotation\\\":{\\\"w\\\":1,\\\"x\\\":0,\\\"y\\\":0,\\\"z\\\":0}}\"]}",
+      "initialPhysicalSignatureSha256": "92d3784bdd3a75f6b16c7c9037c01b343b767efd51bd06bf953e8a29d3eca5db",
+      "initialInstances": [
+        {
+          "id": "ev-piece-1",
+          "type": "P01",
+          "color": "yellow",
+          "position": {
+            "x": 0,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-2",
+          "type": "P04",
+          "color": "green",
+          "position": {
+            "x": -0.8614417120814324,
+            "y": 30.02,
+            "z": -1.1842535801231862
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-3",
+          "type": "P06",
+          "color": "red",
+          "position": {
+            "x": -1.889490706846118,
+            "y": 75.03999999999999,
+            "z": -3.310820318385959
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-4",
+          "type": "P02",
+          "color": "red",
+          "position": {
+            "x": 60.02,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-5",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": 59.291357353031636,
+            "y": 45.02,
+            "z": 2.111990582942963
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-6",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": -2.884929497726262,
+            "y": 115.05999999999999,
+            "z": -4.256929620355368
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-7",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": 57.250350952222945,
+            "y": 67.54,
+            "z": 3.0248779188841586
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-8",
+          "type": "P02",
+          "color": "blue",
+          "position": {
+            "x": -60.02,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-9",
+          "type": "P08",
+          "color": "red",
+          "position": {
+            "x": 57.98690009813756,
+            "y": 90.06,
+            "z": 2.1950446810573343
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-10",
+          "type": "P06",
+          "color": "green",
+          "position": {
+            "x": -60.574491000995046,
+            "y": 60.02,
+            "z": -1.4920178599655631
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-11",
+          "type": "P06",
+          "color": "yellow",
+          "position": {
+            "x": -59.72389645509423,
+            "y": 120.04,
+            "z": 0.45291642509400853
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-12",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 82.54,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-13",
+          "type": "P05",
+          "color": "yellow",
+          "position": {
+            "x": -83.09449100099505,
+            "y": 30,
+            "z": -1.4920178599655631
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-14",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": -61.192438979148875,
+            "y": 165.06000000000003,
+            "z": 6.905822044983506
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-15",
+          "type": "P03",
+          "color": "yellow",
+          "position": {
+            "x": 105.06,
+            "y": 7.5,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-16",
+          "type": "P08",
+          "color": "green",
+          "position": {
+            "x": 105.78099421676248,
+            "y": 30.02,
+            "z": 2.3177393563091755
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-17",
+          "type": "P04",
+          "color": "blue",
+          "position": {
+            "x": -105.61449100099505,
+            "y": 15,
+            "z": -1.4920178599655631
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-18",
+          "type": "P07",
+          "color": "blue",
+          "position": {
+            "x": -105.8794852732122,
+            "y": 40.02,
+            "z": -2.6283672194927936
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-19",
+          "type": "P04",
+          "color": "yellow",
+          "position": {
+            "x": 135.08,
+            "y": 15,
+            "z": 0
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-20",
+          "type": "P09",
+          "color": "yellow",
+          "position": {
+            "x": 136.36963822163642,
+            "y": 45.02,
+            "z": 6.672290176153183
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865476,
+            "z": 0,
+            "w": -0.7071067811865475
+          }
+        },
+        {
+          "id": "ev-piece-21",
+          "type": "P01",
+          "color": "red",
+          "position": {
+            "x": -165.63449100099504,
+            "y": 7.5,
+            "z": -1.4920178599655631
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        },
+        {
+          "id": "ev-piece-22",
+          "type": "P09",
+          "color": "blue",
+          "position": {
+            "x": 166.38963822163643,
+            "y": 15,
+            "z": 6.672290176153183
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-23",
+          "type": "P05",
+          "color": "green",
+          "position": {
+            "x": -158.76329341113566,
+            "y": 45.02,
+            "z": -0.3067153075709941
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "w": 1
+          }
+        },
+        {
+          "id": "ev-piece-24",
+          "type": "P07",
+          "color": "green",
+          "position": {
+            "x": 166.38963822163643,
+            "y": 10,
+            "z": -28.347709823846817
+          },
+          "rotation": {
+            "x": 0,
+            "y": 0.7071067811865475,
+            "z": 0,
+            "w": 0.7071067811865476
+          }
+        },
+        {
+          "id": "ev-piece-25",
+          "type": "P07",
+          "color": "yellow",
+          "position": {
+            "x": 60.02,
+            "y": 10,
+            "z": -37.52
+          },
+          "rotation": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "w": 6.123233995736766e-17
+          }
+        }
+      ],
+      "sourceStatus": "robust-and-assembly-validated",
+      "sourceCreatedAt": "2026-11-30T22:38:45.567Z",
+      "recordedNominalPosesSha256": "9a1b22b8e055a01a8b0b2bae1c753e1e9f8105c6f9546857a91e8a2863dcfdd9",
+      "recordedNominalMetricsSha256": "28d922097dc5c03f28db5dae93c7cb0497dee0e5d69a6beb95077530b0295b43",
+      "settings": {
+        "gravity": 9.81,
+        "density": 650,
+        "friction": 0.45,
+        "tableFriction": 0.4,
+        "restitution": 0.02,
+        "dt": 0.008333333333333333,
+        "duration": 10,
+        "solverIterations": 12,
+        "displacementMm": 1.5,
+        "rotationDeg": 2,
+        "velocityMmS": 1,
+        "angularVelocityRadS": 0.025,
+        "penetrationMm": 0.08,
+        "contactToleranceMm": 0.35,
+        "minimumMarginMm": 0.3,
+        "robustTrials": 3,
+        "robustPassRate": 1,
+        "positionErrorMm": 0.15,
+        "rotationErrorDeg": 0.15,
+        "dimensionErrorMm": 0.1,
+        "frictionVariation": 0.15,
+        "massVariation": 0.05,
+        "tableInclineDeg": 0,
+        "seed": 42
+      }
+    }
+  ]
+}

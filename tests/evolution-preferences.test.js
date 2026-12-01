@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DEFAULT_CATALOG} from '../src/catalog.js';
+import {DEFAULT_PHYSICS} from '../src/physics.js';
+import {saveProjectV2,loadProjectV2,prepareImportedProject} from '../src/project-store.js';
+import {sanitizeProject} from '../src/persistence.js';
+import {DEFAULT_EVOLUTION_CONFIG} from '../src/evolution.js';
+import {QUICK_WEIGHTS} from '../src/evolution-ui.js';
+const project=()=>({catalog:structuredClone(DEFAULT_CATALOG),instances:[],settings:structuredClone(DEFAULT_PHYSICS),config:{count:6,mode:'procedural',category:'tower'},quickConfig:{count:50,targetResults:4,seed:137,repeatSeed:true,effort:'thorough',weights:{height:80,width:0,stacking:10,shapeVariety:0,symmetry:0,novelty:5,stability:5}},quickLastRun:{stats:{stage:'Complete',accepted:2},reason:'budget',config:{count:50}},gallery:[],inventoryVersion:'2.0'});
+test('recommended UI weights and engine weights use the same defaults',()=>assert.deepEqual(QUICK_WEIGHTS,DEFAULT_EVOLUTION_CONFIG.weights));
+test('quick preferences survive save/reload separately from the existing advanced brief',()=>{const data=new Map(),storage={getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)},p=project();saveProjectV2(p,storage);const loaded=loadProjectV2(storage);assert.deepEqual(loaded.quickConfig,p.quickConfig);assert.deepEqual(loaded.quickLastRun,p.quickLastRun);assert.equal(loaded.config.count,6);assert.equal(loaded.config.category,'tower');assert.deepEqual(prepareImportedProject(p).quickConfig,p.quickConfig)});
+test('invalid imported quick controls are rejected without interpreting strings as weights',()=>{for(const alter of [p=>p.quickConfig.count='50',p=>p.quickConfig.weights.height=-1,p=>p.quickConfig.weights.width=Infinity,p=>p.quickConfig.weights.width=101,p=>p.quickConfig.repeatSeed='yes',p=>p.quickConfig.effort='unbounded']){const p=project();alter(p);assert.throws(()=>sanitizeProject(p),/Quick|Preference|Repeat|Unknown quick/i)}});

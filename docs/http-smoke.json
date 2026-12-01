@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-12-01T19:44:09.255Z",
+  "origin": "http://127.0.0.1:5177",
+  "entry": 200,
+  "assets": [
+    {
+      "path": "/assets/index-Dsxfn4Qx.js",
+      "status": 200,
+      "bytes": 3030997,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/assets/index-BBSQ6OAJ.css",
+      "status": 200,
+      "bytes": 21354,
+      "contentType": "text/css; charset=utf-8"
+    },
+    {
+      "path": "/assets/search-worker-Cl1dTf_9.js",
+      "status": 200,
+      "bytes": 2362270,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "/examples.json",
+      "status": 200,
+      "bytes": 1748993,
+      "contentType": "application/json"
+    }
+  ],
+  "missingFile": 404
+}

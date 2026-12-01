@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+const file=new URL('../src/main.js',import.meta.url);let s=fs.readFileSync(file,'utf8');
+function fix(before,after){if(s.includes(before))s=s.replace(before,()=>after);else if(!s.includes(after))throw Error('Missing fragment: '+before.slice(0,100))}
+s=s.replace(/\$+\('\.rail button'\)\.forEach/g,()=>"$$('.rail button').forEach");
+fix("['minChanges','Minimum recolor changes'],['uniqueGeometry','Unique geometric discoveries'],['colorVariations','Color variation count']",'');
+fix("function available(type,color)","function displayPool(){try{return getPool(true)}catch{return effectiveCatalog(state.catalog)}}\nfunction available(type,color)");
+fix("const el=$('#side-content'),pool=getPool(true);", "const el=$('#side-content'),pool=displayPool();");
+fix("const n=state.config.count??state.config.minCount??2,result=", "if(state.constructionMode==='simultaneous'&&state.reservationConflict?.length){el.textContent=state.reservationConflict.join('; ');return {passed:false,complete:true,errors:state.reservationConflict}}const n=state.config.count??state.config.minCount??2,result=");
+const a=s.indexOf('function onInventoryChanged('),b=s.indexOf("\n$('#app').innerHTML",a);if(a<0||b<0)throw Error('Inventory revision handler missing');
+s=s.slice(0,a)+`function onInventoryChanged(catalog,profile){stopSimulation();state.catalog=catalog;state.inventoryProfile=profile;state.catalog.forEach(t=>{t.inventoryVersion=INVENTORY_VERSION;t.inventoryOrigin=profile.origin});state.checkpoint=null;state.colorCheckpoint=null;state.revision++;const allocation=allocationSummary(state.catalog,state.reservations);state.reservationConflict=allocation.passed?[]:allocation.errors;const pool=effectiveCatalog(state.catalog);if(state.validation){state.validation=reusePhysicalValidation(state.validation,state.instances,pool,state.settings);if(state.constructionMode==='simultaneous'&&state.reservationConflict.length){state.validation.passed=false;state.validation.status='shared-inventory-conflict';const gate=state.validation.gates?.find(g=>g.id==='inventory');if(gate){gate.passed=false;gate.detail=state.reservationConflict.join('; ')}}}for(const r of state.gallery){if(r.validation)r.validation=reusePhysicalValidation(r.validation,r.instances,pool,state.settings);r.inventoryValidation=inventoryCheck(r.instances,pool);r.inventoryStatus=r.inventoryValidation.passed?'valid':'inventory-invalid'}viewport.setInstances(state.instances,state.catalog);renderAll();persist();return true}\n`+s.slice(b);
+fix("inventoryCheck,effectiveCatalog,allocatePhysicalIds,physicalPieceRegister", "inventoryCheck,effectiveCatalog,allocatePhysicalIds,allocationSummary,physicalPieceRegister");
+fix("getPool,generate,refreshViewport", "getPool:displayPool,generate,refreshViewport");
+fix("state.config.typeRules={}}state.activeRecordId=r.id;", "state.config.typeRules={}}state.activeRecordId=r.id;");
+// Initialize reservation conflict status before any display or generation starts.
+fix("try{const initialAllocation=sceneAllocation(state.instances);", "try{const reservationStatus=allocationSummary(state.catalog,state.reservations);state.reservationConflict=reservationStatus.passed?[]:reservationStatus.errors;const initialAllocation=sceneAllocation(state.instances);");
+fs.writeFileSync(file,s);

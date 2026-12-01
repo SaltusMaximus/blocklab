@@ -1,0 +1,174 @@
+{
+  "superseded": true,
+  "diagnosticScope": "Audit of pre-final sampled support trees. The final quick sampler does not use arches as bearing parents. No full physical acceptance is asserted by these rows.",
+  "kind": "support-parent-audit",
+  "createdAt": "2026-11-30T22:26:34.466Z",
+  "physicalValidationPerformed": false,
+  "source": "docs/evolution-benchmark-plan.json",
+  "rows": [
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "quick",
+      "id": "ev-11-12",
+      "decoded": true,
+      "bearingByKind": {
+        "arch": 2,
+        "cylinder": 2,
+        "box": 13
+      },
+      "archBearingChildren": 2,
+      "heightMm": 420.24
+    },
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "quick",
+      "id": "ev-11-1",
+      "decoded": true,
+      "bearingByKind": {
+        "arch": 2,
+        "cylinder": 2,
+        "box": 13
+      },
+      "archBearingChildren": 2,
+      "heightMm": 360.2
+    },
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "quick",
+      "id": "ev-11-19",
+      "decoded": true,
+      "bearingByKind": {
+        "arch": 3,
+        "box": 13,
+        "cylinder": 2
+      },
+      "archBearingChildren": 3,
+      "heightMm": 270.14000000000004
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "quick",
+      "id": "ev-42-15",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 12,
+        "cylinder": 2
+      },
+      "archBearingChildren": 0,
+      "heightMm": 135.06
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "quick",
+      "id": "ev-42-21",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 12,
+        "cylinder": 5,
+        "arch": 1
+      },
+      "archBearingChildren": 1,
+      "heightMm": 345.18
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "quick",
+      "id": "ev-42-19",
+      "decoded": true,
+      "bearingByKind": {
+        "arch": 3,
+        "cylinder": 3,
+        "box": 7
+      },
+      "archBearingChildren": 3,
+      "heightMm": 350.19999999999993
+    },
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "balanced",
+      "id": "ev-11-27",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 17,
+        "cylinder": 1
+      },
+      "archBearingChildren": 0,
+      "heightMm": 450.3599999999999
+    },
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "balanced",
+      "id": "ev-11-53",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 16,
+        "cylinder": 1
+      },
+      "archBearingChildren": 0,
+      "heightMm": 420.3399999999999
+    },
+    {
+      "count": 25,
+      "seed": 11,
+      "effort": "balanced",
+      "id": "ev-11-46",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 16,
+        "cylinder": 1
+      },
+      "archBearingChildren": 0,
+      "heightMm": 425.3399999999999
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "balanced",
+      "id": "ev-42-62",
+      "decoded": true,
+      "bearingByKind": {
+        "box": 13,
+        "arch": 4,
+        "cylinder": 2
+      },
+      "archBearingChildren": 4,
+      "heightMm": 435.28
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "balanced",
+      "id": "ev-42-57",
+      "decoded": true,
+      "bearingByKind": {
+        "cylinder": 5,
+        "box": 9,
+        "arch": 4
+      },
+      "archBearingChildren": 4,
+      "heightMm": 495.25999999999993
+    },
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "balanced",
+      "id": "ev-42-37",
+      "decoded": true,
+      "bearingByKind": {
+        "cylinder": 6,
+        "box": 10,
+        "arch": 3
+      },
+      "archBearingChildren": 3,
+      "heightMm": 480.2199999999999
+    }
+  ]
+}

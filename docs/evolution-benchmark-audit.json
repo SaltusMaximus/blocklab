@@ -1,0 +1,2328 @@
+{
+  "superseded": true,
+  "diagnosticScope": "Pre-final-planning diagnostic. It motivated adding the independent static gate before evolutionary parent selection. This is not the final algorithm comparison or physical acceptance evidence.",
+  "kind": "planning-only-evolution",
+  "createdAt": "2026-11-30T22:19:16.841Z",
+  "settings": {
+    "gravity": 9.81,
+    "density": 650,
+    "friction": 0.45,
+    "tableFriction": 0.4,
+    "restitution": 0.02,
+    "dt": 0.008333333333333333,
+    "duration": 10,
+    "solverIterations": 12,
+    "displacementMm": 1.5,
+    "rotationDeg": 2,
+    "velocityMmS": 1,
+    "angularVelocityRadS": 0.025,
+    "penetrationMm": 0.08,
+    "contactToleranceMm": 0.35,
+    "minimumMarginMm": 0.3,
+    "robustTrials": 3,
+    "robustPassRate": 1,
+    "positionErrorMm": 0.15,
+    "rotationErrorDeg": 0.15,
+    "dimensionErrorMm": 0.1,
+    "frictionVariation": 0.15,
+    "massVariation": 0.05,
+    "tableInclineDeg": 0,
+    "seed": 42
+  },
+  "physicalValidationPerformed": false,
+  "interpretation": "These are real randomized evolutionary plans and real inventory/static screens. No nominal, Monte Carlo or assembly releases were performed, and no candidate is physically accepted by this planning benchmark.",
+  "runs": [
+    {
+      "count": 25,
+      "seed": 42,
+      "effort": "quick",
+      "config": {
+        "count": 25,
+        "targetResults": 3,
+        "seed": 42,
+        "effort": "quick",
+        "weights": {
+          "height": 20,
+          "width": 10,
+          "stacking": 20,
+          "shapeVariety": 15,
+          "symmetry": 5,
+          "novelty": 20,
+          "stability": 10
+        },
+        "population": 8,
+        "generations": 3,
+        "physicsBudget": 3,
+        "maxHeightMm": 500,
+        "maxWidthMm": 400,
+        "maxDepthMm": 400,
+        "mutationRate": 0.28,
+        "crossoverRate": 0.85,
+        "eliteCount": 1,
+        "immigrantCount": 2,
+        "resumable": false
+      },
+      "elapsedMs": 6644.3175,
+      "stats": {
+        "algorithmVersion": "1.0.0",
+        "phase": "planning",
+        "generation": 3,
+        "generations": 3,
+        "candidates": 24,
+        "generated": 24,
+        "evaluated": 24,
+        "screened": 24,
+        "screenRejected": 0,
+        "decodeRejected": 0,
+        "duplicates": 2,
+        "crossovers": 7,
+        "mutations": 76,
+        "immigrants": 4,
+        "physicalChecks": 0,
+        "accepted": 0,
+        "validated": 0,
+        "bestScore": 0.5855723941022426,
+        "stage": "Bounded evolutionary planning complete",
+        "complete": true,
+        "partial": false,
+        "cancelled": false,
+        "resumable": false,
+        "elapsedMs": 1758,
+        "uniqueGeometries": 22
+      },
+      "candidateCount": 22,
+      "uniqueGeometries": 22,
+      "bestFitness": 0.5855723941022426,
+      "medianTopHeightMm": 345.18,
+      "meanTopStackedFraction": 0.68,
+      "meanTopContactComponent": 0.4133333333333334,
+      "bestCandidates": [
+        {
+          "id": "ev-42-15",
+          "fitness": {
+            "total": 0.5855723941022426,
+            "features": {
+              "height": 0.6924023377422331,
+              "width": 0.7647612326511409,
+              "stacking": 0.36000000000000004,
+              "shapeVariety": 0.8888888888888888,
+              "symmetry": 1,
+              "novelty": 0.27641234977674245,
+              "stability": 0.6,
+              "details": {
+                "heightMm": 135.06,
+                "widthMm": 390.12000000000006,
+                "depthMm": 110.02000000000001,
+                "stackedFraction": 0.56,
+                "largestConnectedFraction": 0.16,
+                "cohesionModel": "Certified support-tree component, not all physical contacts",
+                "components": 11,
+                "types": 8,
+                "minimumMarginMm": 7.5
+              }
+            },
+            "weights": {
+              "height": 20,
+              "width": 10,
+              "stacking": 20,
+              "shapeVariety": 15,
+              "symmetry": 5,
+              "novelty": 20,
+              "stability": 10
+            },
+            "weightTotal": 100,
+            "mode": "weighted-mean",
+            "optimal": false
+          },
+          "genome": {
+            "id": "ev-42-15",
+            "parents": [],
+            "origin": "immigrant",
+            "mutationCount": 0,
+            "stackBias": 0.7888858742080629,
+            "spread": 0.5791624039411545,
+            "flatBias": 0.8944953575264663,
+            "symmetry": 0.8966871676966548,
+            "randomKey": 0.7892105591017753,
+            "slots": [
+              {
+                "type": "P03",
+                "yaw": 0,
+                "priority": 0.8647570237517357,
+                "anchor": 0.35515956464223564,
+                "placement": 0.3619247393216938,
+                "side": 0.05187187879346311,
+                "offsetX": 0.9965308988466859,
+                "offsetZ": 0.26409931806847453,
+                "repair": 0.40585494227707386
+              },
+              {
+                "type": "P02",
+                "yaw": 1,
+                "priority": 0.290571475867182,
+                "anchor": 0.6719011038076133,
+                "placement": 0.6563070539850742,
+                "side": 0.31293201725929976,
+                "offsetX": 0.6352754607796669,
+                "offsetZ": 0.611956222448498,
+                "repair": 0.865460681496188
+              },
+              {
+                "type": "P07",
+                "yaw": 3,
+                "priority": 0.010794691042974591,
+                "anchor": 0.8282414181157947,
+                "placement": 0.5099642539862543,
+                "side": 0.25914695649407804,
+                "offsetX": 0.8318559855688363,
+                "offsetZ": 0.7510959955397993,
+                "repair": 0.5977656785398722
+              },
+              {
+                "type": "P01",
+                "yaw": 0,
+                "priority": 0.6863637601491064,
+                "anchor": 0.35054592811502516,
+                "placement": 0.5785331213846803,
+                "side": 0.9472060590051115,
+                "offsetX": 0.46688255900517106,
+                "offsetZ": 0.4939759038388729,
+                "repair": 0.8739695795811713
+              },
+              {
+                "type": "P04",
+                "yaw": 1,
+                "priority": 0.5149228293448687,
+                "anchor": 0.28295840276405215,
+                "placement": 0.810875705908984,
+                "side": 0.07898969086818397,
+                "offsetX": 0.0828357229474932,
+                "offsetZ": 0.5249260794371367,
+                "repair": 0.8329590812791139
+              },
+              {
+                "type": "P03",
+                "yaw": 2,
+                "priority": 0.803448737366125,
+                "anchor": 0.08443647855892777,
+                "placement": 0.4886173459235579,
+                "side": 0.9809836682397872,
+                "offsetX": 0.06423906632699072,
+                "offsetZ": 0.27528323233127594,
+                "repair": 0.1982902572490275
+              },
+              {
+                "type": "P02",
+                "yaw": 2,
+                "priority": 0.9032058408483863,
+                "anchor": 0.8382542280014604,
+                "placement": 0.53309575188905,
+                "side": 0.7700178567320108,
+                "offsetX": 0.06111524882726371,
+                "offsetZ": 0.10130958980880678,
+                "repair": 0.3811295854393393
+              },
+              {
+                "type": "P02",
+                "yaw": 3,
+                "priority": 0.7197942612692714,
+                "anchor": 0.007162518333643675,
+                "placement": 0.4957699791993946,
+                "side": 0.5310644190758467,
+                "offsetX": 0.24343564081937075,
+                "offsetZ": 0.18475030292756855,
+                "repair": 0.1942950659431517
+              },
+              {
+                "type": "P07",
+                "yaw": 1,
+                "priority": 0.3905470138415694,
+                "anchor": 0.9873864338733256,
+                "placement": 0.03929085028357804,
+                "side": 0.19397799065336585,
+                "offsetX": 0.6511181255336851,
+                "offsetZ": 0.15762277250178158,
+                "repair": 0.8144637988880277
+              },
+              {
+                "type": "P02",
+                "yaw": 3,
+                "priority": 0.0005772216245532036,
+                "anchor": 0.07355886488221586,
+                "placement": 0.6497646905481815,
+                "side": 0.8360283912625164,
+                "offsetX": 0.9351703200954944,
+                "offsetZ": 0.10878097685053945,
+                "repair": 0.3177998859900981
+              },
+              {
+                "type": "P09",
+                "yaw": 0,
+                "priority": 0.4221747908741236,
+                "anchor": 0.08785197930410504,
+                "placement": 0.4840378558728844,
+                "side": 0.22740233060903847,
+                "offsetX": 0.6693817970808595,
+                "offsetZ": 0.182110495865345,
+                "repair": 0.8780816628132015
+              },
+              {
+                "type": "P01",
+                "yaw": 1,
+                "priority": 0.9605215284973383,
+                "anchor": 0.5453420830890536,
+                "placement": 0.5183321714866906,
+                "side": 0.14670277433469892,
+                "offsetX": 0.6702076948713511,
+                "offsetZ": 0.8059042855165899,
+                "repair": 0.14049912872724235
+              },
+              {
+                "type": "P02",
+                "yaw": 2,
+                "priority": 0.3234543916769326,
+                "anchor": 0.7900795452296734,
+                "placement": 0.8184731889050454,
+                "side": 0.24140190915204585,
+                "offsetX": 0.32854541996493936,
+                "offsetZ": 0.8711229301989079,
+                "repair": 0.20795234246179461
+              },
+              {
+                "type": "P09",
+                "yaw": 3,
+                "priority": 0.24742184532806277,
+                "anchor": 0.9937539645470679,
+                "placement": 0.766487110638991,
+                "side": 0.23227426339872181,
+                "offsetX": 0.29380722157657146,
+                "offsetZ": 0.1956839761696756,
+                "repair": 0.09339834237471223
+              },
+              {
+                "type": "P01",
+                "yaw": 0,
+                "priority": 0.9655367089435458,
+                "anchor": 0.12107738223858178,
+                "placement": 0.3459693598560989,
+                "side": 0.8393770882394165,
+                "offsetX": 0.7817397615872324,
+                "offsetZ": 0.9221117002889514,
+                "repair": 0.531753315590322
+              },
+              {
+                "type": "P02",
+                "yaw": 2,
+                "priority": 0.6447072885930538,
+                "anchor": 0.8960876420605928,
+                "placement": 0.5529615958221257,
+                "side": 0.34722752147354186,
+                "offsetX": 0.649603619473055,
+                "offsetZ": 0.07145597506314516,
+                "repair": 0.5773195843212306
+              },
+              {
+                "type": "P02",
+                "yaw": 1,
+                "priority": 0.7022146065719426,
+                "anchor": 0.38355282275006175,
+                "placement": 0.1658103563822806,
+                "side": 0.8585678290110081,
+                "offsetX": 0.24862102512270212,
+                "offsetZ": 0.970084763597697,
+                "repair": 0.07824778277426958
+              },
+              {
+                "type": "P06",
+                "yaw": 0,
+                "priority": 0.026927625061944127,
+                "anchor": 0.05215899343602359,
+                "placement": 0.8019890058785677,
+                "side": 0.3014132354874164,
+                "offsetX": 0.009712697938084602,
+                "offsetZ": 0.999709505122155,
+                "repair": 0.7348367210943252
+              },
+              {
+                "type": "P06",
+                "yaw": 2,
+                "priority": 0.7793692485429347,
+                "anchor": 0.19821933284401894,
+                "placement": 0.047140725422650576,
+                "side": 0.23246960318647325,
+                "offsetX": 0.6110371055547148,
+                "offsetZ": 0.8231511116027832,
+                "repair": 0.9459071196615696
+              },
+              {
+                "type": "P05",
+                "yaw": 1,
+                "priority": 0.21586789633147418,
+                "anchor": 0.6715577726718038,
+                "placement": 0.515697882277891,
+                "side": 0.7163633436430246,
+                "offsetX": 0.5207421698141843,
+                "offsetZ": 0.7860679877921939,
+                "repair": 0.9853055265266448
+              },
+              {
+                "type": "P01",
+                "yaw": 0,
+                "priority": 0.6168102032970637,
+                "anchor": 0.9964470039121807,
+                "placement": 0.39270344795659184,
+                "side": 0.11460411408916116,
+                "offsetX": 0.7617613838519901,
+                "offsetZ": 0.13698526262305677,
+                "repair": 0.03060022834688425
+              },
+              {
+                "type": "P05",
+                "yaw": 0,
+                "priority": 0.6420320747420192,
+                "anchor": 0.21644897782243788,
+                "placement": 0.32778686424717307,
+                "side": 0.508136808173731,
+                "offsetX": 0.718268427066505,
+                "offsetZ": 0.5439232781063765,
+                "repair": 0.734338037436828
+              },
+              {
+                "type": "P05",
+                "yaw": 2,
+                "priority": 0.9775492893531919,
+                "anchor": 0.3721403188537806,
+                "placement": 0.7616427985485643,
+                "side": 0.5525669204071164,
+                "offsetX": 0.3685816910583526,
+                "offsetZ": 0.7032448074314743,
+                "repair": 0.636946079088375
+              },
+              {
+                "type": "P05",
+                "yaw": 3,
+                "priority": 0.297619360499084,
+                "anchor": 0.7271236996166408,
+                "placement": 0.9318565968424082,
+                "side": 0.4548793633002788,
+                "offsetX": 0.529148097615689,
+                "offsetZ": 0.78681770269759,
+                "repair": 0.9777903091162443
+              },
+              {
+                "type": "P04",
+                "yaw": 1,
+                "priority": 0.6758260906208307,
+                "anchor": 0.5070613604038954,
+                "placement": 0.3819512848276645,
+                "side": 0.8373685281258076,
+                "offsetX": 0.7224761263933033,
+                "offsetZ": 0.29848843393847346,
+                "repair": 0.948184791021049
+              }
+            ]
+          },
+          "descriptor": {
+            "heightMm": 135.06,
+            "widthMm": 390.12000000000006,
+            "stackedFraction": 0.56,
+            "largestContactComponentFraction": 0.16,
+            "minimumMarginMm": 7.499999999999991,
+            "distinctShapes": 8,
+            "independentStaticPassed": true,
+            "independentStaticErrors": []
+          },
+          "instances": [
+            {
+              "id": "ev-piece-1",
+              "type": "P02",
+              "color": "green",
+              "position": {
+                "x": 0,
+                "y": 15,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-2",
+              "type": "P01",
+              "color": "red",
+              "position": {
+                "x": -30.02000000000001,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-3",
+              "type": "P01",
+              "color": "yellow",
+              "position": {
+                "x": 30.02000000000001,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-4",
+              "type": "P03",
+              "color": "red",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-5",
+              "type": "P03",
+              "color": "green",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-6",
+              "type": "P02",
+              "color": "red",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 30.02,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-7",
+              "type": "P02",
+              "color": "red",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 30.02,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-8",
+              "type": "P02",
+              "color": "yellow",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 60.04,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-9",
+              "type": "P02",
+              "color": "red",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 60.04,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-10",
+              "type": "P05",
+              "color": "yellow",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 105.05999999999999,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-11",
+              "type": "P05",
+              "color": "yellow",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 105.05999999999999,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-12",
+              "type": "P01",
+              "color": "red",
+              "position": {
+                "x": -150.06000000000003,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-13",
+              "type": "P01",
+              "color": "blue",
+              "position": {
+                "x": 150.06000000000003,
+                "y": 7.5,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-14",
+              "type": "P04",
+              "color": "blue",
+              "position": {
+                "x": -150.06000000000003,
+                "y": 15,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-15",
+              "type": "P04",
+              "color": "blue",
+              "position": {
+                "x": 150.06000000000003,
+                "y": 15,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-16",
+              "type": "P02",
+              "color": "blue",
+              "position": {
+                "x": -150.06000000000003,
+                "y": 45.02,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-17",
+              "type": "P02",
+              "color": "yellow",
+              "position": {
+                "x": 150.06000000000003,
+                "y": 45.02,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-18",
+              "type": "P09",
+              "color": "red",
+              "position": {
+                "x": -150.06000000000003,
+                "y": 75.04,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-19",
+              "type": "P09",
+              "color": "blue",
+              "position": {
+                "x": 150.06000000000003,
+                "y": 75.04,
+                "z": 30.020000000000003
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-20",
+              "type": "P05",
+              "color": "blue",
+              "position": {
+                "x": -30.02000000000001,
+                "y": 45.02,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-21",
+              "type": "P05",
+              "color": "blue",
+              "position": {
+                "x": 30.02000000000001,
+                "y": 45.02,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-22",
+              "type": "P06",
+              "color": "yellow",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 30,
+                "z": 45.02
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-23",
+              "type": "P06",
+              "color": "blue",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 30,
+                "z": 45.02
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-24",
+              "type": "P07",
+              "color": "yellow",
+              "position": {
+                "x": -75.04000000000002,
+                "y": 70.02,
+                "z": 45.02
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-25",
+              "type": "P07",
+              "color": "blue",
+              "position": {
+                "x": 75.04000000000002,
+                "y": 70.02,
+                "z": 45.02
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            }
+          ]
+        },
+        {
+          "id": "ev-42-18",
+          "fitness": {
+            "total": 0.5782093494297612,
+            "features": {
+              "height": 0.8889546935149539,
+              "width": 0.6470824646668326,
+              "stacking": 0.7,
+              "shapeVariety": 1,
+              "symmetry": 0,
+              "novelty": 0.12330892890368707,
+              "stability": 0.21048378479349772,
+              "details": {
+                "heightMm": 480.3199999999999,
+                "widthMm": 220.0227758213133,
+                "depthMm": 67.37229080758989,
+                "stackedFraction": 0.72,
+                "largestConnectedFraction": 0.68,
+                "cohesionModel": "Certified support-tree component, not all physical contacts",
+                "components": 7,
+                "types": 9,
+                "minimumMarginMm": 1.3329921586122493
+              }
+            },
+            "weights": {
+              "height": 20,
+              "width": 10,
+              "stacking": 20,
+              "shapeVariety": 15,
+              "symmetry": 5,
+              "novelty": 20,
+              "stability": 10
+            },
+            "weightTotal": 100,
+            "mode": "weighted-mean",
+            "optimal": false
+          },
+          "genome": {
+            "id": "ev-42-18",
+            "parents": [
+              "ev-42-1",
+              "ev-42-10"
+            ],
+            "origin": "crossover+mutation",
+            "mutationCount": 9,
+            "crossover": {
+              "left": 10,
+              "right": 18
+            },
+            "slots": [
+              {
+                "type": "P06",
+                "yaw": 1,
+                "priority": 0.6247446539346129,
+                "anchor": 0.8654746483080089,
+                "placement": 0.4723170551005751,
+                "side": 0.24992373422719538,
+                "offsetX": 0.8820588334929198,
+                "offsetZ": 0.7457375649828464,
+                "repair": 0.3070015134289861
+              },
+              {
+                "type": "P02",
+                "yaw": 2,
+                "priority": 0.40063869184814394,
+                "anchor": 0.18874937295913696,
+                "placement": 0.003842951962724328,
+                "side": 0.47078192373737693,
+                "offsetX": 0.8373374259099364,
+                "offsetZ": 0.05120926629751921,
+                "repair": 0.5923239905387163
+              },
+              {
+                "type": "P07",
+                "yaw": 1,
+                "priority": 0.06178139243274927,
+                "anchor": 0.18568900716491044,
+                "placement": 0.7835472931619734,
+                "side": 0.530335606308654,
+                "offsetX": 0.027123609324917197,
+                "offsetZ": 0.17300523445010185,
+                "repair": 0.8426881253253669
+              },
+              {
+                "type": "P05",
+                "yaw": 3,
+                "priority": 0.3194617456756532,
+                "anchor": 0.44989572861231863,
+                "placement": 0.03743921360000968,
+                "side": 0.05139273451641202,
+                "offsetX": 0.5565997792873532,
+                "offsetZ": 0.5967295127920806,
+                "repair": 0.24517467361874878
+              },
+              {
+                "type": "P06",
+                "yaw": 0,
+                "priority": 0.30362963443621993,
+                "anchor": 0.7386213727295399,
+                "placement": 0.8587109192740172,
+                "side": 0.5079962892923504,
+                "offsetX": 0.2041900979820639,
+                "offsetZ": 0.28420698270201683,
+                "repair": 0.29299163701944053
+              },
+              {
+                "type": "P01",
+                "yaw": 2,
+                "priority": 0.9085531865712255,
+                "anchor": 0.953056798549369,
+                "placement": 0.927839900366962,
+                "side": 0.08796802558936179,
+                "offsetX": 0.9437352467793971,
+                "offsetZ": 0.43113749707117677,
+                "repair": 0.942294550826773
+              },
+              {
+                "type": "P02",
+                "yaw": 0,
+                "priority": 0.015842905268073082,
+                "anchor": 0.3604456859175116,
+                "placement": 0.48172251763753593,
+                "side": 0.611922019161284,
+                "offsetX": 0.8995579732581973,
+                "offsetZ": 0.07758240564726293,
+                "repair": 0.7195980150718242
+              },
+              {
+                "type": "P09",
+                "yaw": 1,
+                "priority": 0.7065853946842253,
+                "anchor": 0.1796227190643549,
+                "placement": 0.5203163539990783,
+                "side": 0.8218917581252754,
+                "offsetX": 0.12059257342480123,
+                "offsetZ": 0.9956386350095272,
+                "repair": 0.562800214625895
+              },
+              {
+                "type": "P09",
+                "yaw": 1,
+                "priority": 0.5784530241508037,
+                "anchor": 0.3369620821904391,
+                "placement": 0.5962391037028283,
+                "side": 0.3229577951133251,
+                "offsetX": 0.7294139908626676,
+                "offsetZ": 0.2952086783479899,
+                "repair": 0.4497627364471555
+              },
+              {
+                "type": "P08",
+                "yaw": 2,
+                "priority": 0.9940114878118038,
+                "anchor": 0.8901981303934008,
+                "placement": 0.431891469983384,
+                "side": 0.5452131326310337,
+                "offsetX": 0.29592951526865363,
+                "offsetZ": 0.1008774396032095,
+                "repair": 0.6967215123586357
+              },
+              {
+                "type": "P01",
+                "yaw": 0,
+                "priority": 0.9914675659965724,
+                "anchor": 0.7398447059094906,
+                "placement": 0.8776421444490552,
+                "side": 0.9421316981315613,
+                "offsetX": 0.3815894341096282,
+                "offsetZ": 0.8663343128282577,
+                "repair": 0.9523827999364585
+              },
+              {
+                "type": "P07",
+                "yaw": 2,
+                "priority": 0.2231821301393211,
+                "anchor": 0.4128619225230068,
+                "placement": 0.16343746590428054,
+                "side": 0.6546663893386722,
+                "offsetX": 0.3359311551321298,
+                "offsetZ": 0.2069541229866445,
+                "repair": 0.6289033892098814
+              },
+              {
+                "type": "P04",
+                "yaw": 0,
+                "priority": 0.9660543499048799,
+                "anchor": 0.339019087376073,
+                "placement": 0.6698385847266763,
+                "side": 0.6811514443252236,
+                "offsetX": 0.5257067598868161,
+                "offsetZ": 0.6253110182005912,
+                "repair": 0.5552506074309349
+              },
+              {
+                "type": "P05",
+                "yaw": 0,
+                "priority": 0.20710144261829555,
+                "anchor": 0.12389222136698663,
+                "placement": 0.3169088624417782,
+                "side": 0.17567150644026697,
+                "offsetX": 0.23428203514777124,
+                "offsetZ": 0.1074647328350693,
+                "repair": 0.8995538202580065
+              },
+              {
+                "type": "P04",
+                "yaw": 2,
+                "priority": 0.6939466570038348,
+                "anchor": 0.4691284915897995,
+                "placement": 0.8491137858945876,
+                "side": 0.8711409533862025,
+                "offsetX": 0.11404622672125697,
+                "offsetZ": 0.9408992868848145,
+                "repair": 0.946050769649446
+              },
+              {
+                "type": "P08",
+                "yaw": 2,
+                "priority": 0.31493029464036226,
+                "anchor": 0.07805068814195693,
+                "placement": 0.4914230671711266,
+                "side": 0.6667138033080846,
+                "offsetX": 0.5096542313694954,
+                "offsetZ": 0.27739358483813703,
+                "repair": 0.668294878443703
+              },
+              {
+                "type": "P04",
+                "yaw": 1,
+                "priority": 0.13586683198809624,
+                "anchor": 0.05788471712730825,
+                "placement": 0.19144366355612874,
+                "side": 0.4403165674302727,
+                "offsetX": 0.11801083432510495,
+                "offsetZ": 0.9740953119471669,
+                "repair": 0.3279764272738248
+              },
+              {
+                "type": "P03",
+                "yaw": 2,
+                "priority": 0.04964703693985939,
+                "anchor": 0.6673100781626999,
+                "placement": 0.1469800746999681,
+                "side": 0.13048712210729718,
+                "offsetX": 0.2530581736937165,
+                "offsetZ": 0.7215853945817798,
+                "repair": 0.6540425361599773
+              },
+              {
+                "type": "P01",
+                "yaw": 2,
+                "priority": 0.9251757662277669,
+                "anchor": 0.12716616271063685,
+                "placement": 0.3799300773534924,
+                "side": 0.7120498463045806,
+                "offsetX": 0.9126279500778764,
+                "offsetZ": 0.8116995377931744,
+                "repair": 0.4393623252399266
+              },
+              {
+                "type": "P02",
+                "yaw": 3,
+                "priority": 0.5256752204149961,
+                "anchor": 0.8403753668535501,
+                "placement": 0.8945060151163489,
+                "side": 0.4501027949154377,
+                "offsetX": 0.1465959409251809,
+                "offsetZ": 0.6187441770453006,
+                "repair": 0.8075925302691758
+              },
+              {
+                "type": "P02",
+                "yaw": 1,
+                "priority": 0.5456621272023767,
+                "anchor": 0.9844910413958132,
+                "placement": 0.4919993488583714,
+                "side": 0.8594821768347174,
+                "offsetX": 0.8431928174104542,
+                "offsetZ": 0.743620659224689,
+                "repair": 0.053544628201052547
+              },
+              {
+                "type": "P01",
+                "yaw": 0,
+                "priority": 0.5065426025539637,
+                "anchor": 0.6766568694729358,
+                "placement": 0.7607993502169847,
+                "side": 0.991456612246111,
+                "offsetX": 0.8159773605875671,
+                "offsetZ": 0.631613785168156,
+                "repair": 0.8369760557543486
+              },
+              {
+                "type": "P08",
+                "yaw": 2,
+                "priority": 0.35108228237368166,
+                "anchor": 0.4469067242462188,
+                "placement": 0.27513430011458695,
+                "side": 0.7050087929237634,
+                "offsetX": 0.34924953151494265,
+                "offsetZ": 0.9375317494850606,
+                "repair": 0.6259409356862307
+              },
+              {
+                "type": "P03",
+                "yaw": 3,
+                "priority": 0.15159461623989046,
+                "anchor": 0.365750020602718,
+                "placement": 0.019970092922449112,
+                "side": 0.08550240960903466,
+                "offsetX": 0.6476566062774509,
+                "offsetZ": 0.726364437257871,
+                "repair": 0.9559418882708997
+              },
+              {
+                "type": "P08",
+                "yaw": 1,
+                "priority": 0.7074775809887797,
+                "anchor": 0.14515250199474394,
+                "placement": 0.27310105762444437,
+                "side": 0.13913862756453454,
+                "offsetX": 0.04767578421160579,
+                "offsetZ": 0.2909845910035074,
+                "repair": 0.4409842127934098
+              }
+            ],
+            "stackBias": 0.95,
+            "spread": 0.721944487420842,
+            "flatBias": 0.9,
+            "symmetry": 0.27891870653256773,
+            "randomKey": 0.583837689133361
+          },
+          "descriptor": {
+            "heightMm": 480.3199999999999,
+            "widthMm": 220.0227758213133,
+            "stackedFraction": 0.72,
+            "largestContactComponentFraction": 0.68,
+            "minimumMarginMm": 1.3329536794197154,
+            "distinctShapes": 9,
+            "independentStaticPassed": true,
+            "independentStaticErrors": []
+          },
+          "instances": [
+            {
+              "id": "ev-piece-1",
+              "type": "P08",
+              "color": "yellow",
+              "position": {
+                "x": 0,
+                "y": 15,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-2",
+              "type": "P01",
+              "color": "blue",
+              "position": {
+                "x": -1.1367414325475693,
+                "y": 37.52,
+                "z": 0.8792023507878188
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-3",
+              "type": "P04",
+              "color": "yellow",
+              "position": {
+                "x": -1.013348985090852,
+                "y": 60.040000000000006,
+                "z": 1.4806952381506566
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-4",
+              "type": "P01",
+              "color": "green",
+              "position": {
+                "x": 0.9672651752829551,
+                "y": 82.56,
+                "z": 2.9768530195578937
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-5",
+              "type": "P01",
+              "color": "blue",
+              "position": {
+                "x": 7.3570527289062735,
+                "y": 97.58,
+                "z": 2.6463130054995423
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-6",
+              "type": "P08",
+              "color": "green",
+              "position": {
+                "x": -53.65674143254758,
+                "y": 15,
+                "z": 0.8792023507878188
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-7",
+              "type": "P04",
+              "color": "blue",
+              "position": {
+                "x": 5.504474617168307,
+                "y": 120.1,
+                "z": 4.762629582546652
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-8",
+              "type": "P06",
+              "color": "green",
+              "position": {
+                "x": 7.338357017934322,
+                "y": 165.12,
+                "z": 5.942169894464315
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-9",
+              "type": "P02",
+              "color": "red",
+              "position": {
+                "x": 8.985682541504502,
+                "y": 210.14000000000001,
+                "z": 7.111549058742822
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-10",
+              "type": "P02",
+              "color": "blue",
+              "position": {
+                "x": 7.28934305794537,
+                "y": 240.16000000000003,
+                "z": 8.251493158377707
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-11",
+              "type": "P01",
+              "color": "blue",
+              "position": {
+                "x": 8.806034388765692,
+                "y": 262.68,
+                "z": 8.883239327184857
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-12",
+              "type": "P02",
+              "color": "yellow",
+              "position": {
+                "x": 12.044473677501083,
+                "y": 285.2,
+                "z": 6.729043805412949
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-13",
+              "type": "P08",
+              "color": "red",
+              "position": {
+                "x": 10.597269180044533,
+                "y": 315.21999999999997,
+                "z": 7.779120004177095
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-14",
+              "type": "P08",
+              "color": "red",
+              "position": {
+                "x": 10.68994980119169,
+                "y": 345.23999999999995,
+                "z": 7.244864607788624
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-15",
+              "type": "P06",
+              "color": "green",
+              "position": {
+                "x": 9.270062271505596,
+                "y": 390.25999999999993,
+                "z": 6.726961366273464
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-16",
+              "type": "P03",
+              "color": "blue",
+              "position": {
+                "x": 9.97881398163736,
+                "y": 427.7799999999999,
+                "z": 7.813510665111245
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-17",
+              "type": "P04",
+              "color": "green",
+              "position": {
+                "x": 8.145265986397863,
+                "y": 450.2999999999999,
+                "z": 10.089168162457646
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-18",
+              "type": "P03",
+              "color": "yellow",
+              "position": {
+                "x": 6.959945220127702,
+                "y": 472.8199999999999,
+                "z": 11.15277805645019
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-19",
+              "type": "P02",
+              "color": "yellow",
+              "position": {
+                "x": -91.17674143254759,
+                "y": 15,
+                "z": 0.8792023507878188
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-20",
+              "type": "P09",
+              "color": "yellow",
+              "position": {
+                "x": -92.99789708010854,
+                "y": 45.02,
+                "z": -1.7417322011664509
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-21",
+              "type": "P09",
+              "color": "green",
+              "position": {
+                "x": 68.82603438876569,
+                "y": 15,
+                "z": 8.883239327184857
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-22",
+              "type": "P05",
+              "color": "red",
+              "position": {
+                "x": -53.65674143254758,
+                "y": 60.02,
+                "z": 5.879202350787819
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-23",
+              "type": "P07",
+              "color": "yellow",
+              "position": {
+                "x": -91.17674143254759,
+                "y": 10,
+                "z": 23.39920235078782
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-24",
+              "type": "P05",
+              "color": "blue",
+              "position": {
+                "x": 68.82603438876569,
+                "y": 30,
+                "z": -13.636760672815146
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-25",
+              "type": "P07",
+              "color": "blue",
+              "position": {
+                "x": -128.6967414325476,
+                "y": 10,
+                "z": 0.8792023507878188
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            }
+          ]
+        },
+        {
+          "id": "ev-42-21",
+          "fitness": {
+            "total": 0.560814352581112,
+            "features": {
+              "height": 0.8519176662224197,
+              "width": 0.509962305191913,
+              "stacking": 0.5800000000000001,
+              "shapeVariety": 0.7777777777777778,
+              "symmetry": 0,
+              "novelty": 0.23808619435717743,
+              "stability": 0.5915068327933467,
+              "details": {
+                "heightMm": 345.18,
+                "widthMm": 124.87912107862533,
+                "depthMm": 120.04000000000002,
+                "stackedFraction": 0.76,
+                "largestConnectedFraction": 0.4,
+                "cohesionModel": "Certified support-tree component, not all physical contacts",
+                "components": 6,
+                "types": 7,
+                "minimumMarginMm": 7.240106815472245
+              }
+            },
+            "weights": {
+              "height": 20,
+              "width": 10,
+              "stacking": 20,
+              "shapeVariety": 15,
+              "symmetry": 5,
+              "novelty": 20,
+              "stability": 10
+            },
+            "weightTotal": 100,
+            "mode": "weighted-mean",
+            "optimal": false
+          },
+          "genome": {
+            "id": "ev-42-21",
+            "parents": [],
+            "origin": "immigrant",
+            "mutationCount": 0,
+            "stackBias": 0.7990456623956561,
+            "spread": 0.02318620542064309,
+            "flatBias": 0.8982607735786586,
+            "symmetry": 0.36276976438239217,
+            "randomKey": 0.381915963254869,
+            "slots": [
+              {
+                "type": "P04",
+                "yaw": 3,
+                "priority": 0.3004976154770702,
+                "anchor": 0.7698454489000142,
+                "placement": 0.2485062680207193,
+                "side": 0.4188415955286473,
+                "offsetX": 0.49705000850372016,
+                "offsetZ": 0.5333362794481218,
+                "repair": 0.20731715229339898
+              },
+              {
+                "type": "P03",
+                "yaw": 0,
+                "priority": 0.0468057612888515,
+                "anchor": 0.12694106833077967,
+                "placement": 0.10319896880537271,
+                "side": 0.10691115935333073,
+                "offsetX": 0.7302580308169127,
+                "offsetZ": 0.8109854799695313,
+                "repair": 0.6188415964134037
+              },
+              {
+                "type": "P04",
+                "yaw": 3,
+                "priority": 0.7505299299955368,
+                "anchor": 0.1696447734721005,
+                "placement": 0.5402286136522889,
+                "side": 0.2556080901995301,
+                "offsetX": 0.12176399328745902,
+                "offsetZ": 0.44645183882676065,
+                "repair": 0.6149655368644744
+              },
+              {
+                "type": "P04",
+                "yaw": 2,
+                "priority": 0.0822763575706631,
+                "anchor": 0.5962780993431807,
+                "placement": 0.248287757858634,
+                "side": 0.0577904861420393,
+                "offsetX": 0.9062653626315296,
+                "offsetZ": 0.848752869758755,
+                "repair": 0.23696461436338723
+              },
+              {
+                "type": "P08",
+                "yaw": 1,
+                "priority": 0.07543663075193763,
+                "anchor": 0.8868020987138152,
+                "placement": 0.22951741702854633,
+                "side": 0.4171507195569575,
+                "offsetX": 0.681976524181664,
+                "offsetZ": 0.7956180046312511,
+                "repair": 0.35274761682376266
+              },
+              {
+                "type": "P05",
+                "yaw": 3,
+                "priority": 0.2789702832233161,
+                "anchor": 0.2586707826703787,
+                "placement": 0.6167500731535256,
+                "side": 0.7991337056737393,
+                "offsetX": 0.6082888268865645,
+                "offsetZ": 0.3736675314139575,
+                "repair": 0.6286934884265065
+              },
+              {
+                "type": "P06",
+                "yaw": 1,
+                "priority": 0.3718700548633933,
+                "anchor": 0.4411534443497658,
+                "placement": 0.948553113732487,
+                "side": 0.5138103340286762,
+                "offsetX": 0.48091086791828275,
+                "offsetZ": 0.07093117944896221,
+                "repair": 0.7180296345613897
+              },
+              {
+                "type": "P04",
+                "yaw": 0,
+                "priority": 0.7207769302185625,
+                "anchor": 0.8125155761372298,
+                "placement": 0.21061414992436767,
+                "side": 0.01747130579315126,
+                "offsetX": 0.7194776237010956,
+                "offsetZ": 0.06897216429933906,
+                "repair": 0.07873903750441968
+              },
+              {
+                "type": "P09",
+                "yaw": 3,
+                "priority": 0.4456108841113746,
+                "anchor": 0.9132362499367446,
+                "placement": 0.2819737026002258,
+                "side": 0.06270252261310816,
+                "offsetX": 0.17654211330227554,
+                "offsetZ": 0.17557045444846153,
+                "repair": 0.3912586458027363
+              },
+              {
+                "type": "P05",
+                "yaw": 3,
+                "priority": 0.7061645155772567,
+                "anchor": 0.334434850839898,
+                "placement": 0.058083904441446066,
+                "side": 0.9471230388153344,
+                "offsetX": 0.4403414442203939,
+                "offsetZ": 0.026169456774368882,
+                "repair": 0.9651419494766742
+              },
+              {
+                "type": "P03",
+                "yaw": 0,
+                "priority": 0.6885370099917054,
+                "anchor": 0.8463724511675537,
+                "placement": 0.6132063320837915,
+                "side": 0.941739491187036,
+                "offsetX": 0.8264750060625374,
+                "offsetZ": 0.6370456465519965,
+                "repair": 0.632729368750006
+              },
+              {
+                "type": "P04",
+                "yaw": 0,
+                "priority": 0.8495186564978212,
+                "anchor": 0.4288305821828544,
+                "placement": 0.7272250973619521,
+                "side": 0.09982098476029932,
+                "offsetX": 0.6226759850978851,
+                "offsetZ": 0.2610695760231465,
+                "repair": 0.16517333569936454
+              },
+              {
+                "type": "P06",
+                "yaw": 0,
+                "priority": 0.5411230945028365,
+                "anchor": 0.7886934960260987,
+                "placement": 0.38770650420337915,
+                "side": 0.13338397070765495,
+                "offsetX": 0.9903766473289579,
+                "offsetZ": 0.7392707385588437,
+                "repair": 0.7447325515095145
+              },
+              {
+                "type": "P06",
+                "yaw": 1,
+                "priority": 0.10374004859477282,
+                "anchor": 0.5420298816170543,
+                "placement": 0.69509072531946,
+                "side": 0.8850040989927948,
+                "offsetX": 0.0723754579667002,
+                "offsetZ": 0.47847917419858277,
+                "repair": 0.8226858854759485
+              },
+              {
+                "type": "P06",
+                "yaw": 3,
+                "priority": 0.732329731574282,
+                "anchor": 0.9219586055260152,
+                "placement": 0.7550096705090255,
+                "side": 0.07393616088666022,
+                "offsetX": 0.4559426414780319,
+                "offsetZ": 0.42010734020732343,
+                "repair": 0.2195595153607428
+              },
+              {
+                "type": "P09",
+                "yaw": 0,
+                "priority": 0.514181817183271,
+                "anchor": 0.9209566717036068,
+                "placement": 0.3287962421309203,
+                "side": 0.5880795614793897,
+                "offsetX": 0.6592608797363937,
+                "offsetZ": 0.6863490575924516,
+                "repair": 0.0953758186660707
+              },
+              {
+                "type": "P03",
+                "yaw": 3,
+                "priority": 0.4688295137602836,
+                "anchor": 0.10476625547744334,
+                "placement": 0.4757104672025889,
+                "side": 0.4133729722816497,
+                "offsetX": 0.09125168970786035,
+                "offsetZ": 0.7960872924886644,
+                "repair": 0.5321139025036246
+              },
+              {
+                "type": "P06",
+                "yaw": 2,
+                "priority": 0.2691558862570673,
+                "anchor": 0.3588237534277141,
+                "placement": 0.8935952896717936,
+                "side": 0.15042358357459307,
+                "offsetX": 0.6632228069938719,
+                "offsetZ": 0.5026941436808556,
+                "repair": 0.446786918444559
+              },
+              {
+                "type": "P04",
+                "yaw": 1,
+                "priority": 0.1306275986135006,
+                "anchor": 0.6521424211096019,
+                "placement": 0.546450960682705,
+                "side": 0.5744578738231212,
+                "offsetX": 0.5421714414842427,
+                "offsetZ": 0.555359176825732,
+                "repair": 0.17441959935240448
+              },
+              {
+                "type": "P09",
+                "yaw": 0,
+                "priority": 0.18198302458040416,
+                "anchor": 0.3412819888908416,
+                "placement": 0.949724386446178,
+                "side": 0.9497971711680293,
+                "offsetX": 0.5889793378300965,
+                "offsetZ": 0.4798227911815047,
+                "repair": 0.2808152260258794
+              },
+              {
+                "type": "P06",
+                "yaw": 1,
+                "priority": 0.49137525423429906,
+                "anchor": 0.7981788157485425,
+                "placement": 0.3462948906235397,
+                "side": 0.24148304318077862,
+                "offsetX": 0.18202899303287268,
+                "offsetZ": 0.608108016429469,
+                "repair": 0.704319873591885
+              },
+              {
+                "type": "P05",
+                "yaw": 2,
+                "priority": 0.39567066822201014,
+                "anchor": 0.5020337679889053,
+                "placement": 0.02272452460601926,
+                "side": 0.5016481773927808,
+                "offsetX": 0.5840571480803192,
+                "offsetZ": 0.042074413038790226,
+                "repair": 0.3025673038791865
+              },
+              {
+                "type": "P04",
+                "yaw": 1,
+                "priority": 0.05631890334188938,
+                "anchor": 0.4777579989749938,
+                "placement": 0.677936740219593,
+                "side": 0.5058298096992075,
+                "offsetX": 0.7169117452576756,
+                "offsetZ": 0.07998224371112883,
+                "repair": 0.37187641323544085
+              },
+              {
+                "type": "P01",
+                "yaw": 3,
+                "priority": 0.4865504789631814,
+                "anchor": 0.9473679934162647,
+                "placement": 0.9396574136335403,
+                "side": 0.3796404867898673,
+                "offsetX": 0.7699511705432087,
+                "offsetZ": 0.8850273718126118,
+                "repair": 0.625677123432979
+              },
+              {
+                "type": "P03",
+                "yaw": 3,
+                "priority": 0.5988873026799411,
+                "anchor": 0.22165449592284858,
+                "placement": 0.7519356235861778,
+                "side": 0.41838476015254855,
+                "offsetX": 0.7145117979962379,
+                "offsetZ": 0.06266701873391867,
+                "repair": 0.3366212663240731
+              }
+            ]
+          },
+          "descriptor": {
+            "heightMm": 345.18,
+            "widthMm": 124.87912107862533,
+            "stackedFraction": 0.76,
+            "largestContactComponentFraction": 0.4,
+            "minimumMarginMm": 7.240106815472243,
+            "distinctShapes": 7,
+            "independentStaticPassed": false,
+            "independentStaticErrors": [
+              "Nonnegative vertical contact-force equilibrium was not found (normalized residual 2.46e-4)."
+            ]
+          },
+          "instances": [
+            {
+              "id": "ev-piece-1",
+              "type": "P04",
+              "color": "red",
+              "position": {
+                "x": 0,
+                "y": 15,
+                "z": 0
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-2",
+              "type": "P04",
+              "color": "yellow",
+              "position": {
+                "x": -1.8155328322201967,
+                "y": 45.02,
+                "z": -0.25703117363154887
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-3",
+              "type": "P06",
+              "color": "red",
+              "position": {
+                "x": -2.0270081531256436,
+                "y": 90.04,
+                "z": -0.6405159406363965
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-4",
+              "type": "P04",
+              "color": "red",
+              "position": {
+                "x": -0.9735155593603848,
+                "y": 135.06000000000003,
+                "z": -2.709449551999569
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-5",
+              "type": "P03",
+              "color": "yellow",
+              "position": {
+                "x": 0.5935644697397948,
+                "y": 157.58000000000004,
+                "z": -2.051630448549986
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-6",
+              "type": "P03",
+              "color": "green",
+              "position": {
+                "x": 1.623221100121737,
+                "y": 172.60000000000005,
+                "z": -4.150828758627176
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-7",
+              "type": "P06",
+              "color": "yellow",
+              "position": {
+                "x": 3.977029007300735,
+                "y": 210.12000000000006,
+                "z": -3.002329213544726
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-8",
+              "type": "P06",
+              "color": "yellow",
+              "position": {
+                "x": 2.450768173858524,
+                "y": 270.14000000000004,
+                "z": -2.483410734683275
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-9",
+              "type": "P01",
+              "color": "yellow",
+              "position": {
+                "x": 45.613564469739806,
+                "y": 7.5,
+                "z": -2.051630448549986
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-10",
+              "type": "P03",
+              "color": "yellow",
+              "position": {
+                "x": 0.4887762844562531,
+                "y": 307.66,
+                "z": -1.0621917307376854
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-11",
+              "type": "P06",
+              "color": "yellow",
+              "position": {
+                "x": 0.4887762844562531,
+                "y": 30,
+                "z": 43.95780826926232
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-12",
+              "type": "P04",
+              "color": "red",
+              "position": {
+                "x": 0.4746163252741099,
+                "y": 75.02,
+                "z": 44.11782241061331
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-13",
+              "type": "P06",
+              "color": "green",
+              "position": {
+                "x": 45.613564469739806,
+                "y": 30,
+                "z": 57.96836955145002
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-14",
+              "type": "P04",
+              "color": "red",
+              "position": {
+                "x": 45.81598738886417,
+                "y": 75.02,
+                "z": 58.234093600213534
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-15",
+              "type": "P06",
+              "color": "blue",
+              "position": {
+                "x": -1.5779814764857294,
+                "y": 120.03999999999999,
+                "z": 44.014522446766506
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-16",
+              "type": "P04",
+              "color": "red",
+              "position": {
+                "x": 47.76606112949551,
+                "y": 105.03999999999999,
+                "z": 59.90810737505556
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-17",
+              "type": "P08",
+              "color": "green",
+              "position": {
+                "x": 46.0503081277758,
+                "y": 30.02,
+                "z": 0.7863023959100248
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-18",
+              "type": "P04",
+              "color": "green",
+              "position": {
+                "x": 48.807237506732356,
+                "y": 135.06,
+                "z": 57.892022144868974
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865475,
+                "z": 0,
+                "w": 0.7071067811865476
+              }
+            },
+            {
+              "id": "ev-piece-19",
+              "type": "P03",
+              "color": "yellow",
+              "position": {
+                "x": 49.91247605465354,
+                "y": 157.58,
+                "z": 59.38475244872272
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-20",
+              "type": "P05",
+              "color": "blue",
+              "position": {
+                "x": -1.721162010356785,
+                "y": 180.06,
+                "z": 46.740135839283475
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-21",
+              "type": "P09",
+              "color": "red",
+              "position": {
+                "x": 6.253228507190943,
+                "y": 330.18,
+                "z": -0.1677162542939178
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            },
+            {
+              "id": "ev-piece-22",
+              "type": "P09",
+              "color": "green",
+              "position": {
+                "x": 48.35987819850446,
+                "y": 180.10000000000002,
+                "z": 62.82749063007534
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-23",
+              "type": "P05",
+              "color": "green",
+              "position": {
+                "x": -1.721162010356785,
+                "y": 30,
+                "z": 69.26013583928348
+              },
+              "rotation": {
+                "x": 0,
+                "y": 1,
+                "z": 0,
+                "w": 6.123233995736766e-17
+              }
+            },
+            {
+              "id": "ev-piece-24",
+              "type": "P05",
+              "color": "yellow",
+              "position": {
+                "x": 46.310201312303555,
+                "y": 75.03999999999999,
+                "z": 5.179906546697021
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0.7071067811865476,
+                "z": 0,
+                "w": -0.7071067811865475
+              }
+            },
+            {
+              "id": "ev-piece-25",
+              "type": "P09",
+              "color": "green",
+              "position": {
+                "x": 75.63356446973981,
+                "y": 15,
+                "z": -2.051630448549986
+              },
+              "rotation": {
+                "x": 0,
+                "y": 0,
+                "z": 0,
+                "w": 1
+              }
+            }
+          ]
+        }
+      ],
+      "meanTopDescriptorDistance": 0.30611258927008783,
+      "topIndependentStaticPassRate": 0.6666666666666666
+    }
+  ]
+}
