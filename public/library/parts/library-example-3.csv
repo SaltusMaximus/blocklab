@@ -1,0 +1,7 @@
+"id","name","color","symbol","quantity","available","enabled","reserved","remaining","dimensions","physicalIds"
+"P01","Long rectangular prism","green","G","1","3","3","0","2","90 × 15 × 30 mm","P01-GREEN-001"
+"P01","Long rectangular prism","yellow","Y","1","1","1","0","0","90 × 15 × 30 mm","P01-YELLOW-001"
+"P04","Cube","red","R","1","5","5","0","4","30 × 30 × 30 mm","P04-RED-001"
+"P04","Cube","green","G","1","5","5","0","4","30 × 30 × 30 mm","P04-GREEN-001"
+"P04","Cube","blue","B","1","5","5","0","4","30 × 30 × 30 mm","P04-BLUE-001"
+"P08","Arch block","blue","B","1","2","2","0","1","60 × 30 × 15 mm","P08-BLUE-001"

@@ -1,5 +1,14 @@
 # Change log
 
+## 2.2 — bundled construction library
+
+- Added 24 different reference constructions, including ten new fully verified designs from 5 to 20 pieces and the existing 25-/50-piece examples.
+- Added visual cards, name/tag search, size/category filters, three view previews, exact stock availability and guarded opening in the workspace.
+- Bundled 72 mesh-rendered PNG views and annotated SVG counterparts, 24 portable projects, parts lists and printable assembly documents, plus an offline catalog and overview image.
+- Preserve current inventory, settings, reservations and saved work when opening a historical draft; full local validation remains required.
+- Added independent library/proof/export checks and regression coverage for stock, evidence, filters and async opening.
+- Added the Sharp authoring dependency and updated the Vite 6.4 patch release; the prebuilt app needs neither package installation nor internet.
+
 ## 2.1 — Quick create and weighted evolutionary search
 
 - Added a separate Quick create tab with exact pieces per build and requested different builds as its primary inputs. Advanced retains the established generator and tools.

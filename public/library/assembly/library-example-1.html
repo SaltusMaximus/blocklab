@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Two-piece stack — color-specific assembly</title><style>body{font:14px/1.6 system-ui;max-width:950px;margin:35px auto;color:#263b2d}h1{font-size:30px}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:9px;text-align:left;border-bottom:1px solid #ddd}svg{width:100%;height:280px}.note{background:#eee9da;padding:15px}.chip{display:inline-block;width:14px;height:14px;border:1px solid #666;vertical-align:middle;margin-right:5px}li{padding:10px 0;break-inside:avoid}code{font-size:11px}@media print{button{display:none}body{margin:10mm}.chip{print-color-adjust:exact}}</style><button onclick="print()">Print / save as PDF</button><h1>Two-piece stack</h1><p>BlockLab 2.0 · inventory 2.0 · 2026-12-01T21:33:18.176Z</p><p class="note">Passed the configured physical and assembly gates with the current exact geometry-color inventory. R=red, G=green, Y=yellow, B=blue. Text labels remain meaningful in black-and-white printing. No real-world experimental verification is claimed.</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 155.00000001443783 130.01162462586126" width="900" height="755"><rect width="100%" height="100%" fill="#fafbf7"/><text x="12" y="15" font-family="sans-serif" font-size="6" fill="#304933">Two-piece stack · FRONT BOUNDING ENVELOPES / mm</text><g transform="translate(35.00000001443781,88) scale(1,-1)"><g><rect x="-15.000000014437811" y="-0.011624625861264636" width="30.00000000920992" height="30.000000907062724" fill="#f5c842" fill-opacity=".7" stroke="#38513c" stroke-width=".3"/><text transform="translate(-9.832850977886665e-9,14.988375827670096) scale(1,-1)" text-anchor="middle" font-size="4" font-family="sans-serif">1</text></g><g><rect x="-14.999975738327283" y="29.976762717733987" width="30.000000569523003" height="30.000001419047106" fill="#23a977" fill-opacity=".7" stroke="#38513c" stroke-width=".3"/><text transform="translate(0.000024546434218564173,44.97676342725754) scale(1,-1)" text-anchor="middle" font-size="4" font-family="sans-serif">2</text></g><line x1="-15.000000014437811" y1="0" x2="100" y2="0" stroke="#304933" stroke-width=".5"/></g><text x="12" y="112.01162462586126" font-family="sans-serif" font-size="4" fill="#66725b">Rotated external bounding boxes only; rectangles do not show solid profiles or contacts.</text><text x="12" y="121.01162462586126" font-family="sans-serif" font-size="4" fill="#66725b">Use the 3D workspace for openings, orientation and assembly clearance. Axes: X / Y.</text></svg><h2>Exact bill of materials</h2><table><tr><th>Geometry</th><th>Color</th><th>Required</th><th>Available</th><th>Remaining enabled</th><th>Dimensions</th></tr><tr><td>P04 Cube</td><td><span class="chip" style="background:#23a977"></span>G · green</td><td>1</td><td>5</td><td>4</td><td>30 × 30 × 30 mm</td></tr><tr><td>P04 Cube</td><td><span class="chip" style="background:#f5c842"></span>Y · yellow</td><td>1</td><td>5</td><td>4</td><td>30 × 30 × 30 mm</td></tr></table><h2>One-piece-at-a-time assembly</h2><p>Axes: X left/right, Y height, Z front/back. All values in millimeters. Insertion is vertically downward for certified sequences. Use the3D workspace for profiles and placement clearance.</p><ol><li><strong>Place Y · yellow Cube (P04). Lower vertically at X -0.0, Z 0.0 mm; center height 15.0 mm. 4 yellow Cube pieces remain after this step. Release before placing the next piece.</strong><br><code>Physical ID: P04-YELLOW-001 · quaternion [0.0000, 0.0000, -0.0000, 1.0000]</code></li><li><strong>Place G · green Cube (P04). Lower vertically at X 0.0, Z 0.0 mm; center height 45.0 mm. 4 green Cube pieces remain after this step. Release before placing the next piece.</strong><br><code>Physical ID: P04-GREEN-001 · quaternion [0.0000, 0.0000, -0.0000, 1.0000]</code></li></ol><h2>Validation evidence</h2><pre style="white-space:pre-wrap">{
+  &quot;status&quot;: &quot;robust-and-assembly-validated&quot;,
+  &quot;inventoryVersion&quot;: &quot;2.0&quot;,
+  &quot;physicalFingerprint&quot;: &quot;blocklab-physical-v2:{\&quot;engine\&quot;:\&quot;blocklab-1.0.0 / rapier-0.19.3\&quot;,\&quot;physics\&quot;:{\&quot;angularVelocityRadS\&quot;:0.025,\&quot;contactToleranceMm\&quot;:0.35,\&quot;density\&quot;:650,\&quot;dimensionErrorMm\&quot;:0.1,\&quot;displacementMm\&quot;:1.5,\&quot;dt\&quot;:0.008333333333333333,\&quot;duration\&quot;:10,\&quot;friction\&quot;:0.45,\&quot;frictionVariation\&quot;:0.15,\&quot;gravity\&quot;:9.81,\&quot;massVariation\&quot;:0.05,\&quot;minimumMarginMm\&quot;:0.3,\&quot;penetrationMm\&quot;:0.08,\&quot;positionErrorMm\&quot;:0.15,\&quot;restitution\&quot;:0.02,\&quot;robustPassRate\&quot;:1,\&quot;robustTrials\&quot;:3,\&quot;rotationDeg\&quot;:2,\&quot;rotationErrorDeg\&quot;:0.15,\&quot;seed\&quot;:42,\&quot;solverIterations\&quot;:12,\&quot;tableFriction\&quot;:0.4,\&quot;tableInclineDeg\&quot;:0,\&quot;velocityMmS\&quot;:1},\&quot;pieces\&quot;:[\&quot;{\\\&quot;dimensions\\\&quot;:null,\\\&quot;geometry\\\&quot;:{\\\&quot;colorMassGrams\\\&quot;:null,\\\&quot;colorMaterials\\\&quot;:null,\\\&quot;colorPhysicalProperties\\\&quot;:null,\\\&quot;dimensions\\\&quot;:{\\\&quot;x\\\&quot;:30,\\\&quot;y\\\&quot;:30,\\\&quot;z\\\&quot;:30},\\\&quot;kind\\\&quot;:\\\&quot;box\\\&quot;,\\\&quot;massGrams\\\&quot;:null,\\\&quot;material\\\&quot;:null,\\\&quot;physicalOverrides\\\&quot;:null},\\\&quot;material\\\&quot;:null,\\\&quot;measuredMassGrams\\\&quot;:null,\\\&quot;measuredMassKg\\\&quot;:null,\\\&quot;physicalOverrides\\\&quot;:null,\\\&quot;position\\\&quot;:{\\\&quot;x\\\&quot;:-9.832851546875965e-9,\\\&quot;y\\\&quot;:14.988375827670097,\\\&quot;z\\\&quot;:4.6379228235693404e-7},\\\&quot;rotation\\\&quot;:{\\\&quot;w\\\&quot;:1,\\\&quot;x\\\&quot;:1.4968930983627615e-8,\\\&quot;y\\\&quot;:4.7173827344426655e-12,\\\&quot;z\\\&quot;:-1.487813067191368e-10}}\&quot;,\&quot;{\\\&quot;dimensions\\\&quot;:null,\\\&quot;geometry\\\&quot;:{\\\&quot;colorMassGrams\\\&quot;:null,\\\&quot;colorMaterials\\\&quot;:null,\\\&quot;colorPhysicalProperties\\\&quot;:null,\\\&quot;dimensions\\\&quot;:{\\\&quot;x\\\&quot;:30,\\\&quot;y\\\&quot;:30,\\\&quot;z\\\&quot;:30},\\\&quot;kind\\\&quot;:\\\&quot;box\\\&quot;,\\\&quot;massGrams\\\&quot;:null,\\\&quot;material\\\&quot;:null,\\\&quot;physicalOverrides\\\&quot;:null},\\\&quot;material\\\&quot;:null,\\\&quot;measuredMassGrams\\\&quot;:null,\\\&quot;measuredMassKg\\\&quot;:null,\\\&quot;physicalOverrides\\\&quot;:null,\\\&quot;position\\\&quot;:{\\\&quot;x\\\&quot;:0.000024546434218564173,\\\&quot;y\\\&quot;:44.97676342725754,\\\&quot;z\\\&quot;:0.00004447230139703606},\\\&quot;rotation\\\&quot;:{\\\&quot;w\\\&quot;:1,\\\&quot;x\\\&quot;:1.4204752041280244e-8,\\\&quot;y\\\&quot;:4.601702352502457e-11,\\\&quot;z\\\&quot;:-9.446033288895705e-9}}\&quot;]}&quot;,
+  &quot;gates&quot;: [
+    {
+      &quot;id&quot;: &quot;inventory&quot;,
+      &quot;name&quot;: &quot;Inventory&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;All geometry and known color quantities respected.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;geometry&quot;,
+      &quot;name&quot;: &quot;Geometry&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;Actual compound collision geometry; penetration tolerance 0.08 mm.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;support&quot;,
+      &quot;name&quot;: &quot;Structural support&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;Planar support graph constructed.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;static&quot;,
+      &quot;name&quot;: &quot;Static equilibrium&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;Every body balances vertical force and two moments; minimum tipping margin 15.00 mm.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;dynamic&quot;,
+      &quot;name&quot;: &quot;Released dynamics&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;All pieces released for 10.00 s; motion and final settling-window limits passed.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;robustness&quot;,
+      &quot;name&quot;: &quot;Robustness&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;3/3 sampled perturbations passed; finite sample, not a reliability guarantee.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;assembly&quot;,
+      &quot;name&quot;: &quot;Assembly feasibility&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;Every vertical swept-box insertion and released intermediate assembly passed. One active piece at a time; no temporary supports. Simplified point-access model; human hand clearance is not certified.&quot;
+    },
+    {
+      &quot;id&quot;: &quot;reproducibility&quot;,
+      &quot;name&quot;: &quot;Reproducibility&quot;,
+      &quot;passed&quot;: true,
+      &quot;detail&quot;: &quot;2 ordered placements, bill of materials, dimensions and parameter revision available.&quot;
+    }
+  ],
+  &quot;inventory&quot;: {
+    &quot;passed&quot;: true,
+    &quot;errors&quot;: [],
+    &quot;used&quot;: {
+      &quot;totalPieces&quot;: 2,
+      &quot;geometry&quot;: {
+        &quot;P04&quot;: 2
+      },
+      &quot;colors&quot;: {
+        &quot;red&quot;: 0,
+        &quot;green&quot;: 1,
+        &quot;yellow&quot;: 1,
+        &quot;blue&quot;: 0
+      },
+      &quot;cells&quot;: {
+        &quot;P04&quot;: {
+          &quot;red&quot;: 0,
+          &quot;green&quot;: 1,
+          &quot;yellow&quot;: 1,
+          &quot;blue&quot;: 0
+        }
+      }
+    },
+    &quot;colors&quot;: {
+      &quot;red&quot;: 0,
+      &quot;green&quot;: 1,
+      &quot;yellow&quot;: 1,
+      &quot;blue&quot;: 0
+    },
+    &quot;deficits&quot;: [],
+    &quot;inventoryVersion&quot;: &quot;2.0&quot;
+  }
+}</pre></html>

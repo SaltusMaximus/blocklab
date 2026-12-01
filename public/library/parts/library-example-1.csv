@@ -1,0 +1,3 @@
+"id","name","color","symbol","quantity","available","enabled","reserved","remaining","dimensions","physicalIds"
+"P04","Cube","green","G","1","5","5","0","4","30 × 30 × 30 mm","P04-GREEN-001"
+"P04","Cube","yellow","Y","1","5","5","0","4","30 × 30 × 30 mm","P04-YELLOW-001"

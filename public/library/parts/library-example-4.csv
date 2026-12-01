@@ -1,0 +1,5 @@
+"id","name","color","symbol","quantity","available","enabled","reserved","remaining","dimensions","physicalIds"
+"P01","Long rectangular prism","blue","B","3","3","3","0","0","90 × 15 × 30 mm","P01-BLUE-001 / P01-BLUE-002 / P01-BLUE-003"
+"P04","Cube","red","R","3","5","5","0","2","30 × 30 × 30 mm","P04-RED-001 / P04-RED-002 / P04-RED-003"
+"P04","Cube","green","G","3","5","5","0","2","30 × 30 × 30 mm","P04-GREEN-001 / P04-GREEN-002 / P04-GREEN-003"
+"P04","Cube","yellow","Y","3","5","5","0","2","30 × 30 × 30 mm","P04-YELLOW-001 / P04-YELLOW-002 / P04-YELLOW-003"

@@ -1,0 +1,1814 @@
+{
+  "version": "1.0",
+  "inventoryVersion": "2.0",
+  "title": "BlockLab construction library",
+  "independentAlternatives": true,
+  "recordedEvidenceOnly": true,
+  "items": [
+    {
+      "id": "library-example-1",
+      "name": "Two-piece stack",
+      "pieceCount": 2,
+      "category": "Stacks",
+      "tags": [
+        "Original collection",
+        "2 pieces"
+      ],
+      "heightMm": 60,
+      "widthMm": 30,
+      "depthMm": 30,
+      "typeCounts": {
+        "P04": 2
+      },
+      "colorCounts": {
+        "red": 0,
+        "green": 1,
+        "yellow": 1,
+        "blue": 0
+      },
+      "typeColorCounts": {
+        "P04": {
+          "yellow": 1,
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-example-1-isometric.png",
+        "front": "library/views/library-example-1-front.png",
+        "side": "library/views/library-example-1-side.png"
+      },
+      "projectUrl": "library/projects/library-example-1.json",
+      "bomUrl": "library/parts/library-example-1.csv",
+      "assemblyUrl": "library/assembly/library-example-1.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 2
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-1",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-example-2",
+      "name": "Three-piece bridge",
+      "pieceCount": 3,
+      "category": "Bridges",
+      "tags": [
+        "Original collection",
+        "3 pieces"
+      ],
+      "heightMm": 45,
+      "widthMm": 90,
+      "depthMm": 30,
+      "typeCounts": {
+        "P04": 2,
+        "P01": 1
+      },
+      "colorCounts": {
+        "red": 1,
+        "green": 0,
+        "yellow": 1,
+        "blue": 1
+      },
+      "typeColorCounts": {
+        "P04": {
+          "blue": 1,
+          "red": 1
+        },
+        "P01": {
+          "yellow": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-example-2-isometric.png",
+        "front": "library/views/library-example-2-front.png",
+        "side": "library/views/library-example-2-side.png"
+      },
+      "projectUrl": "library/projects/library-example-2.json",
+      "bomUrl": "library/parts/library-example-2.csv",
+      "assemblyUrl": "library/assembly/library-example-2.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 3
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-2",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-library-new-01",
+      "name": "Pocket constellation",
+      "pieceCount": 5,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "5 pieces",
+        "triangles",
+        "stacked"
+      ],
+      "heightMm": 120,
+      "widthMm": 64,
+      "depthMm": 120,
+      "typeCounts": {
+        "P02": 1,
+        "P03": 1,
+        "P01": 1,
+        "P05": 1,
+        "P09": 1
+      },
+      "colorCounts": {
+        "red": 0,
+        "green": 2,
+        "yellow": 2,
+        "blue": 1
+      },
+      "typeColorCounts": {
+        "P02": {
+          "green": 1
+        },
+        "P03": {
+          "yellow": 1
+        },
+        "P01": {
+          "green": 1
+        },
+        "P05": {
+          "blue": 1
+        },
+        "P09": {
+          "yellow": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-01-isometric.png",
+        "front": "library/views/library-library-new-01-front.png",
+        "side": "library/views/library-library-new-01-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-01.json",
+      "bomUrl": "library/parts/library-library-new-01.csv",
+      "assemblyUrl": "library/assembly/library-library-new-01.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 5
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-01",
+        "seed": 101,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-example-3",
+      "name": "Six-piece arch plinth",
+      "pieceCount": 6,
+      "category": "Arches",
+      "tags": [
+        "Original collection",
+        "6 pieces",
+        "arches"
+      ],
+      "heightMm": 90,
+      "widthMm": 90,
+      "depthMm": 30,
+      "typeCounts": {
+        "P04": 3,
+        "P01": 2,
+        "P08": 1
+      },
+      "colorCounts": {
+        "red": 1,
+        "green": 2,
+        "yellow": 1,
+        "blue": 2
+      },
+      "typeColorCounts": {
+        "P04": {
+          "green": 1,
+          "blue": 1,
+          "red": 1
+        },
+        "P01": {
+          "yellow": 1,
+          "green": 1
+        },
+        "P08": {
+          "blue": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-example-3-isometric.png",
+        "front": "library/views/library-example-3-front.png",
+        "side": "library/views/library-example-3-side.png"
+      },
+      "projectUrl": "library/projects/library-example-3.json",
+      "bomUrl": "library/parts/library-example-3.csv",
+      "assemblyUrl": "library/assembly/library-example-3.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 6
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-3",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-library-new-02",
+      "name": "Low landscape",
+      "pieceCount": 8,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "8 pieces",
+        "triangles"
+      ],
+      "heightMm": 90,
+      "widthMm": 90,
+      "depthMm": 332,
+      "typeCounts": {
+        "P01": 5,
+        "P04": 1,
+        "P09": 1,
+        "P02": 1
+      },
+      "colorCounts": {
+        "red": 2,
+        "green": 2,
+        "yellow": 2,
+        "blue": 2
+      },
+      "typeColorCounts": {
+        "P01": {
+          "red": 1,
+          "yellow": 1,
+          "blue": 2,
+          "green": 1
+        },
+        "P04": {
+          "yellow": 1
+        },
+        "P09": {
+          "green": 1
+        },
+        "P02": {
+          "red": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-02-isometric.png",
+        "front": "library/views/library-library-new-02-front.png",
+        "side": "library/views/library-library-new-02-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-02.json",
+      "bomUrl": "library/parts/library-library-new-02.csv",
+      "assemblyUrl": "library/assembly/library-library-new-02.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 8
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-02",
+        "seed": 211,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-03",
+      "name": "Rising study",
+      "pieceCount": 8,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "8 pieces",
+        "arches",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 125,
+      "widthMm": 90.4,
+      "depthMm": 81.6,
+      "typeCounts": {
+        "P01": 1,
+        "P06": 1,
+        "P05": 2,
+        "P08": 1,
+        "P04": 1,
+        "P03": 1,
+        "P07": 1
+      },
+      "colorCounts": {
+        "red": 2,
+        "green": 5,
+        "yellow": 0,
+        "blue": 1
+      },
+      "typeColorCounts": {
+        "P01": {
+          "green": 1
+        },
+        "P06": {
+          "green": 1
+        },
+        "P05": {
+          "red": 1,
+          "green": 1
+        },
+        "P08": {
+          "green": 1
+        },
+        "P04": {
+          "blue": 1
+        },
+        "P03": {
+          "green": 1
+        },
+        "P07": {
+          "red": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-03-isometric.png",
+        "front": "library/views/library-library-new-03-front.png",
+        "side": "library/views/library-library-new-03-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-03.json",
+      "bomUrl": "library/parts/library-library-new-03.csv",
+      "assemblyUrl": "library/assembly/library-library-new-03.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 8
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-03",
+        "seed": 307,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-04",
+      "name": "Layered arrangement",
+      "pieceCount": 10,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "10 pieces",
+        "cylinders",
+        "triangles",
+        "stacked"
+      ],
+      "heightMm": 254.9,
+      "widthMm": 120.1,
+      "depthMm": 90.3,
+      "typeCounts": {
+        "P04": 2,
+        "P02": 2,
+        "P06": 2,
+        "P01": 2,
+        "P09": 2
+      },
+      "colorCounts": {
+        "red": 3,
+        "green": 2,
+        "yellow": 1,
+        "blue": 4
+      },
+      "typeColorCounts": {
+        "P04": {
+          "yellow": 1,
+          "green": 1
+        },
+        "P02": {
+          "blue": 1,
+          "red": 1
+        },
+        "P06": {
+          "blue": 1,
+          "green": 1
+        },
+        "P01": {
+          "red": 2
+        },
+        "P09": {
+          "blue": 2
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-04-isometric.png",
+        "front": "library/views/library-library-new-04-front.png",
+        "side": "library/views/library-library-new-04-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-04.json",
+      "bomUrl": "library/parts/library-library-new-04.csv",
+      "assemblyUrl": "library/assembly/library-library-new-04.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 10
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-04",
+        "seed": 419,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-05",
+      "name": "Wide composition",
+      "pieceCount": 10,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "10 pieces",
+        "arches",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 125,
+      "widthMm": 166.6,
+      "depthMm": 75,
+      "typeCounts": {
+        "P02": 1,
+        "P01": 1,
+        "P06": 1,
+        "P03": 2,
+        "P05": 1,
+        "P07": 1,
+        "P04": 1,
+        "P08": 2
+      },
+      "colorCounts": {
+        "red": 3,
+        "green": 2,
+        "yellow": 2,
+        "blue": 3
+      },
+      "typeColorCounts": {
+        "P02": {
+          "red": 1
+        },
+        "P01": {
+          "yellow": 1
+        },
+        "P06": {
+          "blue": 1
+        },
+        "P03": {
+          "red": 1,
+          "green": 1
+        },
+        "P05": {
+          "blue": 1
+        },
+        "P07": {
+          "red": 1
+        },
+        "P04": {
+          "yellow": 1
+        },
+        "P08": {
+          "blue": 1,
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-05-isometric.png",
+        "front": "library/views/library-library-new-05-front.png",
+        "side": "library/views/library-library-new-05-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-05.json",
+      "bomUrl": "library/parts/library-library-new-05.csv",
+      "assemblyUrl": "library/assembly/library-library-new-05.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 10
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-05",
+        "seed": 523,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-06",
+      "name": "Mirror study",
+      "pieceCount": 12,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "12 pieces",
+        "arches",
+        "triangles"
+      ],
+      "heightMm": 75,
+      "widthMm": 300.1,
+      "depthMm": 90,
+      "typeCounts": {
+        "P08": 4,
+        "P02": 2,
+        "P09": 2,
+        "P01": 2,
+        "P05": 2
+      },
+      "colorCounts": {
+        "red": 4,
+        "green": 4,
+        "yellow": 2,
+        "blue": 2
+      },
+      "typeColorCounts": {
+        "P08": {
+          "blue": 2,
+          "red": 1,
+          "green": 1
+        },
+        "P02": {
+          "red": 1,
+          "green": 1
+        },
+        "P09": {
+          "yellow": 1,
+          "green": 1
+        },
+        "P01": {
+          "red": 2
+        },
+        "P05": {
+          "green": 1,
+          "yellow": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-06-isometric.png",
+        "front": "library/views/library-library-new-06-front.png",
+        "side": "library/views/library-library-new-06-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-06.json",
+      "bomUrl": "library/parts/library-library-new-06.csv",
+      "assemblyUrl": "library/assembly/library-library-new-06.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 12
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-06",
+        "seed": 631,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-example-4",
+      "name": "Twelve-piece pavilion",
+      "pieceCount": 12,
+      "category": "Pavilions",
+      "tags": [
+        "Original collection",
+        "12 pieces"
+      ],
+      "heightMm": 134.9,
+      "widthMm": 90,
+      "depthMm": 30,
+      "typeCounts": {
+        "P04": 9,
+        "P01": 3
+      },
+      "colorCounts": {
+        "red": 3,
+        "green": 3,
+        "yellow": 3,
+        "blue": 3
+      },
+      "typeColorCounts": {
+        "P04": {
+          "red": 3,
+          "yellow": 3,
+          "green": 3
+        },
+        "P01": {
+          "blue": 3
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-example-4-isometric.png",
+        "front": "library/views/library-example-4-front.png",
+        "side": "library/views/library-example-4-side.png"
+      },
+      "projectUrl": "library/projects/library-example-4.json",
+      "bomUrl": "library/parts/library-example-4.csv",
+      "assemblyUrl": "library/assembly/library-example-4.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 12
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-4",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-library-new-07",
+      "name": "Vertical rhythm",
+      "pieceCount": 12,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "12 pieces",
+        "arches",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 179.9,
+      "widthMm": 255.1,
+      "depthMm": 61.6,
+      "typeCounts": {
+        "P02": 2,
+        "P06": 1,
+        "P03": 1,
+        "P01": 1,
+        "P08": 4,
+        "P05": 1,
+        "P07": 1,
+        "P09": 1
+      },
+      "colorCounts": {
+        "red": 4,
+        "green": 3,
+        "yellow": 2,
+        "blue": 3
+      },
+      "typeColorCounts": {
+        "P02": {
+          "yellow": 1,
+          "red": 1
+        },
+        "P06": {
+          "red": 1
+        },
+        "P03": {
+          "red": 1
+        },
+        "P01": {
+          "green": 1
+        },
+        "P08": {
+          "blue": 2,
+          "green": 1,
+          "yellow": 1
+        },
+        "P05": {
+          "blue": 1
+        },
+        "P07": {
+          "red": 1
+        },
+        "P09": {
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-07-isometric.png",
+        "front": "library/views/library-library-new-07-front.png",
+        "side": "library/views/library-library-new-07-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-07.json",
+      "bomUrl": "library/parts/library-library-new-07.csv",
+      "assemblyUrl": "library/assembly/library-library-new-07.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 12
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-07",
+        "seed": 743,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-08",
+      "name": "Open landscape",
+      "pieceCount": 15,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "15 pieces",
+        "arches",
+        "cylinders",
+        "triangles",
+        "stacked"
+      ],
+      "heightMm": 120,
+      "widthMm": 301.5,
+      "depthMm": 62.4,
+      "typeCounts": {
+        "P02": 4,
+        "P01": 1,
+        "P04": 2,
+        "P03": 1,
+        "P06": 1,
+        "P08": 4,
+        "P09": 2
+      },
+      "colorCounts": {
+        "red": 2,
+        "green": 2,
+        "yellow": 8,
+        "blue": 3
+      },
+      "typeColorCounts": {
+        "P02": {
+          "yellow": 3,
+          "green": 1
+        },
+        "P01": {
+          "red": 1
+        },
+        "P04": {
+          "green": 1,
+          "yellow": 1
+        },
+        "P03": {
+          "yellow": 1
+        },
+        "P06": {
+          "yellow": 1
+        },
+        "P08": {
+          "blue": 2,
+          "yellow": 1,
+          "red": 1
+        },
+        "P09": {
+          "yellow": 1,
+          "blue": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-08-isometric.png",
+        "front": "library/views/library-library-new-08-front.png",
+        "side": "library/views/library-library-new-08-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-08.json",
+      "bomUrl": "library/parts/library-library-new-08.csv",
+      "assemblyUrl": "library/assembly/library-library-new-08.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 15
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-08",
+        "seed": 853,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-09",
+      "name": "Tiered collection",
+      "pieceCount": 15,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "15 pieces",
+        "arches",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 195,
+      "widthMm": 211.1,
+      "depthMm": 101.6,
+      "typeCounts": {
+        "P04": 2,
+        "P06": 2,
+        "P02": 3,
+        "P03": 1,
+        "P01": 2,
+        "P09": 2,
+        "P08": 2,
+        "P05": 1
+      },
+      "colorCounts": {
+        "red": 6,
+        "green": 5,
+        "yellow": 3,
+        "blue": 1
+      },
+      "typeColorCounts": {
+        "P04": {
+          "red": 1,
+          "green": 1
+        },
+        "P06": {
+          "green": 1,
+          "blue": 1
+        },
+        "P02": {
+          "red": 3
+        },
+        "P03": {
+          "green": 1
+        },
+        "P01": {
+          "yellow": 1,
+          "red": 1
+        },
+        "P09": {
+          "green": 2
+        },
+        "P08": {
+          "yellow": 1,
+          "red": 1
+        },
+        "P05": {
+          "yellow": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-09-isometric.png",
+        "front": "library/views/library-library-new-09-front.png",
+        "side": "library/views/library-library-new-09-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-09.json",
+      "bomUrl": "library/parts/library-library-new-09.csv",
+      "assemblyUrl": "library/assembly/library-library-new-09.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 15
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-09",
+        "seed": 967,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-library-new-10",
+      "name": "Twenty-piece skyline",
+      "pieceCount": 20,
+      "category": "Mixed forms",
+      "tags": [
+        "New library",
+        "20 pieces",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 149.9,
+      "widthMm": 150.1,
+      "depthMm": 105,
+      "typeCounts": {
+        "P04": 6,
+        "P01": 4,
+        "P07": 2,
+        "P06": 2,
+        "P09": 2,
+        "P03": 2,
+        "P05": 2
+      },
+      "colorCounts": {
+        "red": 5,
+        "green": 6,
+        "yellow": 4,
+        "blue": 5
+      },
+      "typeColorCounts": {
+        "P04": {
+          "green": 4,
+          "yellow": 2
+        },
+        "P01": {
+          "yellow": 1,
+          "red": 3
+        },
+        "P07": {
+          "blue": 1,
+          "red": 1
+        },
+        "P06": {
+          "blue": 1,
+          "yellow": 1
+        },
+        "P09": {
+          "blue": 2
+        },
+        "P03": {
+          "green": 1,
+          "red": 1
+        },
+        "P05": {
+          "green": 1,
+          "blue": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-library-new-10-isometric.png",
+        "front": "library/views/library-library-new-10-front.png",
+        "side": "library/views/library-library-new-10-side.png"
+      },
+      "projectUrl": "library/projects/library-library-new-10.json",
+      "bomUrl": "library/parts/library-library-new-10.csv",
+      "assemblyUrl": "library/assembly/library-library-new-10.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 20
+      },
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-10",
+        "seed": 1087,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-large25-arcaded-wall",
+      "name": "Arcaded civic wall",
+      "pieceCount": 25,
+      "category": "Arches",
+      "tags": [
+        "Original collection",
+        "25 pieces",
+        "arches"
+      ],
+      "heightMm": 134.9,
+      "widthMm": 300,
+      "depthMm": 30,
+      "typeCounts": {
+        "P02": 5,
+        "P04": 10,
+        "P03": 5,
+        "P08": 5
+      },
+      "colorCounts": {
+        "red": 6,
+        "green": 6,
+        "yellow": 6,
+        "blue": 7
+      },
+      "typeColorCounts": {
+        "P02": {
+          "blue": 2,
+          "red": 1,
+          "green": 1,
+          "yellow": 1
+        },
+        "P04": {
+          "red": 3,
+          "green": 3,
+          "yellow": 2,
+          "blue": 2
+        },
+        "P03": {
+          "yellow": 2,
+          "blue": 1,
+          "red": 1,
+          "green": 1
+        },
+        "P08": {
+          "blue": 2,
+          "red": 1,
+          "green": 1,
+          "yellow": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large25-arcaded-wall-isometric.png",
+        "front": "library/views/library-large25-arcaded-wall-front.png",
+        "side": "library/views/library-large25-arcaded-wall-side.png"
+      },
+      "projectUrl": "library/projects/library-large25-arcaded-wall.json",
+      "bomUrl": "library/parts/library-large25-arcaded-wall.csv",
+      "assemblyUrl": "library/assembly/library-large25-arcaded-wall.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-arcaded-wall",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-large25-viaduct",
+      "name": "Four-bay viaduct",
+      "pieceCount": 25,
+      "category": "Bridges",
+      "tags": [
+        "Original collection",
+        "25 pieces"
+      ],
+      "heightMm": 154.9,
+      "widthMm": 270,
+      "depthMm": 30,
+      "typeCounts": {
+        "P04": 14,
+        "P02": 4,
+        "P03": 4,
+        "P07": 3
+      },
+      "colorCounts": {
+        "red": 6,
+        "green": 7,
+        "yellow": 6,
+        "blue": 6
+      },
+      "typeColorCounts": {
+        "P04": {
+          "green": 4,
+          "yellow": 4,
+          "blue": 3,
+          "red": 3
+        },
+        "P02": {
+          "blue": 1,
+          "yellow": 1,
+          "green": 1,
+          "red": 1
+        },
+        "P03": {
+          "red": 1,
+          "blue": 1,
+          "yellow": 1,
+          "green": 1
+        },
+        "P07": {
+          "blue": 1,
+          "red": 1,
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large25-viaduct-isometric.png",
+        "front": "library/views/library-large25-viaduct-front.png",
+        "side": "library/views/library-large25-viaduct-side.png"
+      },
+      "projectUrl": "library/projects/library-large25-viaduct.json",
+      "bomUrl": "library/parts/library-large25-viaduct.csv",
+      "assemblyUrl": "library/assembly/library-large25-viaduct.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-viaduct",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-evolution-42-ev-42-17",
+      "name": "Low skyline",
+      "pieceCount": 25,
+      "category": "Mixed forms",
+      "tags": [
+        "Evolved studies",
+        "25 pieces",
+        "triangles"
+      ],
+      "heightMm": 90,
+      "widthMm": 360.2,
+      "depthMm": 90,
+      "typeCounts": {
+        "P03": 3,
+        "P01": 4,
+        "P05": 4,
+        "P04": 4,
+        "P07": 6,
+        "P02": 2,
+        "P09": 2
+      },
+      "colorCounts": {
+        "red": 9,
+        "green": 3,
+        "yellow": 5,
+        "blue": 8
+      },
+      "typeColorCounts": {
+        "P03": {
+          "red": 2,
+          "green": 1
+        },
+        "P01": {
+          "red": 2,
+          "yellow": 1,
+          "blue": 1
+        },
+        "P05": {
+          "yellow": 2,
+          "blue": 1,
+          "red": 1
+        },
+        "P04": {
+          "blue": 1,
+          "red": 2,
+          "green": 1
+        },
+        "P07": {
+          "blue": 3,
+          "red": 1,
+          "yellow": 2
+        },
+        "P02": {
+          "blue": 1,
+          "green": 1
+        },
+        "P09": {
+          "red": 1,
+          "blue": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-evolution-42-ev-42-17-isometric.png",
+        "front": "library/views/library-evolution-42-ev-42-17-front.png",
+        "side": "library/views/library-evolution-42-ev-42-17-side.png"
+      },
+      "projectUrl": "library/projects/library-evolution-42-ev-42-17.json",
+      "bomUrl": "library/parts/library-evolution-42-ev-42-17.csv",
+      "assemblyUrl": "library/assembly/library-evolution-42-ev-42-17.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-17",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-evolution-42-ev-42-15",
+      "name": "Mixed skyline",
+      "pieceCount": 25,
+      "category": "Mixed forms",
+      "tags": [
+        "Evolved studies",
+        "25 pieces",
+        "cylinders",
+        "triangles",
+        "stacked"
+      ],
+      "heightMm": 135,
+      "widthMm": 390.1,
+      "depthMm": 110,
+      "typeCounts": {
+        "P02": 7,
+        "P01": 4,
+        "P03": 2,
+        "P05": 4,
+        "P04": 2,
+        "P09": 2,
+        "P06": 2,
+        "P07": 2
+      },
+      "colorCounts": {
+        "red": 7,
+        "green": 2,
+        "yellow": 7,
+        "blue": 9
+      },
+      "typeColorCounts": {
+        "P02": {
+          "green": 1,
+          "red": 3,
+          "yellow": 2,
+          "blue": 1
+        },
+        "P01": {
+          "red": 2,
+          "yellow": 1,
+          "blue": 1
+        },
+        "P03": {
+          "red": 1,
+          "green": 1
+        },
+        "P05": {
+          "yellow": 2,
+          "blue": 2
+        },
+        "P04": {
+          "blue": 2
+        },
+        "P09": {
+          "red": 1,
+          "blue": 1
+        },
+        "P06": {
+          "yellow": 1,
+          "blue": 1
+        },
+        "P07": {
+          "yellow": 1,
+          "blue": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-evolution-42-ev-42-15-isometric.png",
+        "front": "library/views/library-evolution-42-ev-42-15-front.png",
+        "side": "library/views/library-evolution-42-ev-42-15-side.png"
+      },
+      "projectUrl": "library/projects/library-evolution-42-ev-42-15.json",
+      "bomUrl": "library/parts/library-evolution-42-ev-42-15.csv",
+      "assemblyUrl": "library/assembly/library-evolution-42-ev-42-15.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-15",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-large25-ziggurat",
+      "name": "Stepped ziggurat",
+      "pieceCount": 25,
+      "category": "Stepped forms",
+      "tags": [
+        "Original collection",
+        "25 pieces",
+        "triangles"
+      ],
+      "heightMm": 194.9,
+      "widthMm": 165,
+      "depthMm": 60,
+      "typeCounts": {
+        "P03": 5,
+        "P04": 15,
+        "P09": 5
+      },
+      "colorCounts": {
+        "red": 6,
+        "green": 6,
+        "yellow": 7,
+        "blue": 6
+      },
+      "typeColorCounts": {
+        "P03": {
+          "yellow": 2,
+          "blue": 1,
+          "red": 1,
+          "green": 1
+        },
+        "P04": {
+          "blue": 4,
+          "red": 4,
+          "green": 4,
+          "yellow": 3
+        },
+        "P09": {
+          "yellow": 2,
+          "blue": 1,
+          "red": 1,
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large25-ziggurat-isometric.png",
+        "front": "library/views/library-large25-ziggurat-front.png",
+        "side": "library/views/library-large25-ziggurat-side.png"
+      },
+      "projectUrl": "library/projects/library-large25-ziggurat.json",
+      "bomUrl": "library/parts/library-large25-ziggurat.csv",
+      "assemblyUrl": "library/assembly/library-large25-ziggurat.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-ziggurat",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-evolution-42-ev-42-12",
+      "name": "Tiered skyline",
+      "pieceCount": 25,
+      "category": "Mixed forms",
+      "tags": [
+        "Evolved studies",
+        "25 pieces",
+        "arches",
+        "cylinders",
+        "triangles"
+      ],
+      "heightMm": 150,
+      "widthMm": 390.7,
+      "depthMm": 92.1,
+      "typeCounts": {
+        "P02": 3,
+        "P06": 6,
+        "P04": 2,
+        "P01": 3,
+        "P03": 2,
+        "P07": 3,
+        "P09": 4,
+        "P05": 1,
+        "P08": 1
+      },
+      "colorCounts": {
+        "red": 4,
+        "green": 8,
+        "yellow": 6,
+        "blue": 7
+      },
+      "typeColorCounts": {
+        "P02": {
+          "blue": 1,
+          "green": 1,
+          "red": 1
+        },
+        "P06": {
+          "red": 1,
+          "green": 3,
+          "yellow": 2
+        },
+        "P04": {
+          "blue": 1,
+          "yellow": 1
+        },
+        "P01": {
+          "red": 1,
+          "blue": 1,
+          "yellow": 1
+        },
+        "P03": {
+          "red": 1,
+          "green": 1
+        },
+        "P07": {
+          "green": 2,
+          "blue": 1
+        },
+        "P09": {
+          "blue": 3,
+          "yellow": 1
+        },
+        "P05": {
+          "yellow": 1
+        },
+        "P08": {
+          "green": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-evolution-42-ev-42-12-isometric.png",
+        "front": "library/views/library-evolution-42-ev-42-12-front.png",
+        "side": "library/views/library-evolution-42-ev-42-12-side.png"
+      },
+      "projectUrl": "library/projects/library-evolution-42-ev-42-12.json",
+      "bomUrl": "library/parts/library-evolution-42-ev-42-12.csv",
+      "assemblyUrl": "library/assembly/library-evolution-42-ev-42-12.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 25
+      },
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-12",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      }
+    },
+    {
+      "id": "library-large50-pavilion",
+      "name": "Columned garden pavilion · 50 pieces",
+      "pieceCount": 50,
+      "category": "Pavilions",
+      "tags": [
+        "Original collection",
+        "50 pieces",
+        "arches",
+        "cylinders"
+      ],
+      "heightMm": 209.8,
+      "widthMm": 243,
+      "depthMm": 186,
+      "typeCounts": {
+        "P02": 8,
+        "P03": 8,
+        "P06": 8,
+        "P08": 4,
+        "P04": 12,
+        "P01": 10
+      },
+      "colorCounts": {
+        "red": 14,
+        "green": 13,
+        "yellow": 11,
+        "blue": 12
+      },
+      "typeColorCounts": {
+        "P02": {
+          "red": 3,
+          "green": 1,
+          "yellow": 2,
+          "blue": 2
+        },
+        "P03": {
+          "red": 3,
+          "green": 2,
+          "yellow": 2,
+          "blue": 1
+        },
+        "P06": {
+          "red": 1,
+          "green": 3,
+          "yellow": 2,
+          "blue": 2
+        },
+        "P08": {
+          "red": 1,
+          "green": 1,
+          "yellow": 1,
+          "blue": 1
+        },
+        "P04": {
+          "red": 3,
+          "green": 3,
+          "yellow": 3,
+          "blue": 3
+        },
+        "P01": {
+          "red": 3,
+          "green": 3,
+          "yellow": 1,
+          "blue": 3
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large50-pavilion-isometric.png",
+        "front": "library/views/library-large50-pavilion-front.png",
+        "side": "library/views/library-large50-pavilion-side.png"
+      },
+      "projectUrl": "library/projects/library-large50-pavilion.json",
+      "bomUrl": "library/parts/library-large50-pavilion.csv",
+      "assemblyUrl": "library/assembly/library-large50-pavilion.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 50
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-pavilion",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-large50-courtyard",
+      "name": "Courtyard fortress · 50 pieces",
+      "pieceCount": 50,
+      "category": "Walls",
+      "tags": [
+        "Original collection",
+        "50 pieces"
+      ],
+      "heightMm": 134.8,
+      "widthMm": 393,
+      "depthMm": 153,
+      "typeCounts": {
+        "P02": 10,
+        "P03": 10,
+        "P01": 10,
+        "P04": 20
+      },
+      "colorCounts": {
+        "red": 14,
+        "green": 12,
+        "yellow": 12,
+        "blue": 12
+      },
+      "typeColorCounts": {
+        "P02": {
+          "red": 3,
+          "green": 1,
+          "yellow": 3,
+          "blue": 3
+        },
+        "P03": {
+          "red": 3,
+          "green": 3,
+          "yellow": 3,
+          "blue": 1
+        },
+        "P01": {
+          "red": 3,
+          "green": 3,
+          "yellow": 1,
+          "blue": 3
+        },
+        "P04": {
+          "red": 5,
+          "green": 5,
+          "yellow": 5,
+          "blue": 5
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large50-courtyard-isometric.png",
+        "front": "library/views/library-large50-courtyard-front.png",
+        "side": "library/views/library-large50-courtyard-side.png"
+      },
+      "projectUrl": "library/projects/library-large50-courtyard.json",
+      "bomUrl": "library/parts/library-large50-courtyard.csv",
+      "assemblyUrl": "library/assembly/library-large50-courtyard.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 50
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-courtyard",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-large50-stepped-wall",
+      "name": "Stepped city wall · 50 pieces",
+      "pieceCount": 50,
+      "category": "Walls",
+      "tags": [
+        "Original collection",
+        "50 pieces"
+      ],
+      "heightMm": 179.8,
+      "widthMm": 609,
+      "depthMm": 90,
+      "typeCounts": {
+        "P02": 10,
+        "P03": 10,
+        "P01": 10,
+        "P04": 20
+      },
+      "colorCounts": {
+        "red": 14,
+        "green": 12,
+        "yellow": 12,
+        "blue": 12
+      },
+      "typeColorCounts": {
+        "P02": {
+          "red": 3,
+          "green": 1,
+          "yellow": 3,
+          "blue": 3
+        },
+        "P03": {
+          "red": 3,
+          "green": 3,
+          "yellow": 3,
+          "blue": 1
+        },
+        "P01": {
+          "red": 3,
+          "green": 3,
+          "yellow": 1,
+          "blue": 3
+        },
+        "P04": {
+          "red": 5,
+          "green": 5,
+          "yellow": 5,
+          "blue": 5
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-large50-stepped-wall-isometric.png",
+        "front": "library/views/library-large50-stepped-wall-front.png",
+        "side": "library/views/library-large50-stepped-wall-side.png"
+      },
+      "projectUrl": "library/projects/library-large50-stepped-wall.json",
+      "bomUrl": "library/parts/library-large50-stepped-wall.csv",
+      "assemblyUrl": "library/assembly/library-large50-stepped-wall.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 50
+      },
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-stepped-wall",
+        "seed": 42,
+        "algorithm": null
+      }
+    },
+    {
+      "id": "library-evolution-42-ev-42-54",
+      "name": "Tall mixed skyline",
+      "pieceCount": 50,
+      "category": "Mixed forms",
+      "tags": [
+        "Evolved studies",
+        "50 pieces",
+        "arches",
+        "cylinders",
+        "triangles",
+        "stacked"
+      ],
+      "heightMm": 239.8,
+      "widthMm": 450.2,
+      "depthMm": 105,
+      "typeCounts": {
+        "P01": 4,
+        "P04": 14,
+        "P03": 2,
+        "P02": 8,
+        "P08": 2,
+        "P06": 4,
+        "P05": 6,
+        "P07": 6,
+        "P09": 4
+      },
+      "colorCounts": {
+        "red": 15,
+        "green": 11,
+        "yellow": 13,
+        "blue": 11
+      },
+      "typeColorCounts": {
+        "P01": {
+          "red": 2,
+          "green": 1,
+          "yellow": 1
+        },
+        "P04": {
+          "green": 5,
+          "blue": 2,
+          "yellow": 4,
+          "red": 3
+        },
+        "P03": {
+          "yellow": 1,
+          "red": 1
+        },
+        "P02": {
+          "red": 3,
+          "blue": 2,
+          "yellow": 2,
+          "green": 1
+        },
+        "P08": {
+          "red": 1,
+          "blue": 1
+        },
+        "P06": {
+          "yellow": 2,
+          "red": 1,
+          "green": 1
+        },
+        "P05": {
+          "green": 2,
+          "yellow": 1,
+          "red": 1,
+          "blue": 2
+        },
+        "P07": {
+          "red": 2,
+          "blue": 2,
+          "yellow": 2
+        },
+        "P09": {
+          "blue": 2,
+          "green": 1,
+          "red": 1
+        }
+      },
+      "views": {
+        "isometric": "library/views/library-evolution-42-ev-42-54-isometric.png",
+        "front": "library/views/library-evolution-42-ev-42-54-front.png",
+        "side": "library/views/library-evolution-42-ev-42-54-side.png"
+      },
+      "projectUrl": "library/projects/library-evolution-42-ev-42-54.json",
+      "bomUrl": "library/parts/library-evolution-42-ev-42-54.csv",
+      "assemblyUrl": "library/assembly/library-evolution-42-ev-42-54.html",
+      "evidence": {
+        "passed": true,
+        "gates": 8,
+        "durationSeconds": 10,
+        "robustTrials": 3,
+        "prefixCount": 50
+      },
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-50-proof.json",
+        "recordId": "evolution-42-ev-42-54",
+        "seed": 42,
+        "algorithm": "1.0.0"
+      }
+    }
+  ]
+}

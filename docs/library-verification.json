@@ -1,0 +1,430 @@
+{
+  "createdAt": "2026-12-01T21:33:23.586Z",
+  "entries": 24,
+  "distinctGeometries": 24,
+  "newDesigns": 10,
+  "counts": {
+    "2": 1,
+    "3": 1,
+    "5": 1,
+    "6": 1,
+    "8": 2,
+    "10": 2,
+    "12": 3,
+    "15": 2,
+    "20": 1,
+    "25": 6,
+    "50": 4
+  },
+  "views": 72,
+  "proofs": [
+    {
+      "id": "library-example-1",
+      "count": 2,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-1",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 2,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-example-2",
+      "count": 3,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-2",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 3,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-example-3",
+      "count": 6,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-3",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 6,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-example-4",
+      "count": 12,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "example-4",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 12,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large25-viaduct",
+      "count": 25,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-viaduct",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large25-ziggurat",
+      "count": 25,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-ziggurat",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large25-arcaded-wall",
+      "count": 25,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large25-arcaded-wall",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large50-courtyard",
+      "count": 50,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-courtyard",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 50,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large50-stepped-wall",
+      "count": 50,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-stepped-wall",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 50,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-large50-pavilion",
+      "count": 50,
+      "source": {
+        "group": "Original collection",
+        "file": "examples/all-examples.json",
+        "recordId": "large50-pavilion",
+        "seed": 42,
+        "algorithm": null
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 50,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-evolution-42-ev-42-15",
+      "count": 25,
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-15",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-evolution-42-ev-42-17",
+      "count": 25,
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-17",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-evolution-42-ev-42-12",
+      "count": 25,
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-25-proof.json",
+        "recordId": "evolution-42-ev-42-12",
+        "seed": 42,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 25,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-evolution-42-ev-42-54",
+      "count": 50,
+      "source": {
+        "group": "Evolved studies",
+        "file": "examples/evolution-50-proof.json",
+        "recordId": "evolution-42-ev-42-54",
+        "seed": 42,
+        "algorithm": "1.0.0"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 50,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-01",
+      "count": 5,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-01",
+        "seed": 101,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 5,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-02",
+      "count": 8,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-02",
+        "seed": 211,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 8,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-03",
+      "count": 8,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-03",
+        "seed": 307,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 8,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-04",
+      "count": 10,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-04",
+        "seed": 419,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 10,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-05",
+      "count": 10,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-05",
+        "seed": 523,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 10,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-06",
+      "count": 12,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-06",
+        "seed": 631,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 12,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-07",
+      "count": 12,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-07",
+        "seed": 743,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 12,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-08",
+      "count": 15,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-08",
+        "seed": 853,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 15,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-09",
+      "count": 15,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-09",
+        "seed": 967,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 15,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    },
+    {
+      "id": "library-library-new-10",
+      "count": 20,
+      "source": {
+        "group": "New library",
+        "file": "examples/library-new.json",
+        "recordId": "library-new-10",
+        "seed": 1087,
+        "algorithm": "1.0.1"
+      },
+      "nominalSeconds": 10.000000000000073,
+      "robustnessTrials": 3,
+      "prefixes": 20,
+      "minimumPrefixSeconds": 10.000000000000073,
+      "allEightGates": true,
+      "physicalSignatureMatched": true
+    }
+  ]
+}

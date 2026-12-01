@@ -1,4 +1,10 @@
-# BlockLab 2.0 architecture
+# BlockLab 2.2 architecture
+
+## Bundled construction library
+
+`construction-library.js` validates the bounded manifest, exact type-color counts, asset paths and source project evidence. `construction-library-ui.js` lazily loads the local manifest and selected projects, keeps search/filter state and prevents stale async opens. The main opening handler allocates current unreserved physical IDs atomically, preserves the current catalog/settings and loads an unaccepted draft. Source catalog/settings stay in provenance rather than the legacy fields that replace workspace configuration.
+
+`public/library` contains the manifest, 24 portable projects/parts/assembly documents and three mesh views per design. `build-construction-library.mjs` combines the archived reference campaigns and ten new accepted designs, checks physical proof signatures, and exports actual mesh images using the existing depth-buffered renderer. `verify-construction-library.mjs` independently checks all packaged records, views, stock, distinct geometry and historical opening semantics. Runtime browsing uses bundled static files; Sharp is required only for authoring them.
 
 BlockLab is a static browser application built with Vite. Three.js renders geometry in millimeters; Rapier uses meters, kilograms and seconds. Geometry, physics, validation, inventory and search also run in Node tests. A Web Worker runs numerical validation and search. No backend, account, paid API or remote runtime dependency is required.
 

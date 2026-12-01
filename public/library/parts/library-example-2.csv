@@ -1,0 +1,4 @@
+"id","name","color","symbol","quantity","available","enabled","reserved","remaining","dimensions","physicalIds"
+"P01","Long rectangular prism","yellow","Y","1","1","1","0","0","90 × 15 × 30 mm","P01-YELLOW-001"
+"P04","Cube","red","R","1","5","5","0","4","30 × 30 × 30 mm","P04-RED-001"
+"P04","Cube","blue","B","1","5","5","0","4","30 × 30 × 30 mm","P04-BLUE-001"

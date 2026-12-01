@@ -36,5 +36,5 @@ export function loadProjectV2(storage=globalThis.localStorage){
   return {catalog:clone(DEFAULT_CATALOG),instances:[],gallery:[],validation:null,title:'Project recovery required',inventoryVersion:'2.0',recovery:{reason:error.message,originalJSON:raw,key:current?STORAGE_KEY:LEGACY_STORAGE_KEY},quarantinedRecords:[],migrationBackupKey:backupKey||(current?STORAGE_KEY:LEGACY_STORAGE_KEY)};
  }
 }
-export function saveProjectV2(data,storage=globalThis.localStorage){storage.setItem(STORAGE_KEY,encodeStoredJSON(JSON.stringify({...data,version:'2.1.0',inventoryVersion:'2.0',savedAt:new Date().toISOString()})))}
+export function saveProjectV2(data,storage=globalThis.localStorage){storage.setItem(STORAGE_KEY,encodeStoredJSON(JSON.stringify({...data,version:'2.2.0',inventoryVersion:'2.0',savedAt:new Date().toISOString()})))}
 export function originalBackup(storage=globalThis.localStorage){return storage?.getItem('blocklab-phase1-backup')||storage?.getItem(LEGACY_STORAGE_KEY)||null}

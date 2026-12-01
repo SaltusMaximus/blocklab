@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "results": 10,
+  "counts": [
+    5,
+    8,
+    8,
+    10,
+    10,
+    12,
+    12,
+    15,
+    15,
+    20
+  ],
+  "prefixes": 115,
+  "nominalSeconds": 10,
+  "robustTrialsEach": 3,
+  "everyPrefixSeconds": 10,
+  "allEightGates": true,
+  "exactPhysicalSignatures": true,
+  "exactInventory": true,
+  "geometryUniqueAgainstReferencesAndEV": true,
+  "independentTypedDistanceCheck": true,
+  "fullProofChecks": 10
+}

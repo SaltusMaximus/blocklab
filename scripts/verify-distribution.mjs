@@ -6,6 +6,7 @@ import {DEFAULT_CATALOG} from '../src/catalog.js';
 import {inventoryTotals,inventoryCheck} from '../src/inventory.js';
 import {DEFAULT_EVOLUTION_CONFIG,EVOLUTION_VERSION,normalizeEvolutionConfig} from '../src/evolution.js';
 import {constructionKey} from '../src/uniqueness.js';
+import {verifyConstructionLibrary} from './verify-construction-library.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dist=path.join(root,'dist');const html=fs.readFileSync(path.join(dist,'index.html'),'utf8');
 assert(!/<(?:script|link)[^>]+(?:src|href)=["']https?:/i.test(html),'Distribution must not request remote scripts/styles.');
@@ -34,4 +35,5 @@ for(const [campaign,count] of [[evolved25,25],[evolved50,50]])for(const result o
  if(count===25)keys.add(constructionKey(result.instances,campaign.catalog,{level:'geometry'}));
 }
 assert.equal(keys.size,3,'The default campaign must contain three distinct geometries.');
-console.log(JSON.stringify({builtEntry:true,localAssets:files,offlineDependencyReferences:true,validatedReferenceCounts:examples.results.map(r=>r.instances.length),evolutionEvidence:{algorithmVersion:EVOLUTION_VERSION,defaultConfigurationMatches:true,distinct25PieceBuilds:keys.size,accepted50PieceBuilds:evolved50.results.length},totalBytes:files.reduce((s,f)=>s+fs.statSync(path.join(dist,'assets',f)).size,0)},null,2));
+const constructionLibrary=await verifyConstructionLibrary(dist);
+console.log(JSON.stringify({builtEntry:true,localAssets:files,offlineDependencyReferences:true,validatedReferenceCounts:examples.results.map(r=>r.instances.length),evolutionEvidence:{algorithmVersion:EVOLUTION_VERSION,defaultConfigurationMatches:true,distinct25PieceBuilds:keys.size,accepted50PieceBuilds:evolved50.results.length},constructionLibrary,totalBytes:files.reduce((s,f)=>s+fs.statSync(path.join(dist,'assets',f)).size,0)},null,2));

@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-01T19:44:09.255Z",
+  "checkedAt": "2026-12-01T21:43:58.914Z",
   "origin": "http://127.0.0.1:5177",
   "entry": 200,
   "assets": [
     {
-      "path": "/assets/index-Dsxfn4Qx.js",
+      "path": "/assets/index-DwZ63rZI.js",
       "status": 200,
-      "bytes": 3030997,
+      "bytes": 3055796,
       "contentType": "text/javascript; charset=utf-8"
     },
     {
-      "path": "/assets/index-BBSQ6OAJ.css",
+      "path": "/assets/index-DaZbAamC.css",
       "status": 200,
-      "bytes": 21354,
+      "bytes": 26885,
       "contentType": "text/css; charset=utf-8"
     },
     {
@@ -26,6 +26,54 @@
       "status": 200,
       "bytes": 1748993,
       "contentType": "application/json"
+    },
+    {
+      "path": "/library/index.json",
+      "status": 200,
+      "bytes": 43101,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/library/catalog.html",
+      "status": 200,
+      "bytes": 21536,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/library/overview.png",
+      "status": 200,
+      "bytes": 628725,
+      "contentType": "image/png"
+    },
+    {
+      "path": "/library/projects/library-library-new-10.json",
+      "status": 200,
+      "bytes": 249645,
+      "contentType": "application/json"
+    },
+    {
+      "path": "/library/parts/library-library-new-10.csv",
+      "status": 200,
+      "bytes": 1451,
+      "contentType": "application/octet-stream"
+    },
+    {
+      "path": "/library/assembly/library-library-new-10.html",
+      "status": 200,
+      "bytes": 41713,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "path": "/library/views/library-library-new-10-isometric.png",
+      "status": 200,
+      "bytes": 171182,
+      "contentType": "image/png"
+    },
+    {
+      "path": "/library/views/library-library-new-10-front.svg",
+      "status": 200,
+      "bytes": 72484,
+      "contentType": "image/svg+xml"
     }
   ],
   "missingFile": 404

@@ -1,4 +1,10 @@
-# BlockLab 2.1 user manual
+# BlockLab 2.2 user manual
+
+## Construction library
+
+Choose **Construction library** in the top bar or the book icon. Browse 24 different constructions, search names/tags and filter sizes or categories. Each detail provides isometric, front and side views, Project JSON, Parts CSV and printable Assembly HTML. The ten new designs include small, tall, wide and tiered studies. All files work offline.
+
+**Open in workspace** checks current stock and geometry, preserves inventory/settings/reservations, and loads a draft in Advanced. Use **Validate build** before treating it as locally accepted. Its source proof remains recorded history. Downloads remain available when current stock cannot build the selected design. See [CONSTRUCTION_LIBRARY.md](CONSTRUCTION_LIBRARY.md) for the full collection and reproduction instructions.
 
 ## Quick create
 

@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const run=(args,file)=>{const result=spawnSync(process.execPath,args,{cwd:root,encoding:'utf8',windowsHide:true,maxBuffer:20*1024*1024});const log=(result.stdout||'')+(result.stderr||'');fs.writeFileSync(new URL('../docs/'+file,import.meta.url),log);if(result.status!==0){console.error(log);throw Error(args.join(' ')+' failed with '+result.status)}return log};
 const testLog=run(['--test',...fs.readdirSync(new URL('../tests/',import.meta.url)).filter(f=>f.endsWith('.test.js')).map(f=>'tests/'+f)],'test-results.tap');
+run(['scripts/check-library-new.mjs'],'library-new-check.json');
 run(['node_modules/vite/bin/vite.js','build'],'build-results.txt');
 const distributionLog=run(['scripts/verify-distribution.mjs'],'distribution-check.json');
 const summary={executedAt:new Date().toISOString(),node:process.version,tests:Number(testLog.match(/# tests (\d+)/)?.[1]),passed:Number(testLog.match(/# pass (\d+)/)?.[1]),failed:Number(testLog.match(/# fail (\d+)/)?.[1]),productionBuild:true,distribution:JSON.parse(distributionLog)};
