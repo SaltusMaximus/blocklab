@@ -1,15 +1,26 @@
 {
-  "executedAt": "2026-12-01T21:42:45.347Z",
+  "executedAt": "2026-12-03T21:33:37.696Z",
   "node": "v22.23.2",
-  "tests": 228,
-  "passed": 228,
+  "tests": 259,
+  "passed": 259,
   "failed": 0,
   "productionBuild": true,
+  "offline": {
+    "passed": true,
+    "version": "2.3.0",
+    "buildId": "746bcb7cf0028a0e4a012e72ca5bc6b4afe165274b441da1a5bd84625ef8ef35",
+    "assets": 231,
+    "totalBytes": 27928348,
+    "curatedProjects": 24,
+    "allDistFilesListed": true,
+    "allHashesVerified": true,
+    "metadataSelfHashExcluded": true
+  },
   "distribution": {
     "builtEntry": true,
     "localAssets": [
-      "index-DaZbAamC.css",
-      "index-DwZ63rZI.js",
+      "index-CQrT9wZy.css",
+      "index-CzJ4-GEX.js",
       "search-worker-Cl1dTf_9.js"
     ],
     "offlineDependencyReferences": true,
@@ -53,6 +64,6 @@
         "50": 4
       }
     },
-    "totalBytes": 5444951
+    "totalBytes": 5467529
   }
 }

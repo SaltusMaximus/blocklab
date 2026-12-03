@@ -59,3 +59,73 @@
 .quick-best strong{font-size:12px;color:#51784e;font-variant-numeric:tabular-nums}
 .quick-progress-card>.note{font-size:9px;margin-top:10px}
 @media(max-width:1000px){.quick-intro,.quick-main-fields{padding-left:16px;padding-right:16px}.quick-details>summary,.quick-launch{padding-left:16px;padding-right:16px}.quick-details-content{padding-left:16px;padding-right:16px}#quick-progress{padding-left:16px;padding-right:16px}.quick-intro h2{font-size:18px}.quick-number-fields{gap:8px}.quick-number-fields input{font-size:24px;padding:10px 8px}}
+
+/* Phone navigation keeps the desktop workspace and detailed tools available. */
+.mobile-actions,.mobile-menu,.mobile-drawer-head,.mobile-drawer-backdrop,.touch-help{display:none}
+.mobile-menu[hidden]{display:none!important}
+.offline-dialog .modal{font-size:16px;line-height:1.55;width:min(820px,100%)}
+.offline-dialog .modal header h2{font-size:24px}
+.offline-dialog .modal header p{font-size:14px;line-height:1.5}
+.offline-dialog .modal header>button{min-width:44px;min-height:44px;flex:0 0 auto}
+.offline-ui h3{font-size:18px;line-height:1.4;margin-bottom:10px}
+.offline-ui p,.offline-ui li{font-size:16px;line-height:1.6}
+.offline-ui ol{padding-left:24px;margin:12px 0}
+.offline-ui li+li{margin-top:8px}
+.offline-install{margin-bottom:22px}
+.offline-install>p,.offline-ui .offline-storage-note{font-size:14px;color:#586c60}
+.offline-status{background:#eef2e8;border:1px solid #d1ddcb;border-radius:7px;padding:16px;margin:18px 0}
+.offline-status.verified{background:#e9f4e6;border-color:#b6d0b4}
+.offline-status p+p{margin-top:9px}
+.offline-status progress{width:100%;height:18px;accent-color:#306652;margin-top:12px}
+.offline-ui .offline-counts{font-size:14px;font-variant-numeric:tabular-nums}
+.offline-warning,.offline-error{color:#8d4d28}
+.offline-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+.offline-ui button{min-height:44px;font-size:16px;padding:10px 14px}
+.offline-test{border-top:1px solid var(--line);padding-top:20px;margin-top:16px}
+.offline-test>p{margin-top:12px}
+.offline-storage-note{margin-top:20px}
+@media(max-width:600px){.offline-actions{flex-direction:column}.offline-actions button{width:100%}.offline-dialog .modal header{gap:12px}.offline-dialog .modal header>div{min-width:0}.offline-dialog .modal header h2{font-size:22px}.offline-dialog .modal-body{padding:16px}}
+@media(pointer:coarse){.pointer-help{display:none}.touch-help{display:inline}}
+@media(max-width:740px){
+  .header{padding:0 8px;gap:8px;min-width:0}
+  .header-actions,.brand .divider{display:none}
+  .brand{gap:0;flex:0 0 auto}
+  .brand strong{font-size:15px}
+  .mobile-actions{display:flex;gap:5px;margin-left:auto;align-items:center}
+  .mobile-actions button{min-height:44px;font-size:14px;padding:7px 9px;white-space:nowrap}
+  .mobile-menu{position:fixed;top:60px;right:8px;z-index:30;display:flex;flex-direction:column;gap:4px;width:min(280px,calc(100vw - 58px));max-height:calc(100dvh - 76px);overflow:auto;padding:8px;border:1px solid #cdd9ce;border-radius:8px;background:#f8faf5;box-shadow:0 10px 35px #17332333;overscroll-behavior:contain}
+  .mobile-menu button{font-size:16px;min-height:44px;padding:10px 12px;text-align:left}
+  .rail{gap:10px}
+  .rail button{height:44px;width:40px;min-height:44px}
+  .app.sidebar-open .sidebar{overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom,0px)}
+  .app.sidebar-open .mobile-drawer-backdrop{display:block;position:fixed;left:42px;right:0;top:56px;bottom:0;z-index:11;border:0;border-radius:0;background:#142c2259;padding:0}
+  .mobile-drawer-head{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line);background:#f8faf5}
+  .mobile-drawer-head strong{font-size:16px}
+  .mobile-drawer-head button{min-height:44px;font-size:14px}
+  .sidebar .tab-bar{gap:12px;padding:0 12px}
+  .sidebar .tab-bar button{min-height:44px;font-size:13px;white-space:nowrap}
+  .sidebar input:not([type=range]):not([type=checkbox]),.sidebar select,.sidebar textarea{font-size:16px;min-height:44px}
+  .sidebar label,.sidebar .note,.quick-intro p,.quick-details-content>p,.quick-details-content .note,.quick-launch>.note{font-size:14px;line-height:1.5}
+  .sidebar button,.quick-details>summary{min-height:44px;font-size:14px}
+  .quick-kicker,.quick-stock,.quick-details>summary small,.quick-weight-heading output,.quick-empty,.quick-best span,.quick-progress-card>.note,.quick-progress-metrics small,.quick-feedback{font-size:13px}
+  .quick-number-fields input{font-size:26px!important}
+  .quick-weight-controls{grid-template-columns:minmax(0,1fr) 60px}
+  .quick-weight-controls input[type=number]{width:60px}
+  .quick-weight-controls input[type=range]{height:44px}
+  .quick-progress-heading h3{font-size:14px}
+  .quick-generate{font-size:16px!important}
+  .workspace-title{gap:8px;align-items:flex-start}
+  .workspace-title>div:first-child{min-width:0}
+  .workspace-title h2{overflow-wrap:anywhere}
+  .workspace-title .right{flex-wrap:wrap;justify-content:flex-end;flex:0 0 auto;max-width:120px}
+  .workspace-title .right button{min-height:40px;font-size:12px}
+  .view-toolbar{left:7px;right:7px;top:8px;overflow-x:auto;overscroll-behavior:contain}
+  .view-toolbar button{min-height:44px;min-width:44px;font-size:11px;padding:7px;flex:1 0 auto}
+  .canvas-tools{left:8px;top:66px}
+  .canvas-tools button{min-height:40px;width:40px}
+  .pointer-help{display:none}
+  .touch-help{display:inline}
+  .viewport-label{left:12px;bottom:12px;right:40px;font-size:11px;pointer-events:none}
+  .bottom{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+  .bottom-title .tabs button,.bottom-title .flex button{min-height:40px}
+}

@@ -1,5 +1,19 @@
 # Change log
 
+## 2.3 — offline phone installation
+
+- Added an explicit offline download with verified progress and completion status, covering the app, physics worker and full bundled construction library.
+- Added a Home Screen app manifest and icons, with phone installation and cold-launch instructions.
+- Keep complete offline downloads available when a temporary hosting connection closes. Incomplete downloads are never reported as ready.
+- Added guidance for a temporary public HTTPS download window and scoped shutdown verification, while keeping saved projects in the phone browser.
+
+## 2.2.1 — phone access
+
+- Added visible phone Create, Library and Menu controls, a closable controls drawer, compact library filters and larger touch targets.
+- Fit orthographic construction views to the available viewport across phone sizes, preserving model geometry and proof records.
+- Keep Quick create free of editing gizmos, including after resetting live physics; retain the advanced editor and existing desktop tools.
+- Documented private HTTPS hosting through Tailscale Serve and browser-local project storage.
+
 ## 2.2 — bundled construction library
 
 - Added 24 different reference constructions, including ten new fully verified designs from 5 to 20 pieces and the existing 25-/50-piece examples.

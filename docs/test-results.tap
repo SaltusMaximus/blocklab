@@ -3,1386 +3,1572 @@ TAP version 13
 # Subtest: vertical insertion is continuously clear above a supporting face
 ok 1 - vertical insertion is continuously clear above a supporting face
   ---
-  duration_ms: 2.0765
+  duration_ms: 2.8039
   type: 'test'
   ...
 # Subtest: blocked vertical insertion is rejected even when final bounding boxes do not overlap
 ok 2 - blocked vertical insertion is rejected even when final bounding boxes do not overlap
   ---
-  duration_ms: 1.5031
+  duration_ms: 2.0036
   type: 'test'
   ...
 # Subtest: bridge assembly validates each independently standing prefix
 ok 3 - bridge assembly validates each independently standing prefix
   ---
-  duration_ms: 358.6088
+  duration_ms: 356.2034
   type: 'test'
   ...
 # Subtest: an assembly requiring support from a future piece is not accepted
 ok 4 - an assembly requiring support from a future piece is not accepted
   ---
-  duration_ms: 1.0547
+  duration_ms: 1.1301
   type: 'test'
   ...
 # Subtest: arch is placed as a hollow rigid body without temporary support
 ok 5 - arch is placed as a hollow rigid body without temporary support
   ---
-  duration_ms: 262.8139
+  duration_ms: 225.9879
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: all 36 geometry/color categories have exact physical stock, enabled and remaining quantities
 ok 6 - all 36 geometry/color categories have exact physical stock, enabled and remaining quantities
   ---
-  duration_ms: 62.004
+  duration_ms: 56.0373
   type: 'test'
   ...
 # Subtest: BOM subtracts reservations and enabled stock while displaying deficits without clamping
 ok 7 - BOM subtracts reservations and enabled stock while displaying deficits without clamping
   ---
-  duration_ms: 1.9967
+  duration_ms: 1.5219
   type: 'test'
   ...
 # Subtest: assembly labels and category balances use current recolors instead of old strings
 ok 8 - assembly labels and category balances use current recolors instead of old strings
   ---
-  duration_ms: 2.862
+  duration_ms: 3.6061
   type: 'test'
   ...
 # Subtest: nonvertical draft insertion directions are represented honestly and step references are checked
 ok 9 - nonvertical draft insertion directions are represented honestly and step references are checked
   ---
-  duration_ms: 4.4593
+  duration_ms: 3.3899
   type: 'test'
   ...
 # Subtest: printable color labels remain useful in black-and-white and all external text is escaped
 ok 10 - printable color labels remain useful in black-and-white and all external text is escaped
   ---
-  duration_ms: 4.1747
+  duration_ms: 4.0651
   type: 'test'
   ...
 # Subtest: certified printed instructions require actual unchanged trusted physical evidence
 ok 11 - certified printed instructions require actual unchanged trusted physical evidence
   ---
-  duration_ms: 7.6515
+  duration_ms: 7.4044
   type: 'test'
   ...
 # Subtest: unknown current or reserved categories cannot silently enter a bill of materials
 ok 12 - unknown current or reserved categories cannot silently enter a bill of materials
   ---
-  duration_ms: 0.5304
+  duration_ms: 0.5863
   type: 'test'
   ...
 # Subtest: authoritative monochrome cell limits are enforced before assignment
 ok 13 - authoritative monochrome cell limits are enforced before assignment
   ---
-  duration_ms: 38.0216
+  duration_ms: 38.3149
   type: 'test'
   ...
 # Subtest: aggregate analyzer proves original color totals and all-100 inventory feasibility
 ok 14 - aggregate analyzer proves original color totals and all-100 inventory feasibility
   ---
-  duration_ms: 1.9856
+  duration_ms: 1.6671
   type: 'test'
   ...
 # Subtest: largest remainder has deterministic ties and never changes exact requirements
 ok 15 - largest remainder has deterministic ties and never changes exact requirements
   ---
-  duration_ms: 5.7307
+  duration_ms: 24.9842
   type: 'test'
   ...
 # Subtest: source instances and geometry are immutable; explicit recolor drops physical allocation IDs
 ok 16 - source instances and geometry are immutable; explicit recolor drops physical allocation IDs
   ---
-  duration_ms: 2.4129
+  duration_ms: 11.7497
   type: 'test'
   ...
 # Subtest: geometry/color flow incorporates exact, minimum and excluded geometry constraints
 ok 17 - geometry/color flow incorporates exact, minimum and excluded geometry constraints
   ---
-  duration_ms: 2.8425
+  duration_ms: 2.6839
   type: 'test'
   ...
 # Subtest: small exhaustive color solutions match an independent brute-force reference
 ok 18 - small exhaustive color solutions match an independent brute-force reference
   ---
-  duration_ms: 30.8007
+  duration_ms: 21.8487
   type: 'test'
   ...
 # Subtest: mandatory/prohibited cells, contradictory bounds, unknown and locked positions fail explicitly
 ok 19 - mandatory/prohibited cells, contradictory bounds, unknown and locked positions fail explicitly
   ---
-  duration_ms: 2.5076
+  duration_ms: 2.6395
   type: 'test'
   ...
 # Subtest: symmetry is an equality constraint and incompatible parity is proven impossible
 ok 20 - symmetry is an equality constraint and incompatible parity is proven impossible
   ---
-  duration_ms: 3.0832
+  duration_ms: 3.1845
   type: 'test'
   ...
 # Subtest: rotational color equality works on four centered positions without changing geometry
 ok 21 - rotational color equality works on four centered positions without changing geometry
   ---
-  duration_ms: 3.7888
+  duration_ms: 3.5024
   type: 'test'
   ...
 # Subtest: adjacency is solved as a real graph constraint, including odd-cycle infeasibility
 ok 22 - adjacency is solved as a real graph constraint, including odd-cycle infeasibility
   ---
-  duration_ms: 4.8633
+  duration_ms: 4.6297
   type: 'test'
   ...
 # Subtest: all coordinate patterns have deterministic documented assignments
 ok 23 - all coordinate patterns have deterministic documented assignments
   ---
-  duration_ms: 18.4208
+  duration_ms: 15.8352
   type: 'test'
   ...
 # Subtest: contrast and functional role patterns obey cell stock
 ok 24 - contrast and functional role patterns obey cell stock
   ---
-  duration_ms: 28.0862
+  duration_ms: 25.6097
   type: 'test'
   ...
 # Subtest: enabled stock, prohibited colors and explicit legacy stock are honored
 ok 25 - enabled stock, prohibited colors and explicit legacy stock are honored
   ---
-  duration_ms: 5.422
+  duration_ms: 4.7626
   type: 'test'
   ...
 # Subtest: bounded feasibility never presents a node limit as an impossibility proof
 ok 26 - bounded feasibility never presents a node limit as an impossibility proof
   ---
-  duration_ms: 4.6599
+  duration_ms: 4.8951
   type: 'test'
   ...
 # Subtest: exhaustive variants quotient interchangeable IDs and quarter-turn symmetry
 ok 27 - exhaustive variants quotient interchangeable IDs and quarter-turn symmetry
   ---
-  duration_ms: 2.7773
+  duration_ms: 3.0033
   type: 'test'
   ...
 # Subtest: pagination and a JSON-round-tripped DFS checkpoint return every variant exactly once
 ok 28 - pagination and a JSON-round-tripped DFS checkpoint return every variant exactly once
   ---
-  duration_ms: 24.5979
+  duration_ms: 27.9927
   type: 'test'
   ...
 # Subtest: node-budget checkpoints recover even when a page has no complete assignment
 ok 29 - node-budget checkpoints recover even when a page has no complete assignment
   ---
-  duration_ms: 24.6145
+  duration_ms: 17.4126
   type: 'test'
   ...
 # Subtest: cancellation returns a resumable state and pause yields to the event loop
 ok 30 - cancellation returns a resumable state and pause yields to the event loop
   ---
-  duration_ms: 72.2054
+  duration_ms: 38.8585
   type: 'test'
   ...
 # Subtest: changed stock and malformed branch cursors invalidate a checkpoint without resetting silently
 ok 31 - changed stock and malformed branch cursors invalidate a checkpoint without resetting silently
   ---
-  duration_ms: 4.0511
+  duration_ms: 3.418
   type: 'test'
   ...
 # Subtest: score components are explicit and preferred colors never override hard constraints
 ok 32 - score components are explicit and preferred colors never override hard constraints
   ---
-  duration_ms: 4.7365
+  duration_ms: 2.6152
   type: 'test'
   ...
 # Subtest: normalization rejects invalid percentages, counts and unsupported logical colors
 ok 33 - normalization rejects invalid percentages, counts and unsupported logical colors
   ---
-  duration_ms: 18.9197
+  duration_ms: 1.4329
   type: 'test'
   ...
 # Subtest: three uniqueness levels ignore interchangeable logical and physical IDs
 ok 34 - three uniqueness levels ignore interchangeable logical and physical IDs
   ---
-  duration_ms: 5.1491
+  duration_ms: 5.1858
   type: 'test'
   ...
 # Subtest: translation, intrinsic block symmetry, global yaw and optional mirrors use actual geometry
 ok 35 - translation, intrinsic block symmetry, global yaw and optional mirrors use actual geometry
   ---
-  duration_ms: 26.4429
+  duration_ms: 71.0382
   type: 'test'
   ...
 # Subtest: library loads lazily at the app base, renders 24 image cards and keeps filters on back navigation
 ok 36 - library loads lazily at the app base, renders 24 image cards and keeps filters on back navigation
   ---
-  duration_ms: 75.7752
+  duration_ms: 43.4955
   type: 'test'
   ...
 # Subtest: detail exposes three switchable views, counts, original evidence and all download formats
 ok 37 - detail exposes three switchable views, counts, original evidence and all download formats
   ---
-  duration_ms: 33.5428
+  duration_ms: 31.8596
   type: 'test'
   ...
 # Subtest: busy or inventory-unavailable builds cannot fetch or open a workspace and downloads remain available
 ok 38 - busy or inventory-unavailable builds cannot fetch or open a workspace and downloads remain available
   ---
-  duration_ms: 75.75
+  duration_ms: 52.4002
   type: 'test'
   ...
 # Subtest: a search starting during lazy project fetch prevents opening until the user explicitly tries again
 ok 39 - a search starting during lazy project fetch prevents opening until the user explicitly tries again
   ---
-  duration_ms: 62.6938
+  duration_ms: 38.0672
   type: 'test'
   ...
 # Subtest: failed opening keeps detail and cached project intact, while a successful retry closes the dialog
 ok 40 - failed opening keeps detail and cached project intact, while a successful retry closes the dialog
   ---
-  duration_ms: 59.0696
+  duration_ms: 69.2678
   type: 'test'
   ...
 # Subtest: back or close during project loading never triggers a later automatic workspace replacement
 ok 41 - back or close during project loading never triggers a later automatic workspace replacement
   ---
-  duration_ms: 91.6859
+  duration_ms: 69.414
   type: 'test'
   ...
 # Subtest: manifest errors can retry, text is escaped and assets cannot point outside the app base
 ok 42 - manifest errors can retry, text is escaped and assets cannot point outside the app base
   ---
-  duration_ms: 101.6219
+  duration_ms: 120.166
   type: 'test'
   ...
 # Subtest: manifest validates its schema and exact joint stock counts without trusting extra fields
 ok 43 - manifest validates its schema and exact joint stock counts without trusting extra fields
   ---
-  duration_ms: 32.6755
+  duration_ms: 16.3401
   type: 'test'
   ...
 # Subtest: library assets remain in the bundled path and reject external, traversal and encoded paths
 ok 44 - library assets remain in the bundled path and reject external, traversal and encoded paths
   ---
-  duration_ms: 66.6192
+  duration_ms: 59.2558
   type: 'test'
   ...
 # Subtest: search and count buckets combine deterministically across names, categories and tags
 ok 45 - search and count buckets combine deterministically across names, categories and tags
   ---
-  duration_ms: 4.4518
+  duration_ms: 8.6599
   type: 'test'
   ...
 # Subtest: availability distinguishes type-color combinations with identical marginal totals
 ok 46 - availability distinguishes type-color combinations with identical marginal totals
   ---
-  duration_ms: 7.2468
+  duration_ms: 10.2496
   type: 'test'
   ...
 # Subtest: opening retains source evidence as history and preserves current settings and calibrated stock
 ok 47 - opening retains source evidence as history and preserves current settings and calibrated stock
   ---
-  duration_ms: 25.9561
+  duration_ms: 26.4245
   type: 'test'
   ...
 # Subtest: effective reserved stock controls opening and source physical identities are never reused
 ok 48 - effective reserved stock controls opening and source physical identities are never reused
   ---
-  duration_ms: 58.3547
+  duration_ms: 35.4107
   type: 'test'
   ...
 # Subtest: same geometry ID with incompatible dimensions or kind cannot import a different stock shape
 ok 49 - same geometry ID with incompatible dimensions or kind cannot import a different stock shape
   ---
-  duration_ms: 13.552
+  duration_ms: 14.9237
   type: 'test'
   ...
 # Subtest: source transforms, counts and incomplete proof snapshots are rejected without local acceptance
 ok 50 - source transforms, counts and incomplete proof snapshots are rejected without local acceptance
   ---
-  duration_ms: 94.107
+  duration_ms: 52.0665
   type: 'test'
   ...
 # Subtest: recommended UI weights and engine weights use the same defaults
 ok 51 - recommended UI weights and engine weights use the same defaults
   ---
-  duration_ms: 2.8295
+  duration_ms: 2.8789
   type: 'test'
   ...
 # Subtest: quick preferences survive save/reload separately from the existing advanced brief
 ok 52 - quick preferences survive save/reload separately from the existing advanced brief
   ---
-  duration_ms: 14.5642
+  duration_ms: 14.7487
   type: 'test'
   ...
 # Subtest: invalid imported quick controls are rejected without interpreting strings as weights
 ok 53 - invalid imported quick controls are rejected without interpreting strings as weights
   ---
-  duration_ms: 3.663
+  duration_ms: 3.4052
   type: 'test'
   ...
 # Subtest: Quick create keeps a separate25piece3build brief and never mutates advancedpreferences
 ok 54 - Quick create keeps a separate25piece3build brief and never mutates advancedpreferences
   ---
-  duration_ms: 50.2126
+  duration_ms: 42.7091
   type: 'test'
   ...
 # Subtest: existing quickpreferences survive initialization including seedzero and customweights
 ok 55 - existing quickpreferences survive initialization including seedzero and customweights
   ---
-  duration_ms: 1.0186
+  duration_ms: 0.832
   type: 'test'
   ...
 # Subtest: oversized exactrequests stop beforegeneration without silently shrinking to availablepieces
 ok 56 - oversized exactrequests stop beforegeneration without silently shrinking to availablepieces
   ---
-  duration_ms: 0.8961
+  duration_ms: 0.9272
   type: 'test'
   ...
 # Subtest: fresh seeds differ byrun, Repeat seed reproduceszero, and request snapshots do notfollowlateredits
 ok 57 - fresh seeds differ byrun, Repeat seed reproduceszero, and request snapshots do notfollowlateredits
   ---
-  duration_ms: 1.3844
+  duration_ms: 1.3071
   type: 'test'
   ...
 # Subtest: allzero preferences remain valid exploration while outofrange weights are rejected
 ok 58 - allzero preferences remain valid exploration while outofrange weights are rejected
   ---
-  duration_ms: 1.2293
+  duration_ms: 1.2258
   type: 'test'
   ...
 # Subtest: weight edits synchronize range numericoutput and accessiblevaluetext without remountingform
 ok 59 - weight edits synchronize range numericoutput and accessiblevaluetext without remountingform
   ---
-  duration_ms: 0.6764
+  duration_ms: 0.7088
   type: 'test'
   ...
 # Subtest: progressusesrunningrequesttargetevenwhilenext-runpreferenceschange and retainszero score
 ok 60 - progressusesrunningrequesttargetevenwhilenext-runpreferenceschange and retainszero score
   ---
-  duration_ms: 1.2856
+  duration_ms: 1.1554
   type: 'test'
   ...
 # Subtest: runningjob blocksanotherlaunch but permits next-runpreferencechanges
 ok 61 - runningjob blocksanotherlaunch but permits next-runpreferencechanges
   ---
-  duration_ms: 1.6545
+  duration_ms: 1.649
   type: 'test'
   ...
 # Subtest: restoredsearch counts are labeledhistory and defer acceptance to currentgalleryvalidation
 ok 62 - restoredsearch counts are labeledhistory and defer acceptance to currentgalleryvalidation
   ---
-  duration_ms: 1.661
+  duration_ms: 1.8302
   type: 'test'
   ...
 # Subtest: requested result limit matches engine and rejects 51 without launching or shrinking
 ok 63 - requested result limit matches engine and rejects 51 without launching or shrinking
   ---
-  duration_ms: 1.4303
+  duration_ms: 2.0859
   type: 'test'
   ...
 # Subtest: interrupted and changed-setting summaries cannot look like live or completed proof
 ok 64 - interrupted and changed-setting summaries cannot look like live or completed proof
   ---
-  duration_ms: 0.9504
+  duration_ms: 1.0353
   type: 'test'
   ...
 # Subtest: friendly progress phases distinguish population exploration from physical checks and pending pause
 ok 65 - friendly progress phases distinguish population exploration from physical checks and pending pause
   ---
-  duration_ms: 0.982
+  duration_ms: 1.0311
   type: 'test'
   ...
 # Subtest: completed budget with a shortfall explicitly retains actual results and the original requested target
 ok 66 - completed budget with a shortfall explicitly retains actual results and the original requested target
   ---
-  duration_ms: 1.2502
+  duration_ms: 1.2984
   type: 'test'
   ...
 # Subtest: persistence keeps last valid preferences without changing invalid live drafts or saved effort choices
 ok 67 - persistence keeps last valid preferences without changing invalid live drafts or saved effort choices
   ---
-  duration_ms: 0.5159
+  duration_ms: 0.6378
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: evolution worker rejects impossible inventory requests and can then accept a fresh job
 ok 68 - evolution worker rejects impossible inventory requests and can then accept a fresh job
   ---
-  duration_ms: 554.5048
+  duration_ms: 619.0258
   type: 'test'
   ...
 # Subtest: evolution worker cancellation is routed to the running job without inventing completed results
 ok 69 - evolution worker cancellation is routed to the running job without inventing completed results
   ---
-  duration_ms: 49.3416
+  duration_ms: 43.3987
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: defaults, effort budgets and exported UI limits are explicit and scale with requested results
 ok 70 - defaults, effort budgets and exported UI limits are explicit and scale with requested results
   ---
-  duration_ms: 6.094
+  duration_ms: 5.7411
   type: 'test'
   ...
 # Subtest: invalid preferences, dimensions, seeds, effort and unsupported resume never silently change a request
 ok 71 - invalid preferences, dimensions, seeds, effort and unsupported resume never silently change a request
   ---
-  duration_ms: 0.8031
+  duration_ms: 0.715
   type: 'test'
   ...
 # Subtest: genomes are seeded and repaired to exact legal geometry quantities
 ok 72 - genomes are seeded and repaired to exact legal geometry quantities
   ---
-  duration_ms: 7.2264
+  duration_ms: 7.0088
   type: 'test'
   ...
 # Subtest: crossover genuinely inherits a bounded locus from both parents without mutating them
 ok 73 - crossover genuinely inherits a bounded locus from both parents without mutating them
   ---
-  duration_ms: 3.4089
+  duration_ms: 3.4121
   type: 'test'
   ...
 # Subtest: mutation evolves layout/type/order genes, while a zero mutation rate preserves them
 ok 74 - mutation evolves layout/type/order genes, while a zero mutation rate preserves them
   ---
-  duration_ms: 2.3171
+  duration_ms: 2.2762
   type: 'test'
   ...
 # Subtest: decoded prefixes use real planar supports, legal colors, clear envelopes and exact counts
 ok 75 - decoded prefixes use real planar supports, legal colors, clear envelopes and exact counts
   ---
-  duration_ms: 121.7556
+  duration_ms: 76.4965
   type: 'test'
   ...
 # Subtest: weighted fitness is a normalized mean; zero disables a feature and all-zero is seeded random/diverse
 ok 76 - weighted fitness is a normalized mean; zero disables a feature and all-zero is seeded random/diverse
   ---
-  duration_ms: 1.9894
+  duration_ms: 1.3108
   type: 'test'
   ...
 # Subtest: short rejection probes use only sticky trajectory limits, never transient settling or penetration
 ok 77 - short rejection probes use only sticky trajectory limits, never transient settling or penetration
   ---
-  duration_ms: 0.6716
+  duration_ms: 0.4305
   type: 'test'
   ...
 # Subtest: probe insertion checks decoder-order prefixes without future upper blocks as obstacles
 ok 78 - probe insertion checks decoder-order prefixes without future upper blocks as obstacles
   ---
-  duration_ms: 1.2451
+  duration_ms: 1.116
   type: 'test'
   ...
 # Subtest: probe insertion conservatively prunes compressed settled target access before full proof
 ok 79 - probe insertion conservatively prunes compressed settled target access before full proof
   ---
-  duration_ms: 12.8661
+  duration_ms: 1.0232
   type: 'test'
   ...
 # Subtest: evolution keeps arches available as caps without creating concave arch bearing parents
 ok 80 - evolution keeps arches available as caps without creating concave arch bearing parents
   ---
-  duration_ms: 192.5277
+  duration_ms: 179.849
   type: 'test'
   ...
 # Subtest: height preferences reward taller layouts and width is invariant under a global quarter-turn
 ok 81 - height preferences reward taller layouts and width is invariant under a global quarter-turn
   ---
-  duration_ms: 3.3248
+  duration_ms: 2.9988
   type: 'test'
   ...
 # Subtest: symmetry scores require mirrored geometry orientation, not only matching triangle centers
 ok 82 - symmetry scores require mirrored geometry orientation, not only matching triangle centers
   ---
-  duration_ms: 1.6032
+  duration_ms: 1.1919
   type: 'test'
   ...
 # Subtest: support-tree cohesion distinguishes a stack from disconnected flat pieces
 ok 83 - support-tree cohesion distinguishes a stack from disconnected flat pieces
   ---
-  duration_ms: 1.1259
+  duration_ms: 0.808
   type: 'test'
   ...
 # Subtest: planning performs real selection, crossover, mutation, elitism and immigrants over every generation
 ok 84 - planning performs real selection, crossover, mutation, elitism and immigrants over every generation
   ---
-  duration_ms: 1052.2043
+  duration_ms: 947.1432
   type: 'test'
   ...
 # Subtest: fixed seeds reproduce the evolved candidate geometry and single-height elitism retains its best fitness
 ok 85 - fixed seeds reproduce the evolved candidate geometry and single-height elitism retains its best fitness
   ---
-  duration_ms: 753.0434
+  duration_ms: 848.9782
   type: 'test'
   ...
 # Subtest: screen failures cannot enter parent populations or cause unnecessary physical validation
 ok 86 - screen failures cannot enter parent populations or cause unnecessary physical validation
   ---
-  duration_ms: 86.6101
+  duration_ms: 108.1217
   type: 'test'
   ...
 # Subtest: pause yields and cancellation preserves honest partial planning without resume claims
 ok 87 - pause yields and cancellation preserves honest partial planning without resume claims
   ---
-  duration_ms: 96.4854
+  duration_ms: 100.3115
   type: 'test'
   ...
 # Subtest: full proof emits only complete actual default-physics results after all planning generations
 ok 88 - full proof emits only complete actual default-physics results after all planning generations
   ---
-  duration_ms: 1454.0494
+  duration_ms: 830.8987
   type: 'test'
   ...
 # Subtest: cancel after one physical proof keeps that accepted build and emits it exactly once
 ok 89 - cancel after one physical proof keeps that accepted build and emits it exactly once
   ---
-  duration_ms: 206.3324
+  duration_ms: 129.0084
   type: 'test'
   ...
 # Subtest: an incomplete or forged partial acceptance object never becomes an evolutionary result
 ok 90 - an incomplete or forged partial acceptance object never becomes an evolutionary result
   ---
-  duration_ms: 93.4993
+  duration_ms: 51.9295
   type: 'test'
   ...
 # Subtest: bounded result shortfall and physical errors remain explicit without changing counts or limits
 ok 91 - bounded result shortfall and physical errors remain explicit without changing counts or limits
   ---
-  duration_ms: 137.8273
+  duration_ms: 98.9165
   type: 'test'
   ...
 # Subtest: nine independently documented pieces total100
 ok 92 - nine independently documented pieces total100
   ---
-  duration_ms: 2.9478
+  duration_ms: 2.7176
   type: 'test'
   ...
 # Subtest: all meshes and collision parts have finite geometry in documented units
 ok 93 - all meshes and collision parts have finite geometry in documented units
   ---
-  duration_ms: 35.0249
+  duration_ms: 34.1236
   type: 'test'
   ...
 # Subtest: box volume, mass, center and inertia
 ok 94 - box volume, mass, center and inertia
   ---
-  duration_ms: 0.7993
+  duration_ms: 0.7968
   type: 'test'
   ...
 # Subtest: triangle volume and centroid capture asymmetric mass
 ok 95 - triangle volume and centroid capture asymmetric mass
   ---
-  duration_ms: 0.4583
+  duration_ms: 0.5464
   type: 'test'
   ...
 # Subtest: cylinder exact volume and axial inertia
 ok 96 - cylinder exact volume and axial inertia
   ---
-  duration_ms: 0.3052
+  duration_ms: 0.3169
   type: 'test'
   ...
 # Subtest: semicircle area and centroid converge to circular analytical values
 ok 97 - semicircle area and centroid converge to circular analytical values
   ---
-  duration_ms: 0.6578
+  duration_ms: 0.6013
   type: 'test'
   ...
 # Subtest: arch preserves hollow area and elevated center of mass
 ok 98 - arch preserves hollow area and elevated center of mass
   ---
-  duration_ms: 1.9517
+  duration_ms: 1.7021
   type: 'test'
   ...
 # Subtest: dimension edits update volume and invalid geometry is rejected
 ok 99 - dimension edits update volume and invalid geometry is rejected
   ---
-  duration_ms: 1.2978
+  duration_ms: 1.0796
   type: 'test'
   ...
 # Subtest: measured mass overrides density while keeping geometry and inertia scaling
 ok 100 - measured mass overrides density while keeping geometry and inertia scaling
   ---
-  duration_ms: 0.9307
+  duration_ms: 0.7028
   type: 'test'
   ...
 # Subtest: polygon integrals independent of winding
 ok 101 - polygon integrals independent of winding
   ---
-  duration_ms: 1.0082
+  duration_ms: 1.7545
   type: 'test'
   ...
 # Subtest: all nine visual meshes are closed consistently oriented surfaces
 ok 102 - all nine visual meshes are closed consistently oriented surfaces
   ---
-  duration_ms: 26.0449
+  duration_ms: 22.793
   type: 'test'
   ...
 # Subtest: independent rendered-triangle volume and centroid agree with physical properties
 ok 103 - independent rendered-triangle volume and centroid agree with physical properties
   ---
-  duration_ms: 21.8385
+  duration_ms: 33.5102
   type: 'test'
   ...
 # Subtest: convex collision part volumes sum to the same mesh solid volume
 ok 104 - convex collision part volumes sum to the same mesh solid volume
   ---
-  duration_ms: 39.7943
+  duration_ms: 73.2579
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: dashboard cells read nestedcentral usage and subtractactive plusreserved withoutclamping deficits
 ok 105 - dashboard cells read nestedcentral usage and subtractactive plusreserved withoutclamping deficits
   ---
-  duration_ms: 10.3377
+  duration_ms: 13.5004
   type: 'test'
   ...
 # Subtest: active reservedconstruction is represented once in register and dashboard
 ok 106 - active reservedconstruction is represented once in register and dashboard
   ---
-  duration_ms: 6.3244
+  duration_ms: 7.287
   type: 'test'
   ...
 # Subtest: independent alternatives do notreserve othergallery constructions
 ok 107 - independent alternatives do notreserve othergallery constructions
   ---
-  duration_ms: 2.7015
+  duration_ms: 8.374
   type: 'test'
   ...
 # Subtest: register helper exposes genuinephysical identity conflictinstead of doubleassigning
 ok 108 - register helper exposes genuinephysical identity conflictinstead of doubleassigning
   ---
-  duration_ms: 1.7873
+  duration_ms: 2.1614
   type: 'test'
   ...
 # Subtest: inventory revisions cannot promote external reference certificates with retained local source markers
 ok 109 - inventory revisions cannot promote external reference certificates with retained local source markers
   ---
-  duration_ms: 285.1015
+  duration_ms: 230.0912
   type: 'test'
   ...
 # Subtest: trusted physical certificates can recover after inventory repair while historical copies cannot
 ok 110 - trusted physical certificates can recover after inventory repair while historical copies cannot
   ---
-  duration_ms: 11.4636
+  duration_ms: 8.6518
   type: 'test'
   ...
 # Subtest: gallery counts filters cards and reservation eligibility agree on trusted acceptance
 ok 111 - gallery counts filters cards and reservation eligibility agree on trusted acceptance
   ---
-  duration_ms: 9.6533
+  duration_ms: 22.3249
   type: 'test'
   ...
 # Subtest: size presets preserve hard requirements and exactlargecounts without mutating savedpreferences
 ok 112 - size presets preserve hard requirements and exactlargecounts without mutating savedpreferences
   ---
-  duration_ms: 1.242
+  duration_ms: 0.964
   type: 'test'
   ...
 # Subtest: two validcolor variants count as one geometry and coloractions explain theirfixedlayout
 ok 113 - two validcolor variants count as one geometry and coloractions explain theirfixedlayout
   ---
-  duration_ms: 5.7034
+  duration_ms: 5.1627
   type: 'test'
   ...
 # Subtest: newstructure preview shows only the first trusted searchresult and never overwrites aneditedscene or colorworkflow
 ok 114 - newstructure preview shows only the first trusted searchresult and never overwrites aneditedscene or colorworkflow
   ---
-  duration_ms: 1.7884
+  duration_ms: 1.3451
   type: 'test'
   ...
 # Subtest: authoritative source initializes100 pieces9geometries36categories and specified column totals
 ok 115 - authoritative source initializes100 pieces9geometries36categories and specified column totals
   ---
-  duration_ms: 4.2653
+  duration_ms: 4.39
   type: 'test'
   ...
 # Subtest: 1 yellow P01: valid exact cellstock
 ok 116 - 1 yellow P01: valid exact cellstock
   ---
-  duration_ms: 1.7678
+  duration_ms: 1.4566
   type: 'test'
   ...
 # Subtest: 2 yellow P01: invalid exact cellstock
 ok 117 - 2 yellow P01: invalid exact cellstock
   ---
-  duration_ms: 0.928
+  duration_ms: 0.824
   type: 'test'
   ...
 # Subtest: 1 red P06: valid exact cellstock
 ok 118 - 1 red P06: valid exact cellstock
   ---
-  duration_ms: 0.4027
+  duration_ms: 0.4216
   type: 'test'
   ...
 # Subtest: 2 red P06: invalid exact cellstock
 ok 119 - 2 red P06: invalid exact cellstock
   ---
-  duration_ms: 0.3612
+  duration_ms: 0.4415
   type: 'test'
   ...
 # Subtest: 3 green P06: valid exact cellstock
 ok 120 - 3 green P06: valid exact cellstock
   ---
-  duration_ms: 0.2804
+  duration_ms: 0.4611
   type: 'test'
   ...
 # Subtest: 4 green P06: invalid exact cellstock
 ok 121 - 4 green P06: invalid exact cellstock
   ---
-  duration_ms: 0.412
+  duration_ms: 0.7306
   type: 'test'
   ...
 # Subtest: 5 blue P04: valid exact cellstock
 ok 122 - 5 blue P04: valid exact cellstock
   ---
-  duration_ms: 0.2786
+  duration_ms: 0.3174
   type: 'test'
   ...
 # Subtest: 6 blue P04: invalid exact cellstock
 ok 123 - 6 blue P04: invalid exact cellstock
   ---
-  duration_ms: 0.6763
+  duration_ms: 0.6773
   type: 'test'
   ...
 # Subtest: 1 green P02: valid exact cellstock
 ok 124 - 1 green P02: valid exact cellstock
   ---
-  duration_ms: 0.7945
+  duration_ms: 0.7644
   type: 'test'
   ...
 # Subtest: 2 green P02: invalid exact cellstock
 ok 125 - 2 green P02: invalid exact cellstock
   ---
-  duration_ms: 0.3613
+  duration_ms: 0.3809
   type: 'test'
   ...
 # Subtest: 23 yellow pieces are inventoryvalid but24 are rejected by globalcolor gate
 ok 126 - 23 yellow pieces are inventoryvalid but24 are rejected by globalcolor gate
   ---
-  duration_ms: 1.0202
+  duration_ms: 0.9128
   type: 'test'
   ...
 # Subtest: all100 pieces pass inventory;101 fails total geometry and cell limits
 ok 127 - all100 pieces pass inventory;101 fails total geometry and cell limits
   ---
-  duration_ms: 0.9776
+  duration_ms: 1.0974
   type: 'test'
   ...
 # Subtest: color-only changes never relax physical cellstock
 ok 128 - color-only changes never relax physical cellstock
   ---
-  duration_ms: 0.5534
+  duration_ms: 0.5952
   type: 'test'
   ...
 # Subtest: malformed stock rowtotals colors enabledcounts duplicates and unknown types reject
 ok 129 - malformed stock rowtotals colors enabledcounts duplicates and unknown types reject
   ---
-  duration_ms: 6.2285
+  duration_ms: 6.5407
   type: 'test'
   ...
 # Subtest: unknown legacy color stock requires explicit legacy opt-in while known cells remain hardlimits
 ok 130 - unknown legacy color stock requires explicit legacy opt-in while known cells remain hardlimits
   ---
-  duration_ms: 0.9407
+  duration_ms: 0.912
   type: 'test'
   ...
 # Subtest: enabled pool is a strict subset; disabled rowscolorscells cannot be used
 ok 131 - enabled pool is a strict subset; disabled rowscolorscells cannot be used
   ---
-  duration_ms: 37.3586
+  duration_ms: 1.2285
   type: 'test'
   ...
 # Subtest: physical allocator preserves logical IDs and existing identities deterministically withoutmutating source
 ok 132 - physical allocator preserves logical IDs and existing identities deterministically withoutmutating source
   ---
-  duration_ms: 5.0367
+  duration_ms: 2.6537
   type: 'test'
   ...
 # Subtest: explicit later physical locks are reserved before automatic slots
 ok 133 - explicit later physical locks are reserved before automatic slots
   ---
-  duration_ms: 0.9941
+  duration_ms: 0.7846
   type: 'test'
   ...
 # Subtest: duplicate logicalIDs invalid physicalIDs and duplicate physical allocations reject
 ok 134 - duplicate logicalIDs invalid physicalIDs and duplicate physical allocations reject
   ---
-  duration_ms: 1.7267
+  duration_ms: 1.6601
   type: 'test'
   ...
 # Subtest: simultaneous construction IDs scope logical instances while physicalIDs remain globallyunique
 ok 135 - simultaneous construction IDs scope logical instances while physicalIDs remain globallyunique
   ---
-  duration_ms: 3.623
+  duration_ms: 3.6721
   type: 'test'
   ...
 # Subtest: same physicalpiece assigned to two simultaneousprojects is invalid; oversubscription is atomic
 ok 136 - same physicalpiece assigned to two simultaneousprojects is invalid; oversubscription is atomic
   ---
-  duration_ms: 2.9385
+  duration_ms: 3.1095
   type: 'test'
   ...
 # Subtest: independent alternatives can each use the same fullinventory withoutreservation consumption
 ok 137 - independent alternatives can each use the same fullinventory withoutreservation consumption
   ---
-  duration_ms: 1.3276
+  duration_ms: 1.4039
   type: 'test'
   ...
 # Subtest: effective pool subtracts reservations once and remains idempotent across searchlayers
 ok 138 - effective pool subtracts reservations once and remains idempotent across searchlayers
   ---
-  duration_ms: 6.0442
+  duration_ms: 6.9767
   type: 'test'
   ...
 # Subtest: disabled serialprefix and recolor identity mismatch are explicit conflicts
 ok 139 - disabled serialprefix and recolor identity mismatch are explicit conflicts
   ---
-  duration_ms: 2.1336
+  duration_ms: 2.169
   type: 'test'
   ...
 # Subtest: physicalregister contains100 complete unique concretepieces with allocation/pose/material data
 ok 140 - physicalregister contains100 complete unique concretepieces with allocation/pose/material data
   ---
-  duration_ms: 29.9392
+  duration_ms: 15.698
   type: 'test'
   ...
 # Subtest: physicalregister retains disabled pieces and rejects invalid measured massoverrides
 ok 141 - physicalregister retains disabled pieces and rejects invalid measured massoverrides
   ---
-  duration_ms: 9.1217
+  duration_ms: 4.8091
   type: 'test'
   ...
 # Subtest: inventory profiles roundtrip physical/enabledstock and preserve all geometry measurements
 ok 142 - inventory profiles roundtrip physical/enabledstock and preserve all geometry measurements
   ---
-  duration_ms: 5.2179
+  duration_ms: 5.0635
   type: 'test'
   ...
 # Subtest: malformed profile counts/totals/colors/unknowngeometry/oversizedenabledstock reject
 ok 143 - malformed profile counts/totals/colors/unknowngeometry/oversizedenabledstock reject
   ---
-  duration_ms: 8.0909
+  duration_ms: 10.2687
   type: 'test'
   ...
 # Subtest: partial profile disables missingrows withoutdeleting geometry definitions
 ok 144 - partial profile disables missingrows withoutdeleting geometry definitions
   ---
-  duration_ms: 1.0228
+  duration_ms: 0.9954
   type: 'test'
   ...
 # Subtest: restore original100 physicalpieces preserves custommeasurements and customgeometry records
 ok 145 - restore original100 physicalpieces preserves custommeasurements and customgeometry records
   ---
-  duration_ms: 3.7093
+  duration_ms: 3.2829
   type: 'test'
   ...
 # Subtest: additional sets derive200 physicalpieces and persistentfirst-setIDs withoutdimension edits
 ok 146 - additional sets derive200 physicalpieces and persistentfirst-setIDs withoutdimension edits
   ---
-  duration_ms: 44.5405
+  duration_ms: 35.9549
   type: 'test'
   ...
 # Subtest: combined inventory profiles are additive and differingphysicaldefinitions cannotmerge silently
 ok 147 - combined inventory profiles are additive and differingphysicaldefinitions cannotmerge silently
   ---
-  duration_ms: 10.9441
+  duration_ms: 5.7117
   type: 'test'
   ...
 # Subtest: additional sets preserve previously disabled specimenidentities and allocate appendedserials
 ok 148 - additional sets preserve previously disabled specimenidentities and allocate appendedserials
   ---
-  duration_ms: 11.5975
+  duration_ms: 11.5745
   type: 'test'
   ...
 # Subtest: availability metadata cannot fabricate duplicate or nonexistent physicalpieces
 ok 149 - availability metadata cannot fabricate duplicate or nonexistent physicalpieces
   ---
-  duration_ms: 2.065
+  duration_ms: 1.83
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: trusted migration keeps every geometry, transform, paint assignment and actual physical record
 ok 150 - trusted migration keeps every geometry, transform, paint assignment and actual physical record
   ---
-  duration_ms: 403.3822
+  duration_ms: 405.0369
   type: 'test'
   ...
 # Subtest: explicit repair of a migrated color conflict can reuse unchanged physical checks
 ok 151 - explicit repair of a migrated color conflict can reuse unchanged physical checks
   ---
-  duration_ms: 29.5089
+  duration_ms: 18.6359
   type: 'test'
   ...
 # Subtest: imported historical reports preserve proof data but cannot be automatically accepted or reused
 ok 152 - imported historical reports preserve proof data but cannot be automatically accepted or reused
   ---
-  duration_ms: 11.0671
+  duration_ms: 15.3364
   type: 'test'
   ...
 # Subtest: changed legacy physics settings cannot be migrated into an unchanged physical certificate
 ok 153 - changed legacy physics settings cannot be migrated into an unchanged physical certificate
   ---
-  duration_ms: 11.2649
+  duration_ms: 10.7711
   type: 'test'
   ...
 # Subtest: custom unknown stock is quarantined as zero exact cells without inventing or deleting geometry
 ok 154 - custom unknown stock is quarantined as zero exact cells without inventing or deleting geometry
   ---
-  duration_ms: 1.9628
+  duration_ms: 2.0208
   type: 'test'
   ...
 # Subtest: explicit complete custom stock and measured dimensions survive migration untouched
 ok 155 - explicit complete custom stock and measured dimensions survive migration untouched
   ---
-  duration_ms: 8.6585
+  duration_ms: 3.1972
+  type: 'test'
+  ...
+# Subtest: install, activation and initial status never bulk-cache the app
+ok 156 - install, activation and initial status never bulk-cache the app
+  ---
+  duration_ms: 81.1802
+  type: 'test'
+  ...
+# Subtest: explicit save verifies every byte, emits bounded progress and writes the marker last
+ok 157 - explicit save verifies every byte, emits bounded progress and writes the marker last
+  ---
+  duration_ms: 186.9599
+  type: 'test'
+  ...
+# Subtest: Go FileServer canonical index redirect is avoided without permitting asset redirects
+ok 158 - Go FileServer canonical index redirect is avoided without permitting asset redirects
+  ---
+  duration_ms: 81.0061
+  type: 'test'
+  ...
+# Subtest: a restarted worker cold-loads shell, search worker and library downloads after server stops
+ok 159 - a restarted worker cold-loads shell, search worker and library downloads after server stops
+  ---
+  duration_ms: 180.7934
+  type: 'test'
+  ...
+# Subtest: missing, altered and failed assets never produce ready or keep a partial cache
+ok 160 - missing, altered and failed assets never produce ready or keep a partial cache
+  ---
+  duration_ms: 112.4302
+  type: 'test'
+  ...
+# Subtest: a failed new build preserves the complete prior build, unknown caches and old cold navigation
+ok 161 - a failed new build preserves the complete prior build, unknown caches and old cold navigation
+  ---
+  duration_ms: 48.7894
+  type: 'test'
+  ...
+# Subtest: successful update keeps old hashed workers and old-page data readable while new navigation gets new shell
+ok 162 - successful update keeps old hashed workers and old-page data readable while new navigation gets new shell
+  ---
+  duration_ms: 61.9699
+  type: 'test'
+  ...
+# Subtest: exact index navigation and status reject an evicted newer cache and fall back to intact prior build
+ok 163 - exact index navigation and status reject an evicted newer cache and fall back to intact prior build
+  ---
+  duration_ms: 44.1166
+  type: 'test'
+  ...
+# Subtest: an incomplete marker-free cache never makes status ready or supplies a cold shell
+ok 164 - an incomplete marker-free cache never makes status ready or supplies a cold shell
+  ---
+  duration_ms: 4.1285
+  type: 'test'
+  ...
+# Subtest: build allowlist rejects cross-origin, traversal, encoded escapes and query-bearing assets before fetching
+ok 165 - build allowlist rejects cross-origin, traversal, encoded escapes and query-bearing assets before fetching
+  ---
+  duration_ms: 14.3235
+  type: 'test'
+  ...
+# Subtest: runtime user exports and unrelated resources are never added to build caches
+ok 166 - runtime user exports and unrelated resources are never added to build caches
+  ---
+  duration_ms: 25.1218
+  type: 'test'
+  ...
+# Subtest: a hanging optional update probe cannot prevent status for an intact saved copy
+ok 167 - a hanging optional update probe cannot prevent status for an intact saved copy
+  ---
+  duration_ms: 49.8571
+  type: 'test'
+  ...
+# Subtest: build inventory is deterministic, hashes every static file and excludes only its self-referential metadata
+ok 168 - build inventory is deterministic, hashes every static file and excludes only its self-referential metadata
+  ---
+  duration_ms: 71.0386
+  type: 'test'
+  ...
+# Subtest: install manifest uses relative scope/start and real correctly-sized local PNG icons
+ok 169 - install manifest uses relative scope/start and real correctly-sized local PNG icons
+  ---
+  duration_ms: 2.9632
+  type: 'test'
+  ...
+# Subtest: readiness requires a complete worker-confirmed cache in the exact app scope
+ok 170 - readiness requires a complete worker-confirmed cache in the exact app scope
+  ---
+  duration_ms: 2.2033
+  type: 'test'
+  ...
+# Subtest: file/byte progress never claims readiness until the verified terminal reply and user confirmation is separate
+ok 171 - file/byte progress never claims readiness until the verified terminal reply and user confirmation is separate
+  ---
+  duration_ms: 48.7519
+  type: 'test'
+  ...
+# Subtest: a saved local test record cannot turn an incomplete or evicted cache into ready on reopening
+ok 172 - a saved local test record cannot turn an incomplete or evicted cache into ready on reopening
+  ---
+  duration_ms: 2.9124
+  type: 'test'
+  ...
+# Subtest: offline reopening uses the existing active worker despite a failed registration update
+ok 173 - offline reopening uses the existing active worker despite a failed registration update
+  ---
+  duration_ms: 1.3944
+  type: 'test'
+  ...
+# Subtest: iPhone Safari requires launching the Home Screen app before bulk saving or confirming its test
+ok 174 - iPhone Safari requires launching the Home Screen app before bulk saving or confirming its test
+  ---
+  duration_ms: 5.0646
+  type: 'test'
+  ...
+# Subtest: unsupported, insecure, unknown and incomplete worker responses fail without an offline claim
+ok 175 - unsupported, insecure, unknown and incomplete worker responses fail without an offline claim
+  ---
+  duration_ms: 36.3499
+  type: 'test'
+  ...
+# Subtest: worker save errors keep the dialog open with a retry and do not overwrite its verified cache record
+ok 176 - worker save errors keep the dialog open with a retry and do not overwrite its verified cache record
+  ---
+  duration_ms: 6.4108
   type: 'test'
   ...
 # Subtest: import preserves unique IDs and clears all imported acceptance evidence and checkpoint
-ok 156 - import preserves unique IDs and clears all imported acceptance evidence and checkpoint
+ok 177 - import preserves unique IDs and clears all imported acceptance evidence and checkpoint
   ---
-  duration_ms: 26.0524
+  duration_ms: 5.1159
   type: 'test'
   ...
 # Subtest: import rejects invalid numeric and curved dimensions and mass
-ok 157 - import rejects invalid numeric and curved dimensions and mass
+ok 178 - import rejects invalid numeric and curved dimensions and mass
   ---
-  duration_ms: 6.8025
+  duration_ms: 3.7087
   type: 'test'
   ...
 # Subtest: import rejects duplicate type or instance IDs and unknown types
-ok 158 - import rejects duplicate type or instance IDs and unknown types
+ok 179 - import rejects duplicate type or instance IDs and unknown types
   ---
-  duration_ms: 1.9859
+  duration_ms: 1.9844
   type: 'test'
   ...
 # Subtest: import rejects malformed transforms and quaternions rather than silently changing orientation
-ok 159 - import rejects malformed transforms and quaternions rather than silently changing orientation
+ok 180 - import rejects malformed transforms and quaternions rather than silently changing orientation
   ---
-  duration_ms: 2.6677
+  duration_ms: 2.4383
   type: 'test'
   ...
 # Subtest: import rejects unsafe input strings in numeric search/settings fields and invalid colors
-ok 160 - import rejects unsafe input strings in numeric search/settings fields and invalid colors
+ok 181 - import rejects unsafe input strings in numeric search/settings fields and invalid colors
   ---
-  duration_ms: 2.0749
+  duration_ms: 1.8434
   type: 'test'
   ...
 # Subtest: bill of materials includes accurate geometry and color counts and refuses missing types
-ok 161 - bill of materials includes accurate geometry and color counts and refuses missing types
+ok 182 - bill of materials includes accurate geometry and color counts and refuses missing types
   ---
-  duration_ms: 22.3462
+  duration_ms: 21.3284
   type: 'test'
   ...
 # Subtest: CSV preserves quoting and newlines while neutralizing spreadsheet formulas in text
-ok 162 - CSV preserves quoting and newlines while neutralizing spreadsheet formulas in text
+ok 183 - CSV preserves quoting and newlines while neutralizing spreadsheet formulas in text
   ---
-  duration_ms: 2.7746
+  duration_ms: 0.7808
   type: 'test'
   ...
 # Subtest: HTML and SVG escape untrusted names, title, steps and validation detail
-ok 163 - HTML and SVG escape untrusted names, title, steps and validation detail
+ok 184 - HTML and SVG escape untrusted names, title, steps and validation detail
   ---
-  duration_ms: 5.2525
+  duration_ms: 4.5391
   type: 'test'
   ...
 # Subtest: partial acceptance object cannot claim certified printed assembly
-ok 164 - partial acceptance object cannot claim certified printed assembly
+ok 185 - partial acceptance object cannot claim certified printed assembly
   ---
-  duration_ms: 1.7472
+  duration_ms: 1.3642
   type: 'test'
   ...
 # Subtest: SVG projected envelopes account for rotations and explicitly disclaim solid/contact geometry
-ok 165 - SVG projected envelopes account for rotations and explicitly disclaim solid/contact geometry
+ok 186 - SVG projected envelopes account for rotations and explicitly disclaim solid/contact geometry
   ---
-  duration_ms: 3.4383
+  duration_ms: 1.4201
   type: 'test'
   ...
 # Subtest: local save/reload preserves valid collection as unvalidated drafts and rejects corrupt cache
-ok 166 - local save/reload preserves valid collection as unvalidated drafts and rejects corrupt cache
+ok 187 - local save/reload preserves valid collection as unvalidated drafts and rejects corrupt cache
   ---
-  duration_ms: 6.185
+  duration_ms: 3.0669
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: physical fingerprint ignores paint, interchangeable IDs and stock but includes physical changes
-ok 167 - physical fingerprint ignores paint, interchangeable IDs and stock but includes physical changes
+ok 188 - physical fingerprint ignores paint, interchangeable IDs and stock but includes physical changes
   ---
-  duration_ms: 341.8167
+  duration_ms: 395.8957
   type: 'test'
   ...
 # Subtest: feasible recolor reuses actual unchanged dynamics and remaps color-specific assembly instructions
-ok 168 - feasible recolor reuses actual unchanged dynamics and remaps color-specific assembly instructions
+ok 189 - feasible recolor reuses actual unchanged dynamics and remaps color-specific assembly instructions
   ---
-  duration_ms: 28.1951
+  duration_ms: 12.09
   type: 'test'
   ...
 # Subtest: unavailable recolor is inventory-invalid without discarding the actual physical evidence
-ok 169 - unavailable recolor is inventory-invalid without discarding the actual physical evidence
+ok 190 - unavailable recolor is inventory-invalid without discarding the actual physical evidence
   ---
-  duration_ms: 85.5943
+  duration_ms: 86.5328
   type: 'test'
   ...
 # Subtest: changed geometry, pose, mass and physical settings forbid evidence reuse
-ok 170 - changed geometry, pose, mass and physical settings forbid evidence reuse
+ok 191 - changed geometry, pose, mass and physical settings forbid evidence reuse
   ---
-  duration_ms: 7.1488
+  duration_ms: 4.8544
   type: 'test'
   ...
 # Subtest: untrusted imports and unsupported individual physical overrides remain unproven
-ok 171 - untrusted imports and unsupported individual physical overrides remain unproven
+ok 192 - untrusted imports and unsupported individual physical overrides remain unproven
   ---
-  duration_ms: 3.1581
+  duration_ms: 2.9481
   type: 'test'
   ...
 # Subtest: inventory/color contradictions are rejected before any physics validation
-ok 172 - inventory/color contradictions are rejected before any physics validation
+ok 193 - inventory/color contradictions are rejected before any physics validation
   ---
-  duration_ms: 21.6166
+  duration_ms: 12.2245
   type: 'test'
   ...
 # Subtest: geometry minima and use-all counts enter the feasible shape selection
-ok 173 - geometry minima and use-all counts enter the feasible shape selection
+ok 194 - geometry minima and use-all counts enter the feasible shape selection
   ---
-  duration_ms: 122.1287
+  duration_ms: 115.7735
   type: 'test'
   ...
 # Subtest: actual color-aware generation accepts only exact physically allocated inventory
-ok 174 - actual color-aware generation accepts only exact physically allocated inventory
+ok 195 - actual color-aware generation accepts only exact physically allocated inventory
   ---
-  duration_ms: 159.9034
+  duration_ms: 123.9341
   type: 'test'
   ...
 # Subtest: color worker paginates actual variants and reuses one physical certificate for every page
-ok 175 - color worker paginates actual variants and reuses one physical certificate for every page
+ok 196 - color worker paginates actual variants and reuses one physical certificate for every page
   ---
-  duration_ms: 26.7185
+  duration_ms: 19.8699
   type: 'test'
   ...
 # Subtest: worker serializes tasks, pauses and cancels color enumeration with a checkpoint
-ok 176 - worker serializes tasks, pauses and cancels color enumeration with a checkpoint
+ok 197 - worker serializes tasks, pauses and cancels color enumeration with a checkpoint
   ---
-  duration_ms: 40.3372
+  duration_ms: 27.9389
   type: 'test'
   ...
 # Subtest: worker simultaneous action returns jointly allocated independently validated members
-ok 177 - worker simultaneous action returns jointly allocated independently validated members
+ok 198 - worker simultaneous action returns jointly allocated independently validated members
   ---
-  duration_ms: 100.9141
+  duration_ms: 86.5501
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: free fall follows Earth gravity before hitting table
-ok 178 - free fall follows Earth gravity before hitting table
+ok 199 - free fall follows Earth gravity before hitting table
   ---
-  duration_ms: 68.4828
+  duration_ms: 93.0702
   type: 'test'
   ...
 # Subtest: energy uses the actual off-center mass of a triangular prism
-ok 179 - energy uses the actual off-center mass of a triangular prism
+ok 200 - energy uses the actual off-center mass of a triangular prism
   ---
-  duration_ms: 7.9903
+  duration_ms: 7.2581
   type: 'test'
   ...
 # Subtest: stable cube stack balances per-body contact forces and released dynamics
-ok 180 - stable cube stack balances per-body contact forces and released dynamics
+ok 201 - stable cube stack balances per-body contact forces and released dynamics
   ---
-  duration_ms: 553.5443
+  duration_ms: 404.1681
   type: 'test'
   ...
 # Subtest: overhang cannot pass a combined-ground-COM shortcut
-ok 181 - overhang cannot pass a combined-ground-COM shortcut
+ok 202 - overhang cannot pass a combined-ground-COM shortcut
   ---
-  duration_ms: 57.1566
+  duration_ms: 79.6713
   type: 'test'
   ...
 # Subtest: floating and interpenetrating cubes are rejected
-ok 182 - floating and interpenetrating cubes are rejected
+ok 203 - floating and interpenetrating cubes are rejected
   ---
-  duration_ms: 2.6557
+  duration_ms: 4.4055
   type: 'test'
   ...
 # Subtest: arch collision opening remains hollow
-ok 183 - arch collision opening remains hollow
+ok 204 - arch collision opening remains hollow
   ---
-  duration_ms: 8.6113
+  duration_ms: 6.8963
   type: 'test'
   ...
 # Subtest: arch, bridge and triangular base have independent force certificates
-ok 184 - arch, bridge and triangular base have independent force certificates
+ok 205 - arch, bridge and triangular base have independent force certificates
   ---
-  duration_ms: 7.4398
+  duration_ms: 5.0204
   type: 'test'
   ...
 # Subtest: sloped bearing contacts remain unproven rather than accepted
-ok 185 - sloped bearing contacts remain unproven rather than accepted
+ok 206 - sloped bearing contacts remain unproven rather than accepted
   ---
-  duration_ms: 1.181
+  duration_ms: 0.5551
   type: 'test'
   ...
 # Subtest: a cylinder on its side rolls when given angular velocity
-ok 186 - a cylinder on its side rolls when given angular velocity
+ok 207 - a cylinder on its side rolls when given angular velocity
   ---
-  duration_ms: 7.0319
+  duration_ms: 12.2012
   type: 'test'
   ...
 # Subtest: tilted support contact requires unsupported friction certificate
-ok 187 - tilted support contact requires unsupported friction certificate
+ok 208 - tilted support contact requires unsupported friction certificate
   ---
-  duration_ms: 1.4367
+  duration_ms: 1.4354
   type: 'test'
   ...
 # Subtest: mass/inventory/calibration revisions cannot preserve validation fingerprint
-ok 188 - mass/inventory/calibration revisions cannot preserve validation fingerprint
+ok 209 - mass/inventory/calibration revisions cannot preserve validation fingerprint
   ---
-  duration_ms: 1.9768
+  duration_ms: 2.1317
   type: 'test'
   ...
 # Subtest: unstable multi-body stack actually collapses after release
-ok 189 - unstable multi-body stack actually collapses after release
+ok 210 - unstable multi-body stack actually collapses after release
   ---
-  duration_ms: 10.8029
+  duration_ms: 7.7625
   type: 'test'
   ...
 # Subtest: incline response depends on Coulomb friction at the measured slope
-ok 190 - incline response depends on Coulomb friction at the measured slope
+ok 211 - incline response depends on Coulomb friction at the measured slope
   ---
-  duration_ms: 10.9498
+  duration_ms: 20.3769
   type: 'test'
   ...
 # Subtest: refining the time step preserves a stable stack result
-ok 191 - refining the time step preserves a stable stack result
+ok 212 - refining the time step preserves a stable stack result
   ---
-  duration_ms: 49.165
+  duration_ms: 40.3394
   type: 'test'
   ...
 # Subtest: default ten-second validation executes three actual uncertainty trials
-ok 192 - default ten-second validation executes three actual uncertainty trials
+ok 213 - default ten-second validation executes three actual uncertainty trials
   ---
-  duration_ms: 800.9278
+  duration_ms: 750.7435
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: v1 load writes an additive exact raw backup and never overwrites or deletes the old key
-ok 193 - v1 load writes an additive exact raw backup and never overwrites or deletes the old key
+ok 214 - v1 load writes an additive exact raw backup and never overwrites or deletes the old key
   ---
-  duration_ms: 45.9035
+  duration_ms: 39.316
   type: 'test'
   ...
 # Subtest: trusted legacy physical evidence, transforms, assembly and history survive stock migration
-ok 194 - trusted legacy physical evidence, transforms, assembly and history survive stock migration
+ok 215 - trusted legacy physical evidence, transforms, assembly and history survive stock migration
   ---
-  duration_ms: 14.5414
+  duration_ms: 14.8423
   type: 'test'
   ...
 # Subtest: inventory-invalid saved color layouts remain unchanged with repair proposals
-ok 195 - inventory-invalid saved color layouts remain unchanged with repair proposals
+ok 216 - inventory-invalid saved color layouts remain unchanged with repair proposals
   ---
-  duration_ms: 34.398
+  duration_ms: 35.8917
   type: 'test'
   ...
 # Subtest: bad gallery entries are quarantined while valid siblings and their raw storage remain available
-ok 196 - bad gallery entries are quarantined while valid siblings and their raw storage remain available
+ok 217 - bad gallery entries are quarantined while valid siblings and their raw storage remain available
   ---
-  duration_ms: 10.4466
+  duration_ms: 11.3077
   type: 'test'
   ...
 # Subtest: forged and genuine imported reports remain untrusted, including after save/reload
-ok 197 - forged and genuine imported reports remain untrusted, including after save/reload
+ok 218 - forged and genuine imported reports remain untrusted, including after save/reload
   ---
-  duration_ms: 16.356
+  duration_ms: 17.6068
   type: 'test'
   ...
 # Subtest: a v2 save/reload reuses actual unchanged physical evidence and retains current checkpoints
-ok 198 - a v2 save/reload reuses actual unchanged physical evidence and retains current checkpoints
+ok 219 - a v2 save/reload reuses actual unchanged physical evidence and retains current checkpoints
   ---
-  duration_ms: 20.9207
+  duration_ms: 15.5178
   type: 'test'
   ...
 # Subtest: actual 25-piece settled quaternions and accepted physical proof survive three save/reload cycles exactly
-ok 199 - actual 25-piece settled quaternions and accepted physical proof survive three save/reload cycles exactly
+ok 220 - actual 25-piece settled quaternions and accepted physical proof survive three save/reload cycles exactly
   ---
-  duration_ms: 798.6202
+  duration_ms: 652.9034
   type: 'test'
   ...
 # Subtest: invalid live Quick weight drafts save valid preferences and retain the accepted gallery on reload
-ok 200 - invalid live Quick weight drafts save valid preferences and retain the accepted gallery on reload
+ok 221 - invalid live Quick weight drafts save valid preferences and retain the accepted gallery on reload
   ---
-  duration_ms: 15.852
+  duration_ms: 15.1398
   type: 'test'
   ...
 # Subtest: changed geometry, pose or material settings cannot retain saved acceptance
-ok 201 - changed geometry, pose or material settings cannot retain saved acceptance
+ok 222 - changed geometry, pose or material settings cannot retain saved acceptance
   ---
-  duration_ms: 12.9262
+  duration_ms: 12.5201
   type: 'test'
   ...
 # Subtest: corrupt current storage returns recoverable raw text and preserves both source keys
-ok 202 - corrupt current storage returns recoverable raw text and preserves both source keys
+ok 223 - corrupt current storage returns recoverable raw text and preserves both source keys
   ---
-  duration_ms: 0.9443
+  duration_ms: 0.853
   type: 'test'
   ...
 # Subtest: unavailable browser storage and backup quota failures do not erase data or prevent a usable state
-ok 203 - unavailable browser storage and backup quota failures do not erase data or prevent a usable state
+ok 224 - unavailable browser storage and backup quota failures do not erase data or prevent a usable state
   ---
-  duration_ms: 5.466
+  duration_ms: 7.136
   type: 'test'
   ...
 # Subtest: seeded RNG serializes state and reproduces sequence
-ok 204 - seeded RNG serializes state and reproduces sequence
+ok 225 - seeded RNG serializes state and reproduces sequence
   ---
-  duration_ms: 3.7014
+  duration_ms: 9.7398
   type: 'test'
   ...
 # Subtest: combination respects exact, maximum, mandatory and known color inventory
-ok 205 - combination respects exact, maximum, mandatory and known color inventory
+ok 226 - combination respects exact, maximum, mandatory and known color inventory
   ---
-  duration_ms: 70.7784
+  duration_ms: 102.6194
   type: 'test'
   ...
 # Subtest: invalid inventory/requirement requests are explicit errors
-ok 206 - invalid inventory/requirement requests are explicit errors
+ok 227 - invalid inventory/requirement requests are explicit errors
   ---
-  duration_ms: 2.4703
+  duration_ms: 2.1132
   type: 'test'
   ...
 # Subtest: procedural placement and constraint selection reproducible with seed
-ok 207 - procedural placement and constraint selection reproducible with seed
+ok 228 - procedural placement and constraint selection reproducible with seed
   ---
-  duration_ms: 8.9594
+  duration_ms: 9.6383
   type: 'test'
   ...
 # Subtest: canonical hash removes translation, quarter turn and identical permutation
-ok 208 - canonical hash removes translation, quarter turn and identical permutation
+ok 229 - canonical hash removes translation, quarter turn and identical permutation
   ---
-  duration_ms: 1.5437
+  duration_ms: 2.0263
   type: 'test'
   ...
 # Subtest: canonical hash retains genuinely different layouts and colors
-ok 209 - canonical hash retains genuinely different layouts and colors
+ok 230 - canonical hash retains genuinely different layouts and colors
   ---
-  duration_ms: 2.2346
+  duration_ms: 3.7396
   type: 'test'
   ...
 # Subtest: small exhaustive domain matches independent brute force cell/choice reference
-ok 210 - small exhaustive domain matches independent brute force cell/choice reference
+ok 231 - small exhaustive domain matches independent brute force cell/choice reference
   ---
-  duration_ms: 6.9313
+  duration_ms: 2.5955
   type: 'test'
   ...
 # Subtest: search never accepts a failed mandatory gate
-ok 211 - search never accepts a failed mandatory gate
+ok 232 - search never accepts a failed mandatory gate
   ---
-  duration_ms: 108.4022
+  duration_ms: 71.2978
   type: 'test'
   ...
 # Subtest: finite complete enumeration reports domain completion accurately
-ok 212 - finite complete enumeration reports domain completion accurately
+ok 233 - finite complete enumeration reports domain completion accurately
   ---
-  duration_ms: 9.5045
+  duration_ms: 15.2462
   type: 'test'
   ...
 # Subtest: search budget exhaustion never claims exhaustive completion
-ok 213 - search budget exhaustion never claims exhaustive completion
+ok 234 - search budget exhaustion never claims exhaustive completion
   ---
-  duration_ms: 8.1266
+  duration_ms: 6.6187
   type: 'test'
   ...
 # Subtest: cancelled checkpoint resumes identical remaining finite domain
-ok 214 - cancelled checkpoint resumes identical remaining finite domain
+ok 235 - cancelled checkpoint resumes identical remaining finite domain
   ---
-  duration_ms: 100.8187
+  duration_ms: 116.5325
   type: 'test'
   ...
 # using deprecated parameters for the initialization function; pass a single object instead
 # Subtest: pause yields and resumes; cancellation before search evaluates nothing
-ok 215 - pause yields and resumes; cancellation before search evaluates nothing
+ok 236 - pause yields and resumes; cancellation before search evaluates nothing
   ---
-  duration_ms: 107.3232
+  duration_ms: 97.9296
   type: 'test'
   ...
 # Subtest: maximum dimensions and symmetry are enforced independently of validation
-ok 216 - maximum dimensions and symmetry are enforced independently of validation
+ok 237 - maximum dimensions and symmetry are enforced independently of validation
   ---
-  duration_ms: 3.8934
+  duration_ms: 5.009
   type: 'test'
   ...
 # Subtest: per-type color availability is respected even when color counts are unknown
-ok 217 - per-type color availability is respected even when color counts are unknown
+ok 238 - per-type color availability is respected even when color counts are unknown
   ---
-  duration_ms: 2.6452
+  duration_ms: 2.0852
   type: 'test'
   ...
 # Subtest: actual Rapier-backed generator accepts a cube tower only after all eight gates
-ok 218 - actual Rapier-backed generator accepts a cube tower only after all eight gates
+ok 239 - actual Rapier-backed generator accepts a cube tower only after all eight gates
   ---
-  duration_ms: 1236.4711
+  duration_ms: 1102.2435
   type: 'test'
   ...
 # Subtest: checkpoint rejects changed physics, geometry or inventory
-ok 219 - checkpoint rejects changed physics, geometry or inventory
+ok 240 - checkpoint rejects changed physics, geometry or inventory
   ---
-  duration_ms: 1.4803
+  duration_ms: 1.4727
   type: 'test'
   ...
 # Subtest: partial color stock treats missing colors as unknown rather than zero
-ok 220 - partial color stock treats missing colors as unknown rather than zero
+ok 241 - partial color stock treats missing colors as unknown rather than zero
   ---
-  duration_ms: 1.3905
+  duration_ms: 1.5467
   type: 'test'
   ...
 # Subtest: finite grid and budget limits reject rather than silently alter requirements
-ok 221 - finite grid and budget limits reject rather than silently alter requirements
+ok 242 - finite grid and budget limits reject rather than silently alter requirements
   ---
-  duration_ms: 0.5325
+  duration_ms: 0.4508
   type: 'test'
   ...
 # Subtest: symmetry never bypasses allowed yaw; symmetric triangle pairs use an allowed self-mirrored pose
-ok 222 - symmetry never bypasses allowed yaw; symmetric triangle pairs use an allowed self-mirrored pose
+ok 243 - symmetry never bypasses allowed yaw; symmetric triangle pairs use an allowed self-mirrored pose
   ---
-  duration_ms: 3.4689
+  duration_ms: 1.9348
   type: 'test'
   ...
 # Subtest: new-geometry search never counts paint-only variants in any color mode
-ok 223 - new-geometry search never counts paint-only variants in any color mode
+ok 244 - new-geometry search never counts paint-only variants in any color mode
   ---
-  duration_ms: 191.1685
+  duration_ms: 237.6266
   type: 'test'
   ...
 # Subtest: 25- and 50-piece procedural candidates preserve exact counts and seeded geometric diversity
-ok 224 - 25- and 50-piece procedural candidates preserve exact counts and seeded geometric diversity
+ok 245 - 25- and 50-piece procedural candidates preserve exact counts and seeded geometric diversity
   ---
-  duration_ms: 6533.2526
+  duration_ms: 2122.4195
   type: 'test'
   ...
 # Subtest: ordinary existing JSON remains readable without a schema change
-ok 225 - ordinary existing JSON remains readable without a schema change
+ok 246 - ordinary existing JSON remains readable without a schema change
   ---
-  duration_ms: 3.4899
+  duration_ms: 3.2201
   type: 'test'
   ...
 # Subtest: large Unicode histories round-trip losslessly with substantially less storage
-ok 226 - large Unicode histories round-trip losslessly with substantially less storage
+ok 247 - large Unicode histories round-trip losslessly with substantially less storage
   ---
-  duration_ms: 1071.443
+  duration_ms: 759.945
   type: 'test'
   ...
 # Subtest: truncated or modified compressed evidence fails integrity checks
-ok 227 - truncated or modified compressed evidence fails integrity checks
+ok 248 - truncated or modified compressed evidence fails integrity checks
   ---
-  duration_ms: 393.9648
+  duration_ms: 361.5259
   type: 'test'
   ...
 # Subtest: actual large reports and exact count preferences survive a quota-limited save/reload without deleting legacy data
-ok 228 - actual large reports and exact count preferences survive a quota-limited save/reload without deleting legacy data
+ok 249 - actual large reports and exact count preferences survive a quota-limited save/reload without deleting legacy data
   ---
-  duration_ms: 357.7034
+  duration_ms: 337.3177
   type: 'test'
   ...
-1..228
-# tests 228
+# Subtest: real 50-piece courtyard fits narrow and tall phone canvases in all orthographic directions
+ok 250 - real 50-piece courtyard fits narrow and tall phone canvases in all orthographic directions
+  ---
+  duration_ms: 119.7507
+  type: 'test'
+  ...
+# Subtest: real evolved 50-piece geometry fits phone aspects using exact world vertices
+ok 251 - real evolved 50-piece geometry fits phone aspects using exact world vertices
+  ---
+  duration_ms: 153.4149
+  type: 'test'
+  ...
+# Subtest: off-center, rotated asymmetric geometry centers in camera space without moving the camera
+ok 252 - off-center, rotated asymmetric geometry centers in camera space without moving the camera
+  ---
+  duration_ms: 1.2164
+  type: 'test'
+  ...
+# Subtest: single points and edge-on flat bounds produce finite aspect-correct frustums
+ok 253 - single points and edge-on flat bounds produce finite aspect-correct frustums
+  ---
+  duration_ms: 1.8398
+  type: 'test'
+  ...
+# Subtest: Box3 projection conservatively contains every corner under arbitrary camera roll
+ok 254 - Box3 projection conservatively contains every corner under arbitrary camera roll
+  ---
+  duration_ms: 1.0018
+  type: 'test'
+  ...
+# Subtest: invalid or empty inputs are rejected clearly instead of returning a broken projection
+ok 255 - invalid or empty inputs are rejected clearly instead of returning a broken projection
+  ---
+  duration_ms: 1.6828
+  type: 'test'
+  ...
+# Subtest: actual Viewport view/frame/resize paths retain the entire fifty-piece courtyard on a tall phone canvas
+ok 256 - actual Viewport view/frame/resize paths retain the entire fifty-piece courtyard on a tall phone canvas
+  ---
+  duration_ms: 76.3523
+  type: 'test'
+  ...
+# Subtest: Quick noneditable mode prevents a selected block from attaching edit gizmos and Advanced can restore editing
+ok 257 - Quick noneditable mode prevents a selected block from attaching edit gizmos and Advanced can restore editing
+  ---
+  duration_ms: 2.1598
+  type: 'test'
+  ...
+# Subtest: actual Play to Reset handler keeps Quick noneditable while restoring Advanced editing
+ok 258 - actual Play to Reset handler keeps Quick noneditable while restoring Advanced editing
+  ---
+  duration_ms: 3.5372
+  type: 'test'
+  ...
+# Subtest: real courtyard stays below the view toolbar and above the caption on phone and desktop canvases
+ok 259 - real courtyard stays below the view toolbar and above the caption on phone and desktop canvases
+  ---
+  duration_ms: 70.1386
+  type: 'test'
+  ...
+1..259
+# tests 259
 # suites 0
-# pass 228
+# pass 259
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 9476.5631
+# duration_ms 4690.0823

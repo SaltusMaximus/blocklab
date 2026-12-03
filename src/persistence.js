@@ -1,7 +1,7 @@
 import {validateDimensions} from './geometry.js';
 import {COLORS} from './catalog.js';
 
-export const VERSION='2.2.0';
+export const VERSION='2.3.0';
 const KEY='blocklab-project-v1';
 const COLOR_NAMES=['red','yellow','green','blue'];
 const escaped=s=>String(s??'').replace(/[<>&"']/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[c]));

@@ -6,6 +6,7 @@ const run=(args,file)=>{const result=spawnSync(process.execPath,args,{cwd:root,e
 const testLog=run(['--test',...fs.readdirSync(new URL('../tests/',import.meta.url)).filter(f=>f.endsWith('.test.js')).map(f=>'tests/'+f)],'test-results.tap');
 run(['scripts/check-library-new.mjs'],'library-new-check.json');
 run(['node_modules/vite/bin/vite.js','build'],'build-results.txt');
+const offlineLog=run(['scripts/verify-offline-build.mjs'],'offline-build-check.json');
 const distributionLog=run(['scripts/verify-distribution.mjs'],'distribution-check.json');
-const summary={executedAt:new Date().toISOString(),node:process.version,tests:Number(testLog.match(/# tests (\d+)/)?.[1]),passed:Number(testLog.match(/# pass (\d+)/)?.[1]),failed:Number(testLog.match(/# fail (\d+)/)?.[1]),productionBuild:true,distribution:JSON.parse(distributionLog)};
+const summary={executedAt:new Date().toISOString(),node:process.version,tests:Number(testLog.match(/# tests (\d+)/)?.[1]),passed:Number(testLog.match(/# pass (\d+)/)?.[1]),failed:Number(testLog.match(/# fail (\d+)/)?.[1]),productionBuild:true,offline:JSON.parse(offlineLog),distribution:JSON.parse(distributionLog)};
 fs.writeFileSync(new URL('../docs/check-summary.json',import.meta.url),JSON.stringify(summary,null,2));console.log(JSON.stringify(summary,null,2));
