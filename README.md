@@ -1,8 +1,8 @@
-# BlockLab 2.3.0
+# BlockLab 2.4.0
 
-Build, simulate and inspect geometric constructions using an exact physical inventory. Quick create generates different layouts with optional weighted shape preferences. Advanced retains detailed generation rules, color assignment, shared reservations, editing and calibration. The phone interface and explicit offline download support using the generator and full reference library after hosting stops.
+Build, simulate and inspect geometric constructions using an exact physical inventory. Quick create generates different layouts with optional weighted shape preferences. Competitive creates player targets that share one physical kit. Advanced retains detailed generation rules, color assignment, shared reservations, editing and calibration. The phone interface and explicit offline download support using the generator and full reference library after hosting stops.
 
-This repository contains the current 2.3.0 source, tests, examples and verification evidence. The [older stable BlockLab 2.2.0 ZIP](https://github.com/SaltusMaximus/blocklab/releases/download/v2.2.0/BlockLab-Library.zip) and [its release notes](https://github.com/SaltusMaximus/blocklab/releases/tag/v2.2.0) remain available; that archive predates the 2.3 phone offline-installation features. Build the current source below to use 2.3.0.
+[Download the ready-to-run BlockLab 2.4.0 ZIP](https://github.com/SaltusMaximus/blocklab/releases/download/v2.4.0/BlockLab-Competition-2.4.0.zip) or [read the release notes](https://github.com/SaltusMaximus/blocklab/releases/tag/v2.4.0). Extract the complete archive and use **Start-BlockLab.cmd** on Windows with Node.js installed. This repository contains the editable 2.4.0 source, tests, examples and verification evidence. The [older 2.2.0 archive](https://github.com/SaltusMaximus/blocklab/releases/download/v2.2.0/BlockLab-Library.zip) remains available as release history.
 
 ![Quick create with a verified 25-piece construction](docs/quick-create-preview.jpg)
 
@@ -36,6 +36,10 @@ Before closing temporary access, enable Airplane Mode and turn off Wi-Fi, close 
 
 **Quick create** asks for pieces per build and the number of different builds. It chooses legal parts and layouts automatically, evolves randomized candidates and keeps a diverse set of verified results. Optional weighted preferences favor height, width, stacked/cohesive forms, shape variety, symmetry, novelty and stability. New runs use fresh random seeds; Repeat seed reproduces a run. **Advanced** retains the original generator and detailed rules. See [the evolutionary search guide](docs/EVOLUTION.md) for the recommended configuration, measured limits and scoring.
 
+**Competitive** asks for opponents and an exact piece count per player. One opponent means two players including you. Choose **Symmetry / Same build** for identical geometry and colors, or **Non-symmetry / Different builds** for distinct geometries with equal counts; these names compare player targets and do not require mirrored structures. All players share the original 100-piece kit simultaneously, with enabled stock and existing reservations applied. The preflight checks every shape/color cell and never shrinks a requested count.
+
+Select **Create player builds**, then wait for **Ready for all players**. Every target must pass the physical and assembly checks, and the final match must have disjoint physical piece allocations. A partial search is labeled incomplete. Open each player's card in the workspace to inspect its target and parts list. On phones, Competitive is also available through **Menu**. See [the Competitive guide](docs/COMPETITIVE.md) for stock limits, seeds, saving and the scope of the challenge.
+
 Piece library shows the 9×4 matrix: physical, enabled, used, reserved and remaining quantities. `src/inventory.json` is authoritative. Its 100 pieces total 26 red, 25 green, 23 yellow and 26 blue. P02 remains the 60×30×30 mm solid profile; P03 remains the 60×15×30 mm thin profile. Photo-derived dimensions remain estimates.
 
 Color rules & patterns configures exact/min/max colors and geometry-color cells, monochrome, ratios and patterns. Deficits appear before simulation. Ordinary recoloring reuses completed physics only with an unchanged physical fingerprint. All feasible variations explores pages of a finite assignment domain, explicitly marking incomplete searches.
@@ -57,12 +61,13 @@ npm test
 node scripts/check.mjs
 ```
 
-The recorded 2.3.0 verification passed **259 tests, with 0 failures and 0 skipped**. The full check script also builds production assets and verifies the offline bundle, reference examples and construction library. Browser and server-stop offline checks are recorded separately in [executed checks](docs/TEST_RESULTS.md). Use the production build, rather than the development server, for offline installation.
+The recorded 2.4.0 verification passed **313 tests, with 0 failures and 0 skipped**. The full check script also builds production assets and verifies the offline bundle, reference examples and construction library. Browser and server-stop offline checks are recorded separately in [executed checks](docs/TEST_RESULTS.md). Use the production build, rather than the development server, for offline installation.
 
 Source, lockfile and tests are included; `node_modules` and the Node runtime are not. Regenerate the actual default-duration examples with `node scripts/validate-examples.mjs` after installing source dependencies.
 
 - [User manual](docs/USER_MANUAL.md)
 - [Construction library](docs/CONSTRUCTION_LIBRARY.md)
+- [Competitive mode](docs/COMPETITIVE.md)
 - [Phone access](docs/PHONE_ACCESS.md)
 - [Offline phone installation](docs/OFFLINE_PHONE.md)
 - [Exact inventory](docs/INVENTORY_V2.md)

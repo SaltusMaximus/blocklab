@@ -1,16 +1,16 @@
 {
-  "executedAt": "2026-12-03T21:33:37.696Z",
+  "executedAt": "2026-12-03T22:24:58.643Z",
   "node": "v22.23.2",
-  "tests": 259,
-  "passed": 259,
+  "tests": 313,
+  "passed": 313,
   "failed": 0,
   "productionBuild": true,
   "offline": {
     "passed": true,
-    "version": "2.3.0",
-    "buildId": "746bcb7cf0028a0e4a012e72ca5bc6b4afe165274b441da1a5bd84625ef8ef35",
+    "version": "2.4.0",
+    "buildId": "d6687060201ad9bf7c08a46d96360ec389aafdd0e55d0b7daf299a65c8349618",
     "assets": 231,
-    "totalBytes": 27928348,
+    "totalBytes": 27981755,
     "curatedProjects": 24,
     "allDistFilesListed": true,
     "allHashesVerified": true,
@@ -19,9 +19,9 @@
   "distribution": {
     "builtEntry": true,
     "localAssets": [
-      "index-CQrT9wZy.css",
-      "index-CzJ4-GEX.js",
-      "search-worker-Cl1dTf_9.js"
+      "index-B03hgk2Q.js",
+      "index-Bmfj7ME-.css",
+      "search-worker-BfNkZ7ja.js"
     ],
     "offlineDependencyReferences": true,
     "validatedReferenceCounts": [
@@ -64,6 +64,6 @@
         "50": 4
       }
     },
-    "totalBytes": 5467529
+    "totalBytes": 5520936
   }
 }

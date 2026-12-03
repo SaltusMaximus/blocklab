@@ -129,3 +129,6 @@
   .bottom{padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
   .bottom-title .tabs button,.bottom-title .flex button{min-height:40px}
 }
+
+/* Four brief tabs stay reachable in the narrow controls drawer. */
+.tab-bar{flex-wrap:wrap}.tab-bar>[data-tab]{flex:1 0 40%;text-align:center}

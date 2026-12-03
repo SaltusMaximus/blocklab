@@ -5,6 +5,7 @@ import {allocatePhysicalIds,effectiveCatalog} from './inventory.js';
 import {constructionKey} from './uniqueness.js';
 import {runSimultaneousSearch} from './groups.js';
 import {runEvolution} from './evolution.js';
+import {runCompetition} from './competition-search.js';
 
 /** Single active task controller; exported so the actual message protocol can be tested in Node. */
 export function createWorkerController(postMessage){
@@ -22,6 +23,8 @@ export function createWorkerController(postMessage){
     const summary=await runSearch(message.config,message.catalog,message.settings,{...hooks,onProgress:progress=>emit('progress',{progress}),onResult:result=>emit('result',{result})});emit('done',{summary});
    }else if(message.action==='evolve'){
     const summary=await runEvolution(message.config,message.catalog,message.settings,{...hooks,onProgress:progress=>emit('evolution-progress',{progress}),onResult:result=>emit('evolution-result',{result})});emit('evolution-done',{summary});
+   }else if(message.action==='competition'){
+    const summary=await runCompetition(message.config,message.catalog,message.settings,{...hooks,onProgress:progress=>emit('competition-progress',{progress})});emit('competition-done',{summary});
    }else if(message.action==='simultaneous'){
     const summary=await runSimultaneousSearch(message.config,message.catalog,message.settings,{...hooks,onProgress:progress=>emit('progress',{progress}),onResult:result=>emit('group-result',{result})});emit('group-done',{summary});
    }else if(message.action==='colors'||message.action==='recolor'){

@@ -3,9 +3,13 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 const releaseName=process.argv[2]||'BlockLab-Phase-II';
-if(!['BlockLab-Phase-II','BlockLab-Evolution','BlockLab-Library'].includes(releaseName))throw Error('Unknown release folder.');
+if(!['BlockLab-Phase-II','BlockLab-Evolution','BlockLab-Library','BlockLab-Competition-2.4.0'].includes(releaseName))throw Error('Unknown release folder.');
 const root=fileURLToPath(new URL('../',import.meta.url)),out=fileURLToPath(new URL('../../../outputs/'+releaseName+'/',import.meta.url));
-fs.mkdirSync(out,{recursive:true});
+if(releaseName==='BlockLab-Competition-2.4.0'){
+  if(fs.existsSync(out)||fs.existsSync(path.resolve(out,'..',releaseName+'.zip')))throw Error('Refusing to replace an existing competition release folder or ZIP.');
+  // An exclusive mkdir also closes the check/create race for this fresh release.
+  fs.mkdirSync(out,{recursive:false});
+}else fs.mkdirSync(out,{recursive:true});
 // Only replace this task's generated distribution, after checking its exact target.
 const generatedDist=path.resolve(out,'dist'),expectedDist=path.resolve(root,'../../outputs',releaseName,'dist');
 if(generatedDist!==expectedDist||fs.realpathSync(out)!==path.resolve(out))throw Error('Unexpected package destination.');

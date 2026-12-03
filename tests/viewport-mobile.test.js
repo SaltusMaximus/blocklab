@@ -38,11 +38,11 @@ test('actual Play to Reset handler keeps Quick noneditable while restoring Advan
   const main=readFileSync(new URL('../src/main.js',import.meta.url),'utf8'),start=main.indexOf('function stopSimulation(){'),end=main.indexOf('\nfunction frame(',start);
   assert.ok(start>=0&&end>start,'The actual simulation reset handler must be present.');
   const handler=main.slice(start,end);
-  for(const tab of ['quick','setup','pieces']){
+  for(const tab of ['quick','competitive','setup','pieces']){
     let disposed=0,updated=0;const editStates=[],playButton={innerHTML:''},state={tab,instances:[],simRunning:true,sim:{dispose(){disposed++}}};
     const viewport={updatePoses(instances){assert.equal(instances,state.instances);updated++},setEditable(value){editStates.push(value)}};
     const reset=new Function('state','viewport','$','icon',`let simElapsed=3,simAccum=1;${handler};return {run:stopSimulation,elapsed:()=>simElapsed,accum:()=>simAccum};`)(state,viewport,()=>playButton,()=>'Play');
-    reset.run();assert.deepEqual(editStates,[tab!=='quick']);assert.equal(disposed,1);assert.equal(updated,1);assert.equal(state.sim,null);assert.equal(state.simRunning,false);assert.equal(reset.elapsed(),0);assert.equal(reset.accum(),0);assert.equal(playButton.innerHTML,'Play');
+    reset.run();assert.deepEqual(editStates,[!['quick','competitive'].includes(tab)]);assert.equal(disposed,1);assert.equal(updated,1);assert.equal(state.sim,null);assert.equal(state.simRunning,false);assert.equal(reset.elapsed(),0);assert.equal(reset.accum(),0);assert.equal(playButton.innerHTML,'Play');
   }
 });
 

@@ -1,5 +1,13 @@
 # Change log
 
+## 2.4 — Competitive mode
+
+- Added opponents, exact pieces per player, Same build/Symmetry and Different builds/Non-symmetry controls in a separate tab.
+- Jointly allocate every player's model from the original 100-piece shape/color stock with disjoint physical serials, current exclusions and reservations.
+- Generate identical physical targets from a fresh validated prototype, or distinct geometries with equal exact counts from remaining stock.
+- Require complete current proofs and joint stock validation before enabling a match. Keep cancellation, budget shortfalls and stale results explicitly incomplete.
+- Added per-player parts lists, guarded workspace opening, match JSON export, local reload rechecking and untrusted-import preservation.
+
 ## 2.3 — offline phone installation
 
 - Added an explicit offline download with verified progress and completion status, covering the app, physics worker and full bundled construction library.

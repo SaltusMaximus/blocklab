@@ -1,9 +1,9 @@
 {
   "builtEntry": true,
   "localAssets": [
-    "index-CQrT9wZy.css",
-    "index-CzJ4-GEX.js",
-    "search-worker-Cl1dTf_9.js"
+    "index-B03hgk2Q.js",
+    "index-Bmfj7ME-.css",
+    "search-worker-BfNkZ7ja.js"
   ],
   "offlineDependencyReferences": true,
   "validatedReferenceCounts": [
@@ -46,5 +46,5 @@
       "50": 4
     }
   },
-  "totalBytes": 5467529
+  "totalBytes": 5520936
 }

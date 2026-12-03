@@ -1,9 +1,9 @@
 {
   "passed": true,
-  "version": "2.3.0",
-  "buildId": "746bcb7cf0028a0e4a012e72ca5bc6b4afe165274b441da1a5bd84625ef8ef35",
+  "version": "2.4.0",
+  "buildId": "d6687060201ad9bf7c08a46d96360ec389aafdd0e55d0b7daf299a65c8349618",
   "assets": 231,
-  "totalBytes": 27928348,
+  "totalBytes": 27981755,
   "curatedProjects": 24,
   "allDistFilesListed": true,
   "allHashesVerified": true,
